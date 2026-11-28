@@ -25,49 +25,37 @@ Product facts come from maxsen.sg. **[Brackets]** mark details only the owner ca
 
 | # | Story | Type | Status |
 |---|---|---|---|
-| 1 | The name | Core: who we are | Draft ready, needs Dad's reaction |
-| 2 | The belief | Core: why we exist | Ready |
-| 3 | A real home | Proof | Needs a real customer story |
-| 4 | The setback | Proof | Needs a real setback |
-| 5 | The proud moment | Proof | Needs owner's pick and how it happened |
-| 6 | The ring (Halo) | Product | Ready |
-| 7 | The jewel (Lusano) | Product | Ready |
-| 8 | The tree (the network) | Product | Ready |
-| 9 | Candlelight (Light Alchemist) | Product | Ready |
+| 1 | The belief | Core: why we exist | Ready |
+| 2 | A real home | Proof | Needs a real customer story |
+| 3 | The setback | Proof | Needs a real setback |
+| 4 | The proud moment | Proof | Needs owner's pick and how it happened |
+| 5 | The ring (Halo) | Product | Ready |
+| 6 | The jewel (Lusano) | Product | Ready |
+| 7 | The tree (the network) | Product | Ready |
+| 8 | Candlelight (Light Alchemist) | Product | Ready |
 
-**Core stories** say who Maxsen is. **Proof stories** make people believe it. **Product stories** show it.
+**The core story** says why Maxsen exists. **Proof stories** make people believe it. **Product stories** show it.
 A good piece of content usually uses one of each.
 
 ---
 
-## CORE STORIES
+## CORE STORY
 
-### 1. The name
-- **Spine:** My dad's company never took off, so I took his name and set out to make it something.
-- **Hook:** "My dad started a company called Maxsen. Twice."
-- **10s:** My dad started a company called Maxsen. Twice. It never took off. Four years ago, straight out of NUS, I took his name. Now we make smart switches and lights for Singapore homes.
-- **30s:** My dad's an electrical engineer. He started Maxsen twice, once over 30 years ago and again 14 years ago, and both times it didn't really take off. I studied mechanical engineering at NUS, and right after I graduated, I asked if I could have the name. Today Maxsen makes smart switches and lighting, because I believe the things you touch every day at home should be beautiful, not just smart.
-- **2 min (beats):** hook → Dad loved building gadgets to solve problems [object] → two attempts, didn't take off [what it was like] → you at NUS, always making things → you ask for the name [his reaction] → what you built → 4 years, hundreds of homes [setback from story 4] → end line
-- **Proof:** two real attempts by your dad; 4 years running; hundreds of homes
-- **End line:** "The name was his. What it becomes is mine."
-- **Best for:** everyone, especially first meetings, media and brand videos
-- **Missing:** [Dad's reaction] [an object from his Maxsen]
-
-### 2. The belief
+### 1. The belief
 - **Spine:** Switches and lights are what you touch and see most at home, so they should be beautiful.
 - **Hook:** "You touch your light switch every day. When did you last look at it?"
 - **10s:** The thing you touch most in your home is usually the ugliest. We make smart switches and lights that are beautiful, not just smart.
 - **30s:** Switches and lights are the things you see and touch most at home, and most of them are designed to be ignored. I think they should be beautiful. So we design smart switches in materials like Swarovski crystal, mother-of-pearl and Italian Fenix laminate, and now we're doing the same for lighting. Beautiful on the outside, and properly smart on the inside.
-- **2 min (beats):** hook → most switches are an afterthought → your belief → how it shows in the products (stories 6, 7) → beautiful *and* smart (story 8) → now lighting (story 9) → end line
-- **Proof:** Lusano+ Prestige and Noble, Halo, Nova+ Pro; certified Swarovski Branding Partner
+- **2 min (beats):** hook → most switches are an afterthought → right after NUS (mechanical engineering), you started building the ones you wished existed → how it shows in the products (stories 5, 6) → beautiful *and* smart (story 7) → now lighting (story 8) → 4 years in, hundreds of homes → end line
+- **Proof:** Lusano+ Prestige and Noble, Halo, Nova+ Pro; certified Swarovski Branding Partner; hundreds of homes in 4 years
 - **End line:** "A beautiful home deserves beautiful intelligence."
-- **Best for:** homeowners, interior designers, social content
+- **Best for:** everyone: first meetings, homeowners, interior designers, social content, brand videos
 
 ---
 
 ## PROOF STORIES (need the owner's real details)
 
-### 3. A real home
+### 2. A real home
 - **Spine:** [One family] had [a problem], and now [what changed].
 - **Questions to answer:**
   1. Which home? (type: BTO / condo / landed, and area)
@@ -79,7 +67,7 @@ A good piece of content usually uses one of each.
 - **Best for:** showroom visitors, social proof posts, website
 - **Tip:** collect one of these every month from new handovers.
 
-### 4. The setback
+### 3. The setback
 - **Spine:** [Something went wrong], and [what we changed because of it].
 - **Questions to answer:**
   1. What's one thing that went badly in the last 4 years? (a product, a project, a supplier, money, a mistake)
@@ -90,12 +78,12 @@ A good piece of content usually uses one of each.
 - **Best for:** building trust, founder interviews, LinkedIn, answering "why should I trust you?"
 - **Tip:** setbacks make success believable. Pick one that shows you learned, not one that scares customers.
 
-### 5. The proud moment
+### 4. The proud moment
 - **Candidates:** becoming a certified Swarovski Branding Partner; becoming the exclusive smart home partner of MyDigitalLock; [your first landed home]; [other]
 - **Questions to answer:**
   1. Which one are you proudest of?
   2. How did it happen? Who reached out, and what did it take?
-  3. What did it mean to you, and to your dad?
+  3. What did it mean to you?
 - **Template 30s:** "[How it started]. [What it took]. When [the moment it happened], [what you felt]."
 - **Best for:** milestones, partnership announcements, press
 
@@ -103,7 +91,7 @@ A good piece of content usually uses one of each.
 
 ## PRODUCT STORIES (ready to use)
 
-### 6. The ring (Halo)
+### 5. The ring (Halo)
 - **Spine:** One object replaces a row of switches: turn, turn, press.
 - **Hook:** "What if one dial ran every light in the room?"
 - **10s:** Halo is one dial for the whole room. Turn the ring to dim, turn the face to warm the light, press for the next scene.
@@ -111,7 +99,7 @@ A good piece of content usually uses one of each.
 - **End line:** "The art of a single touch."
 - **Best for:** satisfying close-up videos, showroom demos
 
-### 7. The jewel (Lusano)
+### 6. The jewel (Lusano)
 - **Spine:** A switch can be a jewel on your wall.
 - **Hook:** "We put real crystals on a light switch."
 - **10s:** Lusano is a smart switch embellished with genuine Swarovski crystals. A jewel on your wall.
@@ -119,7 +107,7 @@ A good piece of content usually uses one of each.
 - **End line:** "A jewel on your wall."
 - **Best for:** premium audiences, entrance halls and feature walls, luxury content
 
-### 8. The tree (the network)
+### 7. The tree (the network)
 - **Spine:** Every switch talks to the next, so the whole home stays connected.
 - **Hook:** "Most smart homes are smart until the Wi-Fi drops."
 - **10s:** Our switches pass the signal to each other, room to room, so the whole home stays connected through one gateway.
@@ -127,7 +115,7 @@ A good piece of content usually uses one of each.
 - **End line:** "One home, one gateway."
 - **Best for:** people who've had a bad smart home experience, HDB owners, technical buyers
 
-### 9. Candlelight (Light Alchemist)
+### 8. Candlelight (Light Alchemist)
 - **Spine:** The same downlight can go from morning daylight to evening candlelight.
 - **Hook:** "Most warm white stops at 2,700 K. Ours goes to candlelight."
 - **10s:** Our lights go from crisp 6,000 K daylight in the morning to warm 1,800 K candlelight at night, from the same downlight.
@@ -154,48 +142,47 @@ Same story, different emphasis:
 
 | Audience | What they care about | Lead with |
 |---|---|---|
-| **Homeowners** | How it looks and feels at home | Story 2, 7, 9 |
-| **Interior designers** | Fits the design, no hassle on site | Story 2, 7, then the five visits and in-house electricians |
-| **Contractors** | Reliable, coordinated work | Story 8, plus the five visits |
-| **Partners / brands** | Credibility, quality | Story 1, 5 |
-| **Media** | A human story | Story 1, 4 |
+| **Homeowners** | How it looks and feels at home | Story 1, 6, 8 |
+| **Interior designers** | Fits the design, no hassle on site | Story 1, 6, then the five visits and in-house electricians |
+| **Contractors** | Reliable, coordinated work | Story 7, plus the five visits |
+| **Partners / brands** | Credibility, quality | Story 1, 4 |
+| **Media** | A human story | Story 1, 3 |
 
 ### Way 3: Stack stories
 Combine a core, a proof and a product story into one piece:
 
 | Combination | Result |
 |---|---|
-| 1 + 7 | "My dad's company failed twice. Now I put Swarovski crystals on switches." |
-| 2 + 3 | The belief, proved by one real home |
-| 4 + 8 | "Our early systems [setback]. That's why we built the network like a tree." |
-| 1 + 5 | From a failed name to a Swarovski partner |
-| 2 + 9 | Beautiful light, from daylight to candlelight |
+| 1 + 6 | "The thing you touch most should be beautiful. So we put Swarovski crystals on it." |
+| 1 + 2 | The belief, proved by one real home |
+| 3 + 7 | "Our early systems [setback]. That's why we built the network like a tree." |
+| 4 + 6 | How Maxsen became a certified Swarovski Branding Partner |
+| 1 + 8 | Beautiful light, from daylight to candlelight |
 
 ### Way 4: Change the format
 One story can become many pieces of content:
 
 | Format | How to use the story |
 |---|---|
-| Brand film (60s) | The 2-min version, cut down (see `scripts/founder-story-v6-premium.md`) |
+| Brand film (60s) | Story 1's 2-min version, cut down |
 | Reel / TikTok (15–30s) | The 30s version, or one beat of it |
-| Pixel / faceless video | `scripts/founder-story-v7-pixel.md` |
 | Instagram carousel | One slide per beat of the 2-min version |
 | Caption post | Hook + 30s version + a question |
-| Website "Our story" | The 2-min version, written out |
+| Website "Our story" | Story 1's 2-min version, written out |
 | Showroom welcome | The 30s version, told live |
 | WhatsApp intro to designers | The 10s version + one product story |
-| Talk or event | 2 min of story 1, then stories 2 and 4 |
-| Press or media pitch | Story 1 + story 5 |
+| Talk or event | Story 1, then stories 3 and 2 |
+| Press or media pitch | Story 1 + story 4 |
 
 ### Way 5: One story, one month
-Example: story 7 (Lusano) turned into a month of content.
+Example: story 6 (Lusano) turned into a month of content.
 
 | Week | Piece |
 |---|---|
 | 1 | 10s close-up: the crystal catching the light |
 | 2 | 30s Reel: "We put real crystals on a light switch" |
 | 3 | Carousel: Prestige vs Noble, where each one suits |
-| 4 | Story 3 stacked: a real home with Lusano in the entrance hall |
+| 4 | Story 2 stacked: a real home with Lusano in the entrance hall |
 
 **Monthly rhythm:** one core story, two product stories and one proof story. That's about one post a week without
 running out of ideas.
