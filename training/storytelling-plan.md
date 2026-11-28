@@ -4,8 +4,8 @@ We go one step at a time. Each step is finished before the next one starts.
 
 ## Roadmap
 - [ ] **Step 0. Name the blocker:** what makes telling the story hard for you?
-- [ ] **Step 1. Story bank:** 5 stories, each in 10s / 30s / 2-min versions
-  - [ ] 1. The name (Dad, two attempts, you taking the name) ← **in progress**
+- [ ] **Step 1. Story bank:** 9 stories, each in 10s / 30s / 2-min versions. Full bank: `training/story-bank.md` ← **in progress**
+  - [ ] 1. The name (Dad, two attempts, you taking the name)
   - [ ] 2. The belief (home hardware should be beautiful)
   - [ ] 3. A customer (one real home)
   - [ ] 4. A struggle (something that went wrong)
