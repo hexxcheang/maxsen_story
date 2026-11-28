@@ -37,6 +37,15 @@ Product facts come from maxsen.sg. **[Brackets]** mark details only the owner ca
 **The core story** says why Maxsen exists. **Proof stories** make people believe it. **Product stories** show it.
 A good piece of content usually uses one of each.
 
+### More banks (further down)
+| Bank | Stories | What it's for |
+|---|---|---|
+| **B. How we work** | 9–13 | Trust: why Maxsen is safe to hire |
+| **C. Life at home** | 14–20 | Everyday Singapore moments people recognise |
+| **D. Myth-busting** | 21–25 | Teaching: answers to what people get wrong |
+| **E. Partners** | 26–28 | Credibility from names people know |
+| **F. Story capture** | — | How to collect new stories every week |
+
 ---
 
 ## CORE STORY
@@ -126,6 +135,190 @@ A good piece of content usually uses one of each.
 
 ---
 
+# BANK B · HOW WE WORK (trust stories)
+People don't only buy the product. They buy the confidence that the job will go smoothly.
+
+### 9. Five visits
+- **Spine:** Every Maxsen home is done in five planned visits, so nothing is left to chance.
+- **Hook:** "Five visits. Not one detail left to chance."
+- **10s:** We install every home over five planned visits, from the first site meeting to handing over your scenes.
+- **30s:** Visit one, we meet everyone on site and settle where every switch and light goes. Visit two, we check the wiring and deliver the lights. Visit three, everything is installed. Visit four, it all joins one system and we test it. Visit five, we tune the scenes with you and hand the home over, working.
+- **End line:** "From the first plan to the final scene."
+- **Best for:** homeowners worried about renovation stress, interior designers
+- **Recycle as:** a 5-slide carousel, one slide per visit
+
+### 10. Our own electricians
+- **Spine:** Our own electricians stay with your project, so nothing waits on a third party.
+- **Hook:** "Who do you call when something goes wrong mid-renovation?"
+- **10s:** Our in-house electricians stay with your project from start to finish. If something comes up, they handle it.
+- **30s:** In a renovation, the worst feeling is everyone pointing at someone else. With Maxsen, our own electricians stay with your project. If anything comes up during installation, they take it over, so you're never waiting for a third party. In Singapore, home electrical work has to be done by a licensed electrical worker, and we plan for that from day one.
+- **End line:** "One team, start to finish."
+- **Best for:** renovating homeowners, contractors
+
+### 11. Before the carpentry
+- **Spine:** Plan your smart home before the carpentry and ceiling are fixed, not after.
+- **Hook:** "The most expensive smart home mistake happens before you buy anything."
+- **10s:** Plan your switches and lights before carpentry is fixed. After that, every change costs more.
+- **30s:** Switch positions, light points, ceilings and curtain power are all decided early in a renovation. Once the carpentry and false ceiling are in, changing them gets expensive. That's why our first visit happens before carpentry is finalised, alongside your interior designer and contractor, so everything arrives in the right order.
+- **End line:** "Plan first. Build once."
+- **Best for:** new BTO owners before key collection, anyone about to renovate
+
+### 12. Honest advice
+- **Spine:** We recommend the upgrade only where it makes a real difference.
+- **Hook:** "Sometimes the best advice is: you don't need the upgrade."
+- **10s:** We'll tell you where the premium upgrade is worth it, and where the standard range is enough.
+- **30s:** Our candlelight upgrade is beautiful in a living room or bedroom. In a kitchen or a study, our standard lights are already enough, so we'll tell you that. We'd rather you trust us for the next ten years than spend more today. We also never invent numbers or reviews to sound impressive.
+- **End line:** "Honesty over upselling."
+- **Best for:** price-sensitive buyers, people who have been oversold before
+
+### 13. What customers say
+- **Spine:** Our customers rate us highly, and they say so publicly.
+- **Hook:** "Don't take our word for it."
+- **10s:** We hold a 5.0 rating from about 145 Google and Facebook reviews. *(as collected in Oct 2026; update the number before each use)*
+- **30s:** Use it to set up story 2 (a real home): the rating opens, then one real customer's experience proves it.
+- **End line:** "Ask the people living with it."
+- **Best for:** retargeting ads, website, showroom follow-up messages
+- **Note:** always check the current count first, and only quote real reviews with permission.
+
+---
+
+# BANK C · LIFE AT HOME (everyday Singapore moments)
+These are **typical moments**, not testimonials. They let people picture themselves at home. Don't present them as a
+real customer's story unless they are one.
+
+### 14. Coming home
+- **Spine:** One press turns a tired arrival into a soft welcome.
+- **Hook:** "You come home tired. Every downlight hits you at full glare."
+- **10s:** One press at the door, and the home comes on soft and warm instead of at full glare.
+- **30s:** After a long day, the last thing you want is every light blasting at once. With a Maxsen "Welcome" scene, one press at the door brings the living room up to a soft, warm level. The cove glows, the downlights stay gentle, and the home feels like it was waiting for you.
+- **End line:** "The art of a single touch."
+- **Best for:** working couples, Reels with a door-opening shot
+
+### 15. The 2 a.m. walk
+- **Spine:** At night, a low warm path gets you to the bathroom without waking you up fully.
+- **Hook:** "2 a.m. Aircon on. You need the toilet. Do you really want the ceiling light?"
+- **10s:** At night, a low, warm path of light gets you to the bathroom without blinding you.
+- **30s:** Late at night, switching on the main light is harsh. It wakes you up, and sometimes wakes everyone else too. A Maxsen "Night" scene gives you a low, warm path to the bathroom, just enough to see by.
+- **End line:** "Enough light to see. Not enough to wake."
+- **Best for:** relatable short videos, bedroom planning conversations
+
+### 16. Night feeds
+- **Spine:** New parents need just enough light for a night feed, not the full ceiling light.
+- **Hook:** "3 a.m. feed. The baby's finally sleepy. Don't touch the main light."
+- **10s:** A low, warm "Night" scene gives you enough light for a night feed without waking the baby or your partner.
+- **30s:** Parenting guidance from UNICEF UK is to keep the room fairly dark for night feeds, because the main light wakes everyone up. A low, warm "Night" scene on the wall switch gives you just enough light. And because the light is tunable, the nursery can later become a bright, clear study for homework.
+- **End line:** "A room that grows up with them."
+- **Best for:** young families, BTO couples planning a nursery
+- **Note:** the very warmest candlelight settings need the Light Alchemist upgrade.
+
+### 17. Ageing parents
+- **Spine:** Lighting for parents should be easy to find, easy to read and never depend on a phone.
+- **Hook:** "Your parents shouldn't need an app to switch on a light."
+- **10s:** For older parents: clear switches in the same place at every door, a soft night path, and no phone needed.
+- **30s:** Falls are a serious risk for older Singaporeans. Good lighting helps: enough light everywhere, and a soft path from the bed to the toilet at night. Switches should be easy to find in the dark, placed the same way at every door, and work without a phone. Our Nova+ Pro switches show a lit name on every key, so everyone knows which switch does what.
+- **End line:** "Smart enough that nobody has to think about it."
+- **Best for:** adult children planning for parents, multi-generation homes
+- **Tip:** grab bars and similar fittings still matter. Smart lighting adds to them, it doesn't replace them.
+
+### 18. The festive gathering
+- **Spine:** One "Gathering" scene sets the whole home for a celebration.
+- **Hook:** "Relatives arriving in 10 minutes. Which of these 12 switches do I press?"
+- **10s:** For Chinese New Year, Hari Raya, Deepavali or Christmas, one "Gathering" scene brings every light up warm and welcoming.
+- **30s:** On a busy festive day, nobody wants to stand at a row of switches. One "Gathering" scene raises the room, table and accent lights together, warm and welcoming, while the kitchen stays bright for cooking.
+- **End line:** "One press, and the home is ready."
+- **Best for:** seasonal posts, timed before each festival
+
+### 19. The prayer space
+- **Spine:** Soft, warm accent light gives a prayer space quiet presence.
+- **Hook:** "The most important corner of some homes is also the hardest to light."
+- **10s:** Warm, low accent light lets an altar or prayer corner stand out gently, without glare.
+- **30s:** A prayer space should feel set apart from the rest of the room. Warm accent light, around 2,700 K, placed from the side or behind, lets the altar, statue, cross or verse stand out gently. Plan the power point for altar lamps during the renovation, so they never need a chain of adaptors.
+- **End line:** "Light that feels set apart."
+- **Best for:** respectful seasonal content, renovation planning
+- **Tip:** keep it respectful and inclusive of every faith.
+
+### 20. Working from home
+- **Spine:** The same room can be bright for work and warm for evening.
+- **Hook:** "Your home office is also your living room after 6 p.m."
+- **10s:** Cool, bright light for work in the day, warm light in the evening, in the same room.
+- **30s:** Working from home in warm, dim light is tiring. Cool, bright light where you work helps you focus. Then at 6 p.m., one press takes the same room back to warm and relaxed, so work doesn't follow you into the evening.
+- **End line:** "Work mode off."
+- **Best for:** professionals, LinkedIn
+
+---
+
+# BANK D · MYTH-BUSTING (teaching stories)
+Each one starts with something people believe, then corrects it. These are great for search, the Journal and short
+explainer videos.
+
+### 21. "My flat has no neutral wire, so no smart switches"
+- **Myth:** You can't put smart switches in an older HDB flat.
+- **Truth:** Many HDB switch boxes have no neutral wire, but our Ark switches work with or without one. We check your wiring on the first visit.
+- **Hook:** "Told your HDB can't have smart switches? Not necessarily."
+- **Best for:** resale HDB owners
+
+### 22. "Smart homes are unreliable"
+- **Myth:** Smart homes always disconnect.
+- **Truth:** In concrete homes, Wi-Fi often has to cross several walls from a router by the main door. Our switches use their own mesh network, passing the signal room to room, and we plan Wi-Fi coverage for concrete walls too.
+- **Hook:** "Your smart home isn't stupid. Your walls are concrete."
+- **Best for:** people with a bad past experience. Pairs with story 7.
+
+### 23. "Flickering means a bad bulb"
+- **Myth:** If an LED flickers or buzzes when dimmed, the bulb is faulty.
+- **Truth:** The US Department of Energy traces most LED dimming problems to a mismatched dimmer and LED. That's why we specify the switch and the light together.
+- **Hook:** "That flicker isn't your bulb's fault."
+- **Best for:** technical buyers, interior designers
+
+### 24. "Warm white is warm white"
+- **Myth:** All warm lights are the same.
+- **Truth:** Tri-colour lights jump between three fixed settings. Most "warm white" stops at 2,700–3,000 K. Light Alchemist moves smoothly from 6,000 K down to 1,800 K, with warmth and brightness set separately.
+- **Hook:** "Your 'warm white' isn't as warm as you think."
+- **Best for:** before-and-after videos. Pairs with story 8.
+
+### 25. "I'll add smart home later"
+- **Myth:** You can make it smart after the renovation.
+- **Truth:** Swapping wall switches later is often possible, but coves, new light points and curtain power are much easier during a renovation.
+- **Hook:** "'We'll do smart home later.' Famous last words."
+- **Best for:** BTO owners. Pairs with story 11.
+
+---
+
+# BANK E · PARTNERS (credibility stories)
+
+### 26. The Swarovski certificate
+- **Spine:** Lusano uses 100% genuine Swarovski crystals, and Swarovski certifies it.
+- **Hook:** "Is it real Swarovski? Here's the certificate."
+- **30s:** People often ask if the crystals are real. Lusano is a certified Swarovski Branding Partner. Swarovski certifies that Lusano meets its standards and uses 100% genuine Swarovski crystals. You can see the certificate on our website.
+- **Best for:** answering doubts, premium buyers. Pairs with stories 4 and 6.
+
+### 27. The smart lock partner
+- **Spine:** Pick your lock at any MyDigitalLock outlet, and we connect it to your home.
+- **Hook:** "Your front door can join your smart home too."
+- **30s:** Maxsen is the exclusive smart home partner of MyDigitalLock. Choose your Lenovo smart lock at any of their 20+ outlets across Singapore, and we link it into your Maxsen home.
+- **Best for:** MyDigitalLock customers, joint promotions
+
+### 28. Works with what you already use
+- **Spine:** Maxsen works with the voice assistant and app you already use.
+- **Hook:** "'Hey Google, good morning.'"
+- **30s:** Maxsen runs on the Smart Life app and works with Google Assistant, Amazon Alexa and Apple Siri. Through our Matter gateway it can also join Apple Home and Google Home. So you can say "Alexa, turn on Movie" and the whole room changes.
+- **Best for:** Apple and Google households, tech-curious buyers
+
+---
+
+# BANK F · STORY CAPTURE (keep the bank growing)
+The best stories come from real life, so collect them every week. Take 5 minutes every Friday and answer:
+
+1. **Which customer reacted well this week?** What did they say? *(Ask permission before sharing.)* → Bank A, story 2
+2. **What went wrong this week, and how did we fix it?** → Bank A, story 3 or Bank B
+3. **What question did someone ask more than once?** → Bank D
+4. **What moment at home did a customer describe?** → Bank C
+5. **Any new partner, milestone or first?** → Bank A, story 4 or Bank E
+6. **What photo or video did we take?** → attach it to the story card
+
+Save each answer as a new card using the same parts: spine, hook, 10s, 30s, end line, best for.
+
+---
+
 ## HOW TO RECYCLE STORIES
 
 ### Way 1: Change the length
@@ -186,6 +379,29 @@ Example: story 6 (Lusano) turned into a month of content.
 
 **Monthly rhythm:** one core story, two product stories and one proof story. That's about one post a week without
 running out of ideas.
+
+### Way 6: Match the bank to the channel
+
+| Channel | Best banks | Why |
+|---|---|---|
+| Instagram / TikTok | A (products), C (life at home) | Visual and relatable |
+| Website Journal / Google | D (myth-busting), C | Answers what people search for |
+| LinkedIn | A (belief, setback), B | Founder and business credibility |
+| Showroom conversation | A, B, E | Builds trust face to face |
+| WhatsApp to designers | B, D | Practical and saves them hassle |
+| Ads | A (product hooks), B (reviews) | Short hooks and proof |
+| Seasonal posts | C (festive, prayer space) | Timed to the calendar |
+
+### Way 7: A 4-week content rotation using all the banks
+
+| Week | Bank | Example |
+|---|---|---|
+| 1 | A · Product | Story 6: crystal close-up |
+| 2 | C · Life at home | Story 15: the 2 a.m. walk |
+| 3 | D · Myth-busting | Story 21: "no neutral wire" |
+| 4 | B · Trust | Story 9: five visits carousel |
+
+Repeat with the next story in each bank. With 28 stories, that's about 7 months before anything repeats.
 
 ---
 
