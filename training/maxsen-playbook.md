@@ -17,6 +17,7 @@ Anything marked **needs owner** must not be published until the owner decides.
 | "I did X so you don't have to" titles | [JY] ✅ | "We tested 100+ laminates so you don't have to." | to try |
 | Open on pain, move to transformation | [JY] 🟡 | Plain white plastic switch → Lusano in laminate and crystal | to try |
 | Contrarian / myth-busting openers | [JY] 🟡 | "Your smart home isn't stupid. Your walls are concrete." | to try |
+| "Bad → better → best" progression | [JY] 🟡 | "Bad, better, best switch for your entrance": plastic → plain smart switch → Lusano laminate + crystal | to try |
 | Name the offer or freebie well: naming drives engagement most | [AH] 🟡 | See MAGIC naming (section 3) | to try |
 
 ## 2. Story structure
@@ -88,6 +89,9 @@ Anything marked **needs owner** must not be published until the owner decides.
 | 100 video rule: 20 posts → keep top 20% → repeat 5× | [JY] ✅ | First 20 silent reels from the story bank → top 4 → 5 variations each | to try |
 | Silent film reels for reach | [JY] 🟡 | "Three years" reel; no face needed | to try |
 | Signature series | [JY] ✅ | "Laminate of the day" (100+ episodes); "Visit 1 of 5" | to try |
+| "Save and fill in" formula captions | [JY] ✅ | Caption planner: "Living room: ___ scene. Bedroom: ___. Entrance: ___ keys." Save it → BTO plan | to try |
+| Comment-to-commit CTA | [JY] ✅ | "Collecting BTO keys this year? Comment 'KEYS' for the plan-before-carpentry checklist" (only promise what you'll send) | to try |
+| Launch: "live now" + limited early-bird reward | [JY] ✅ | Laminate launch: reward for the first [number] showroom bookings | needs owner |
 | A 21-post launch sprint | [JY] 🟡 | 3 weeks × 7 posts for the laminate launch | to try |
 
 ## 6. Sales conversations (showroom, calls)
@@ -138,4 +142,5 @@ Anything marked **needs owner** must not be published until the owner decides.
 3. **Referral reward:** what would you give clients or IDs who refer?
 4. **Real capacity:** how many installs can you take per month? (only used if true)
 5. **Laminate matching:** can customers match their carpentry laminate?
+7. **Early-bird reward:** for the laminate launch, what reward, and for how many bookings?
 6. **Continuity:** would you offer an ongoing service or maintenance plan?

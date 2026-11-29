@@ -103,3 +103,35 @@ on-camera tips, or why #juns4wins is a series. Search only returned general advi
 ## 2026-11-29 13:26 UTC (21:26 SGT) · Slot
 **Angles tried:** repurposing one video across platforms; examples of his vulnerable first lines. Nothing specific to
 him found (general advice only), so nothing logged.
+
+---
+
+## 2026-11-29 13:32 UTC (21:32 SGT) · Slot
+**Angles tried:** caption calls to action and commitment comments; how he launches products. The new searches were thin,
+so the findings below come from his own TikTok captions, which showed up in earlier searches but weren't logged yet.
+
+1. **"Save and fill in" formula captions** *(confirmed: his own TikTok caption)*
+   He posts a fill-in-the-blank formula in the caption and asks people to save it, e.g. "Save and fill out the formula
+   below", with blanks for each part.
+   - Source: [TikTok: #juns4wins formula](https://www.tiktok.com/@jun_yuh/video/7416913226702589215)
+   - **Maxsen:** a "Plan your switches" caption people save: "Living room: ___ scene for evenings. Bedroom: ___ for
+     night. Entrance: ___ keys." Saves tell the algorithm the post is useful, and the planner leads to the BTO plan.
+
+2. **Comment-to-commit calls to action** *(confirmed: his own TikTok caption)*
+   "Following & commenting 'MY MONTH' is your commitment… I'll personally hold you accountable!!" The comment is a small
+   public commitment, which also boosts the post.
+   - Source: [TikTok: "MY MONTH"](https://www.tiktok.com/@jun_yuh/video/7511199991604497710)
+   - **Maxsen:** "Collecting your BTO keys this year? Comment 'KEYS' and we'll send you the plan-before-carpentry
+     checklist." Only promise what you'll actually send.
+
+3. **Product launch: "live now" + a limited early-bird reward** *(confirmed: his own TikTok caption)*
+   For a Notion template: "LIVE NOW!! First 1000 people will receive an exclusive discount. Link in bio."
+   - Source: [TikTok: Notion template launch](https://www.tiktok.com/@jun_yuh/video/7427334785376242974)
+   - **Maxsen:** the laminate launch could use a real, limited early-bird reward, e.g. for the first [number] showroom
+     bookings. The reward and number are the owner's decision, and it must be honoured exactly as stated.
+
+4. **"Bad → best" progression** *(reported: a third-party profile of his captions)*
+   His captions often frame advice as a progression from a bad version to the best version.
+   - Source: [Socialpruf: @jun_yuh](https://socialpruf.com/tiktok/jun_yuh)
+   - **Maxsen:** "Bad, better, best switch for your entrance": plastic switch → plain smart switch → Lusano in laminate
+     and crystal.
