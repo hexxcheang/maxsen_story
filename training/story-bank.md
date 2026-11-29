@@ -52,10 +52,18 @@ A good piece of content usually uses one of each.
 
 ### 1. The belief
 - **Spine:** Switches and lights are what you touch and see most at home, so they should be beautiful.
-- **Hook:** "You touch your light switch every day. When did you last look at it?"
-- **10s:** The thing you touch most in your home is usually the ugliest. We make smart switches and lights that are beautiful, not just smart.
-- **30s:** Switches and lights are the things you see and touch most at home, and most of them are designed to be ignored. I think they should be beautiful. So we design smart switches in materials like Swarovski crystal, mother-of-pearl and Italian Fenix laminate, and now we're doing the same for lighting. Beautiful on the outside, and properly smart on the inside.
-- **2 min (beats):** hook → most switches are an afterthought → right after NUS (mechanical engineering), you started building the ones you wished existed → how it shows in the products (stories 5, 6) → beautiful *and* smart (story 7) → now lighting (story 8) → 4 years in, hundreds of homes → end line
+- **Hook:** "Think about the last thing you touch before you sleep."
+- **10s:** People spend weeks choosing their sofa and their marble, then put a cheap plastic switch on the wall. It's the thing they touch most. We make it beautiful.
+- **30s (v2):**
+  > Think about the last thing you touch before you sleep. It's probably a light switch, and it's probably a piece of white plastic nobody really chose.
+  > People spend weeks choosing their sofa, their marble, their timber. Then the switch, the one thing they touch every single day, goes up as an afterthought.
+  > That bothered me. So straight after NUS, I started designing switches worth touching: Swarovski crystal, mother-of-pearl, Italian laminate.
+  > And they had to be properly smart, because a beautiful switch that keeps disconnecting is just jewellery.
+  > A beautiful home deserves beautiful intelligence.
+- **30s (v1, simpler):** Switches and lights are the things you see and touch most at home, and most of them are designed to be ignored. I think they should be beautiful. So we design smart switches in materials like Swarovski crystal, mother-of-pearl and Italian Fenix laminate, and now we're doing the same for lighting. Beautiful on the outside, and properly smart on the inside.
+- **Why v2 is stronger:** it opens on a moment everyone has (the last touch before sleep), has a contrast (weeks on the sofa vs a switch as an afterthought), shows a person who cared ("That bothered me"), and has a line people can repeat ("just jewellery").
+- **To make it a 10/10:** replace "That bothered me" with the real moment you first noticed it. [the moment]
+- **2 min (beats):** hook → the sofa-vs-switch contrast → [the moment you noticed] → right after NUS, you started building the ones you wished existed → how it shows in the products (stories 5, 6) → beautiful *and* smart, "just jewellery" (story 7) → now lighting (story 8) → 4 years in, hundreds of homes → end line
 - **Proof:** Lusano+ Prestige and Noble, Halo, Nova+ Pro; certified Swarovski Branding Partner; hundreds of homes in 4 years
 - **End line:** "A beautiful home deserves beautiful intelligence."
 - **Best for:** everyone: first meetings, homeowners, interior designers, social content, brand videos
