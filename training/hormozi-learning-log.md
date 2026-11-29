@@ -179,3 +179,27 @@ give-ask ratio; referrals; warm outreach and ACA; proof-promise-plan.
    - Source: [The Game: Part 5, Cold Outreach](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-5-cold-outreach-100m-leads-book)
    - **Maxsen:** for interior design firms you haven't worked with: mention one of their real projects, then offer
      something useful straight away, such as a laminate and lighting session at the showroom for their next client.
+
+---
+
+## 2026-11-29 13:26 UTC (21:26 SGT) · Slot (timer restarted after a container restart)
+**Angles tried:** retention and onboarding; collecting proof and testimonials.
+
+1. **Before-and-after proof at every job** *(reported: summary of his episode scaling a moving company; "Proof > Promise" is his own line)*
+   He recommends filming a before-and-after video at every job, with the client's review, because prospects see the
+   result directly, which beats written reviews. Keep proof fresh, and collect lots of it: "The guy with 1000
+   testimonials will get more customers."
+   - Sources: [Scaling a $300K Moving Company](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-07-14-episode-summary-scaling-a-300k-moving-company-in-60-minutes),
+     [Stop Making So Many Promises, Show More Proof](https://podscripts.co/podcasts/the-game-with-alex-hormozi/stop-making-so-many-promises-show-more-proof-ep-730),
+     [Acquisition.com: Proof > Promise](https://www.acquisition.com/mozi-money-minute/trade-time-for-money-0)
+   - **Maxsen:** at every install, film the same wall before (old switch) and after (Maxsen), plus the first press at
+     handover, with the client's permission. It feeds the scene library, proof posts and "Visit 1 of 5".
+
+2. **Onboarding decides retention** *(reported: secondary summaries)*
+   Summaries say customers form a lasting impression in the first day, and a fast first win plus personal check-ins in
+   the first month reduce churn.
+   - Sources: [Watch this to keep more customers](https://rosetta.to/u/alexhormozi/watch-this-to-keep-more-customers),
+     [How to Get Your Customers to Stay Forever](https://sozai.app/transcript/get-customers-to-stay-forever/)
+   - **Maxsen:** a smart home isn't a subscription, but the same idea applies to happiness and referrals: make Visit 1
+     feel organised and calm, and give the client a "first win" early (e.g. seeing their switch and laminate choice
+     confirmed). Then check in [after handover, timing to be set by the owner] to re-tune scenes and ask for a referral.

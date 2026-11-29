@@ -106,6 +106,8 @@ Anything marked **needs owner** must not be published until the owner decides.
 | **Explain** concerns | Price, wiring (no neutral), timing with the ID. Answer with the five visits and Ark switches. |
 | **Reinforce** the decision | "Good choice planning before carpentry. That's the point where it's easiest to get right." |
 
+| Onboarding: calm first visit, early first win, check-in later | [AH] 🟡 | Organised Visit 1; confirm their switch + laminate choice early; post-handover check-in [timing: owner] to re-tune scenes and ask for a referral | needs owner |
+
 ## 7. Delivery and confidence
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
@@ -124,6 +126,7 @@ Anything marked **needs owner** must not be published until the owner decides.
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
 | Raise perceived likelihood of success | [AH] ✅ | Swarovski certificate, 5.0 rating (check count), hundreds of homes, real home stories | to try |
+| Before-and-after at every job; keep proof fresh and plentiful | [AH] 🟡 ("Proof > Promise" ✅) | Film the same wall before (old switch) and after (Maxsen) + the first press at handover, with permission, at every install | to try |
 | Promises sound alike; proof is unique. Use proof that's hard to fake. | [AH] 🟡 | Real install footage, the certificate, named reviews (with permission) | to try |
 | Talk to the audience; turn repeated questions into content | [JY] ✅ | Reply to every comment and DM; repeated questions → myth-busting posts | to try |
 

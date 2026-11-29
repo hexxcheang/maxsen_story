@@ -97,3 +97,9 @@ on-camera tips, or why #juns4wins is a series. Search only returned general advi
    - **Maxsen:** What = "a beautiful home deserves beautiful intelligence", with pillars from the story bank (products,
      life at home, myth-busting, how we work). Who = new BTO couples before carpentry, condo owners, landed homes, and
      interior designers. The brand's point of view (beautiful *and* smart) is the niche, not "smart switches".
+
+---
+
+## 2026-11-29 13:26 UTC (21:26 SGT) · Slot
+**Angles tried:** repurposing one video across platforms; examples of his vulnerable first lines. Nothing specific to
+him found (general advice only), so nothing logged.
