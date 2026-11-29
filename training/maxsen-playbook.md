@@ -142,5 +142,5 @@ Anything marked **needs owner** must not be published until the owner decides.
 3. **Referral reward:** what would you give clients or IDs who refer?
 4. **Real capacity:** how many installs can you take per month? (only used if true)
 5. **Laminate matching:** can customers match their carpentry laminate?
-7. **Early-bird reward:** for the laminate launch, what reward, and for how many bookings?
 6. **Continuity:** would you offer an ongoing service or maintenance plan?
+7. **Early-bird reward:** for the laminate launch, what reward, and for how many bookings?
