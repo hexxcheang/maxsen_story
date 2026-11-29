@@ -28,7 +28,7 @@ Product facts come from maxsen.sg. **[Brackets]** mark details only the owner ca
 | 1 | The belief | Core: why we exist | Ready |
 | 2 | A real home | Proof | Needs a real customer story |
 | 3 | The setback | Proof | Needs a real setback |
-| 4 | The proud moment | Proof | Needs owner's pick and how it happened |
+| 4 | The proud moment: three years of laminate | Proof | Draft ready, needs what made it take three years |
 | 5 | The ring (Halo) | Product | Ready |
 | 6 | The jewel (Lusano) | Product | Ready |
 | 7 | The tree (the network) | Product | Ready |
@@ -95,14 +95,32 @@ A good piece of content usually uses one of each.
 - **Best for:** building trust, founder interviews, LinkedIn, answering "why should I trust you?"
 - **Tip:** setbacks make success believable. Pick one that shows you learned, not one that scares customers.
 
-### 4. The proud moment
-- **Candidates:** becoming a certified Swarovski Branding Partner; becoming the exclusive smart home partner of MyDigitalLock; [your first landed home]; [other]
-- **Questions to answer:**
-  1. Which one are you proudest of?
-  2. How did it happen? Who reached out, and what did it take?
-  3. What did it mean to you?
-- **Template 30s:** "[How it started]. [What it took]. When [the moment it happened], [what you felt]."
-- **Best for:** milestones, partnership announcements, press
+### 4. The proud moment: three years of laminate
+*Owner's facts: Maxsen started designing switches with Formica laminates, prepared for about 3 years before launch,
+and now offers them with Swarovski crystals and a selection of 100+ laminates.*
+
+- **Spine:** We spent three years getting laminate switches right, and now your switch can belong to your home.
+- **Hook options:**
+  - "We spent three years on one light switch before we launched it."
+  - "100+ laminates. Genuine Swarovski crystal. Three years in the making."
+  - "Your switch has never matched your home. Until now." *(see check 2)*
+- **10s:** We spent three years developing switches in Formica laminate. Now they come in 100+ laminates, edged with genuine Swarovski crystals.
+- **30s:**
+  > We started designing switches in Formica laminate [about 3 / 4 years ago].
+  > Then we spent three years getting it right. [What was hard: e.g. cutting it precisely, the edges, making it last].
+  > We could have launched earlier. We didn't, because a switch you touch every day has to be perfect.
+  > Today, Lusano comes in more than 100 laminates, edged with genuine Swarovski crystals.
+  > A switch that finally belongs to your home.
+- **2 min (beats):** the belief (story 1) → the idea: why laminate → the three years [the real problems, the failed samples, the moment it finally worked] → the decision to wait → the launch: 100+ laminates + Swarovski → what it means for a home [matching carpentry?] → end line
+- **Proof:** 3 years of development; 100+ laminates; certified Swarovski Branding Partner; laminates such as Formica and Italian Fenix
+- **End line:** "A switch that belongs."
+- **Best for:** the launch, press, LinkedIn, interior designers, premium buyers
+- **Checks before using:**
+  1. **"First":** only say "the first to design switches with Formica laminate" if you can prove it (e.g. first in Singapore, with evidence). Advertising claims like this have to be backed up. Without proof, leave "first" out. The three-year story is strong enough without it.
+  2. **Matching carpentry:** can customers choose the same laminate as their cabinets or walls? If yes, that's the biggest benefit and should lead. If not, don't imply it.
+  3. **Website:** maxsen.sg doesn't mention the 100+ laminates or the three years yet. Update it before the launch so posts and site match.
+- **Still need:** [what made it take three years] [one moment when it finally worked]
+- **Other proud moments for later:** becoming a certified Swarovski Branding Partner; becoming the exclusive smart home partner of MyDigitalLock
 
 ---
 
