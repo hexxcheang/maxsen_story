@@ -4,65 +4,128 @@ Everything learned from Jun Yuh and Alex Hormozi, **classified by skill** and **
 Maxsen is kept. Raw notes and sources are in `jun-yuh-learning-log.md`, `hormozi-learning-log.md` and
 `learn-from-jun-yuh.md`.
 
-**Tags:** [JY] Jun Yuh · [AH] Alex Hormozi · ✅ confirmed · 🟡 reported · **Status:** to try / in use
-
-**Facts rule:** the Maxsen examples only use facts the owner or maxsen.sg has confirmed. Anything not yet confirmed is in [brackets].
+**Tags:** [JY] Jun Yuh · [AH] Alex Hormozi · ✅ confirmed · 🟡 reported · **Status:** to try / in use / needs owner
+**Facts rule:** Maxsen examples only use facts the owner or maxsen.sg has confirmed. Anything unconfirmed is in [brackets].
+Anything marked **needs owner** must not be published until the owner decides.
 
 ---
 
 ## 1. Hooks and openings
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
-| Hook = get attention through topic, headline and format | [AH] ✅ | "Think about the last thing you touch before you sleep." | to try |
+| Hook = attention through topic, headline and format | [AH] ✅ | "Think about the last thing you touch before you sleep." | to try |
 | "I did X so you don't have to" titles | [JY] ✅ | "We tested 100+ laminates so you don't have to." | to try |
-| Open on pain, then move to transformation | [JY] 🟡 | Plain white plastic switch → Lusano in laminate and crystal | to try |
+| Open on pain, move to transformation | [JY] 🟡 | Plain white plastic switch → Lusano in laminate and crystal | to try |
 | Contrarian / myth-busting openers | [JY] 🟡 | "Your smart home isn't stupid. Your walls are concrete." | to try |
+| Name the offer or freebie well: naming drives engagement most | [AH] 🟡 | See MAGIC naming (section 3) | to try |
 
 ## 2. Story structure
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
-| Problem → Pursuit → Payoff (3P). Flat without all three. | [JY] ✅ | Laminate launch: switch nobody chose → 3 years of development [the hard part] → 100+ laminates + Swarovski | to try |
-| Retain with lists, steps or stories; reward the viewer's time | [AH] ✅ | Every reel ends with a payoff: the reveal, or one useful tip | to try |
+| Problem → Pursuit → Payoff. Flat without all three. | [JY] ✅ | Laminate launch: switch nobody chose → 3 years of development [the hard part] → 100+ laminates + Swarovski | to try |
+| Hook → Retain → Reward; reward the viewer's time | [AH] ✅ | Every reel ends with a payoff: the reveal or one useful tip | to try |
+| "Posting your wins won't build an audience" | [JY] ✅ | Don't only post finished homes; post the struggle and the middle | to try |
 | Three depths: safe → real → raw | [JY] 🟡 | "We launched 100+ laminates" → "It took 3 years" → [the moment it nearly failed] | to try |
-| Find stories with the LIFE wheel | [JY] 🟡 | Use the story bank and the Friday story capture (`story-bank.md`, Bank F) | in use |
-| One concrete object carries the story | [JY] ✅ | [The first failed laminate sample] | to try |
+| One concrete object carries the story | [JY] ✅ | [The first failed laminate sample] | needs owner |
+| A "why" built on visible impact | [JY] 🟡 | NUS engineering → building something you can see in real homes. Payoff shot: press, room changes. | to try |
+| Find stories with the LIFE wheel; capture weekly | [JY] 🟡 | Story bank + Friday story capture (`story-bank.md`, Bank F) | in use |
 
 ## 3. Offers
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
 | Value = (dream outcome × likelihood) ÷ (time × effort) | [AH] ✅ | Dream: a beautiful home, one touch. Likelihood: hundreds of homes, 5.0 reviews, Swarovski certificate. Time: five planned visits. Effort: "recommendations, not homework", in-house electricians. | to try |
-| Give a free taster before the paid offer | [JY] 🟡 | Free laminate and lighting consultation at the Tampines showroom | to try |
+| Grand Slam Offer: list problems → solutions → trim → stack | [AH] 🟡 | Name each part of the five visits instead of "installation included" (see below) | to try |
+| Pitch the core first, then add bonuses | [AH] 🟡 | Core: switches + lighting installed. Bonuses: [owner to choose, e.g. a scene design session] | needs owner |
+| Lead magnets: reveal a problem / sample / one step | [AH] 🟡 | See lead magnets below | to try |
+| Free taster before the paid offer | [JY] 🟡 | Free showroom visit to touch the laminates and see 1,800 K light | to try |
+| MAGIC naming: Magnet, Avatar, Goal, Interval, Container (use 3–5) | [AH] ✅ | "[Launch] Lusano Laminate Collection for New BTO Homes: plan before carpentry" | to try |
+| Guarantees: unconditional or tied to things you control | [AH] ✅ | e.g. scene re-tuning after handover within [period] | needs owner |
+| Urgency (time) and scarcity (quantity), only when real | [AH] 🟡 | BTO key collection cohorts; "plan before carpentry"; festive seasons; launch bonus window; [monthly install capacity] | needs owner |
+
+**The Maxsen stack (draft, from facts on maxsen.sg):**
+| Homeowner problem | Named part of the offer |
+|---|---|
+| "Where should every switch and light go?" | Visit 1: site coordination and planning, with your ID and contractor |
+| "Is my wiring ready?" (no-neutral boxes) | Visit 2: electrical inspection, plus Ark switches that work with or without neutral |
+| "Will it look right?" | Choose from Halo, Lusano (100+ laminates, Swarovski crystal), Nova+ Pro |
+| "Will it stay connected through concrete?" | One Zigbee network through the Maxsen gateway; Wi-Fi planned for concrete walls |
+| "Who sets it all up?" | Visit 4: integration and default scenes |
+| "Will it suit how we live?" | Visit 5: your personal scenes, tuned with you at handover |
+| "Who fixes problems mid-renovation?" | In-house electricians stay with your project |
+
+**Lead magnets for Maxsen:**
+| Type | Maxsen lead magnet | Leads to |
+|---|---|---|
+| Reveal a problem | "Is your switch box ready for smart switches?" (a quick checklist on neutral wires) | Visit 2 / Ark switches |
+| Sample / trial | See and touch 100+ laminates and 1,800 K light at the Tampines showroom | Lusano + Light Alchemist |
+| One step of many | "Your BTO switch and lighting plan, before carpentry" | The five visits |
 
 ## 4. Getting leads (channels)
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
-| Core Four: warm outreach, free content, cold outreach, paid ads | [AH] ✅ | Warm: past clients, IDs, contractors. Content: story bank, silent film reels. Cold: new ID firms, BTO/condo groups. Ads: Meta ads to new home owners. | to try |
+| Core Four: warm outreach, free content, cold outreach, paid ads | [AH] ✅ | Warm: past clients, IDs, contractors. Content: story bank, silent reels. Cold: new ID firms. Ads: Meta to new BTO/condo owners. | to try |
 | Master one channel before adding another | [AH] 🟡 | Start with warm outreach to interior designers | to try |
+| Warm outreach daily with ACA: Acknowledge, Compliment, Ask | [AH] 🟡 | WhatsApp template below. Volume: [what's realistic for you] | to try |
+| Referrals compound; most businesses never ask | [AH] 🟡 | Ask at Visit 5 handover; track referrals in a spreadsheet; reward = [owner's choice] | needs owner |
+| Content must lead to revenue, not just reach | [JY] ✅ | Every post points to the showroom, WhatsApp or packages page | to try |
+
+**ACA WhatsApp template (interior designer you've worked with):**
+> Hi [name], hope [the project / your week] is going well. *(Acknowledge)*
+> The [specific project you did together] still comes up when we show clients what laminate and lighting can do. *(Compliment)*
+> We've just launched Lusano in 100+ laminates with Swarovski crystals. Would you like to see them at the showroom for any upcoming projects? *(Ask)*
 
 ## 5. Content strategy and calendar
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
-| 3-1-2-1 week: Attract 3, Nurture 1, Position 2, Convert 1 | [JY] 🟡 | See `learn-from-jun-yuh.md` Part 3 for the mapped week | to try |
-| Silent film reels for reach (no talking) | [JY] 🟡 | "Three years" reel; no face needed | to try |
+| Attract → Nurture → (Position) → Convert | [JY] ✅ (3-1-2-1 split 🟡) | 3 Attract, 1 Nurture, 2 Position, 1 Convert a week (or the same ratio over two weeks) | to try |
+| Give until they ask; ask rarely | [AH] ✅ | Only 1 in 7 posts asks for a booking | to try |
+| 100 video rule: 20 posts → keep top 20% → repeat 5× | [JY] ✅ | First 20 silent reels from the story bank → top 4 → 5 variations each | to try |
+| Silent film reels for reach | [JY] 🟡 | "Three years" reel; no face needed | to try |
 | Signature series | [JY] ✅ | "Laminate of the day" (100+ episodes); "Visit 1 of 5" | to try |
+| A 21-post launch sprint | [JY] 🟡 | 3 weeks × 7 posts for the laminate launch | to try |
 
 ## 6. Sales conversations (showroom, calls)
-*Nothing classified yet.*
+| Skill | Source | Maxsen version | Status |
+|---|---|---|---|
+| CLOSER: Clarify, Label, Overview, Sell the vacation, Explain, Reinforce | [AH] ✅ (step wording varies) | Showroom guide below | to try |
+| Proof → Promise → Plan; proof first | [AH] 🟡 | Show a real install or the Swarovski certificate before talking features | to try |
+
+**Showroom conversation guide (CLOSER):**
+| Step | What to do at Maxsen |
+|---|---|
+| **Clarify** why they're here | "What brought you in today? New BTO, condo or renovation?" |
+| **Label** the problem | "So you want it to look beautiful and actually work, without managing five contractors." |
+| **Overview** past attempts | "Have you tried smart devices before? What happened?" (Often: Wi-Fi drops, apps nobody uses) |
+| **Sell the vacation** | Don't explain Zigbee. Press "Evening" and let them feel the room change. Hand them a Lusano. |
+| **Explain** concerns | Price, wiring (no neutral), timing with the ID. Answer with the five visits and Ark switches. |
+| **Reinforce** the decision | "Good choice planning before carpentry. That's the point where it's easiest to get right." |
 
 ## 7. Delivery and confidence
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
 | Consistency beats perfection; he started not well-spoken on a broken phone | [JY] ✅ | Practice ladder in `storytelling-plan.md`; one take a day | to try |
+| Never miss a day (5 years straight) | [JY] ✅ | Realistic version: never miss a scheduled post day | to try |
 
 ## 8. Systems and production
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
-| "Complexity kills consistency" | [JY] ✅ | Fewer posts before a heavier system | to try |
+| "Complexity kills consistency"; consistency is a systems problem | [JY] ✅ | Fewer posts before a heavier system | to try |
 | Batch in three phases: plan, film, edit | [JY] 🟡 | Monday plan, one filming afternoon, 30 min a day editing | to try |
 | Scene library of labelled B-roll | [JY] 🟡 | 12 folders (see `learn-from-jun-yuh.md`) | to try |
+| Track what works (top 20%) | [JY] ✅ | A simple sheet: post, type, views, saves, enquiries | to try |
 
 ## 9. Proof and trust
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
 | Raise perceived likelihood of success | [AH] ✅ | Swarovski certificate, 5.0 rating (check count), hundreds of homes, real home stories | to try |
+| Promises sound alike; proof is unique. Use proof that's hard to fake. | [AH] 🟡 | Real install footage, the certificate, named reviews (with permission) | to try |
 | Talk to the audience; turn repeated questions into content | [JY] ✅ | Reply to every comment and DM; repeated questions → myth-busting posts | to try |
+
+---
+
+## Open decisions for the owner
+1. **Guarantee:** do you want one, and what can you safely promise?
+2. **Bonuses:** what extras could you add to the launch offer?
+3. **Referral reward:** what would you give clients or IDs who refer?
+4. **Real capacity:** how many installs can you take per month? (only used if true)
+5. **Laminate matching:** can customers match their carpentry laminate?

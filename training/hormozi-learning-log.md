@@ -40,3 +40,87 @@ The classified, Maxsen-customised version lives in `maxsen-playbook.md`.
      your switches before carpentry". It's the same idea as Jun Yuh's 3P, from the viewer's side.
 
 **Lead magnets** came up only as a chapter title ("bar snacks" in one set of notes). Next Hormozi run should cover them.
+
+---
+
+## 2026-11-29 06:50 UTC (14:50 SGT) · Burst: 8 sessions, run on request
+**Angles tried:** lead magnets; Grand Slam Offer and bonuses; guarantees; scarcity and urgency; MAGIC naming; CLOSER;
+give-ask ratio; referrals; warm outreach and ACA; proof-promise-plan.
+
+1. **Lead magnets** *($100M Leads; three types agreed across summaries, reported)*
+   A lead magnet is a complete solution to a narrow problem, given free or cheap. It should reveal the next problem your
+   core offer solves. Three types: **reveal a problem**, **free trial or sample**, **one step of a multi-step process**.
+   Naming drives engagement more than anything else.
+   - Sources: [Shortform](https://www.shortform.com/blog/?p=146297), [Free Stuff Sells, Ep 566](https://globalplayer.com/podcasts/episodes/7DroGZ3),
+     [Lead Magnet Mastery summary](https://recapio.com/digest/100m-leads-lead-magnet-mastery-alex-hormozi-by-ilia-zhuravlev)
+   - **Maxsen:** reveal a problem: "Is your HDB switch box ready for smart switches?" (the no-neutral check). Sample:
+     see and touch the laminates and 1,800 K light at the showroom. One step: "Your BTO switch and lighting plan, before
+     carpentry."
+
+2. **Grand Slam Offer: problems → solutions → trim and stack** *($100M Offers; reported, one detailed note)*
+   Identify the dream outcome, list every problem the customer faces, list solutions, trim to the best, then stack them.
+   An offer split into named parts is valued more than one lump. Pitch the core first, then add the bonuses.
+   - Sources: [Reading notes: $100M Offers](https://publish.obsidian.md/aidanhelfant/Literature+Notes/Readwise/%F0%9F%93%9ABooks/%24100M+Offers),
+     [Readingraphics summary](https://readingraphics.com/book-summary-100m-offers-alex-hormozi/)
+   - **Maxsen:** list a homeowner's problems (which switch? does it match my ID's design? my wiring? Wi-Fi through
+     concrete? who sets the scenes? who coordinates?). Most solutions already exist in the five visits. Name each part
+     and show the stack instead of "installation included".
+
+3. **Guarantees** *($100M Offers, Part 6; confirmed that unconditional vs conditional is a chapter segment)*
+   Unconditional = a simple promise or money back. Conditional = tied to results or service the business can influence.
+   Summaries say stronger guarantees often lift conversion more than they cost in refunds.
+   - Sources: [The Game: Part 6, $100M Offers](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-6-100m-offers-book),
+     [SuperSummary section 4](https://www.supersummary.com/100m-offers/section-4-summary/)
+   - **Maxsen:** an owner decision. Ideas to consider: a service guarantee you control, e.g. re-tuning scenes after
+     handover within a set period. Don't advertise any guarantee until the owner sets it.
+
+4. **Scarcity vs urgency** *($100M Offers; reported)*
+   Scarcity is about quantity; urgency is about time. Four ethical urgency types: cohorts, rolling seasonal, a window on
+   price or bonuses, and opportunities that genuinely end. Capacity caps are a form of scarcity.
+   - Sources: [SuperSummary section 4](https://www.supersummary.com/100m-offers/section-4-summary/),
+     [Shortform](https://shortform.com/blog/?p=134512)
+   - **Maxsen:** only use real limits: BTO key collection dates (a natural cohort), plan before carpentry (a real deadline),
+     festive seasons (rolling seasonal), a launch bonus window for the laminates, and real install capacity per month
+     [owner's number].
+
+5. **MAGIC offer naming** *($100M Offers; confirmed across his podcast and summaries)*
+   Magnet (the reason why), Avatar (who it's for), Goal (the result), Interval (time), Container (what it's called).
+   Use 3 to 5 of them. Built for local B2C, where headlines change often.
+   - Sources: [The M.A.G.I.C Offer Formula, Ep 562](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-magic-offer-formula-ep-562),
+     [Shortform: MAGIC formula](https://www.shortform.com/blog/alex-hormozi-magic-formula/)
+   - **Maxsen:** "[Launch] Lusano Laminate Collection for New BTO Homes: plan before carpentry". The underlying package stays
+     the same; only the name changes for the season or audience.
+
+6. **CLOSER sales conversation** *(confirmed that it's his; sources differ slightly on the steps)*
+   Commonly: Clarify why they're here, Label the problem, Overview past attempts, Sell the vacation (the outcome, not the
+   process), Explain away concerns, Reinforce the decision.
+   - Sources: [I Taught 116+ Salesmen My Closing Framework](https://rosetta.to/u/alexhormozi/i-taught-116-salesmen-my-closing-framework),
+     [11x guide](https://www.11x.ai/guides/alex-hormozi-sales-training-method)
+   - **Maxsen:** a showroom conversation guide. See playbook section 6.
+
+7. **"Give until they ask"** *(confirmed: his podcast episodes "Give More, Ask Less")*
+   He reframes "give, give, give, ask" as giving until the audience asks. He cites platform norms around four posts per ad.
+   - Source: [Give More, Ask Less, Ep 568](https://podscripts.co/podcasts/the-game-with-alex-hormozi/give-more-ask-less-building-goodwill-and-making-money-ep-568)
+   - **Maxsen:** matches the 3-1-2-1 week, where only 1 in 7 posts asks for a booking.
+
+8. **Referrals** *($100M Leads, Part 8; reported details)*
+   Referrals compound. Most businesses fail at them because the product isn't good enough or they never ask. Make the
+   ask an offer. Track who refers.
+   - Sources: [The Game: Part 8, Customer Referrals](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-8-customer-referrals-100m-leads-book),
+     [Growth flywheel, Ep 790](https://podscripts.co/podcasts/the-game-with-alex-hormozi/4-ways-to-build-a-growth-flywheel-for-your-business-ep-790)
+   - **Maxsen:** ask at Visit 5 (handover), when the owners first press "Evening". Track referrals from clients and IDs
+     in a spreadsheet. Any referral reward is the owner's decision.
+
+9. **Warm outreach with ACA** *($100M Leads, Part 3; reported details)*
+   List everyone you know. Reach out daily (summaries say 100 a day, up to 3 attempts). Use Acknowledge, Compliment, Ask,
+   with one genuine personal line.
+   - Sources: [The Game: Part 3, Warm Outreach](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-3-warm-outreach-100m-leads-book),
+     [First 5 Customers, Ep 571](https://podscripts.co/podcasts/the-game-with-alex-hormozi/from-zero-to-hero-how-to-get-your-first-5-customers-ep-571)
+   - **Maxsen:** WhatsApp past clients and interior designers with ACA. See playbook section 4.
+
+10. **Proof → Promise → Plan** *(reported; several summaries agree)*
+    Lead with proof, because everyone's promise sounds the same but proof is unique. Use the proof hardest to fake.
+    - Sources: [AmpiFire: Proof, Promise, Plan](https://ampifire.com/blog/alex-hormozi-proof-promise-plan-framework-to-sell-your-idea/),
+      [12 Persuasion Hacks, Ep 888](https://podscripts.co/podcasts/the-game-with-alex-hormozi/12-persuasion-hacks-i-use-to-sell-anything-ep-888)
+    - **Maxsen:** ads open on real install footage or the Swarovski certificate (proof), then "beautiful and one touch"
+      (promise), then "five planned visits" (plan).

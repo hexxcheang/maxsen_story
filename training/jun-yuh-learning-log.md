@@ -31,3 +31,55 @@ The main study is in `learn-from-jun-yuh.md`. This log only holds **new** findin
 
 **Nothing new on:** the LIFE letters F and E, or a specific "most people" hook reel. Searches only returned general
 hook advice, which isn't his, so it's not logged.
+
+---
+
+## 2026-11-29 06:50 UTC (14:50 SGT) · Burst: 8 sessions, run on request
+**Angles tried:** re-hooks; silent film five steps; captions and CTAs; editing style; Cannes Lions; podcast interviews;
+Substack; Kickoff Sessions; student vs expert; The 505 Podcast; #juns4wins series; Creator Unplugged episodes; on-camera
+confidence; Storytelling Content Challenge.
+
+**Nothing specific to him found on:** re-hooks, the five silent film steps, caption/CTA style, editing style, Cannes Lions,
+on-camera tips, or why #juns4wins is a series. Search only returned general advice, so none of it is logged here.
+
+1. **His "100 video rule".** *(confirmed: his own words on Kickoff Sessions #270)*
+   "Post 20 videos without limiting yourself, understand the top 20% performed videos and repeat that five times."
+   He also says he hasn't missed a day of posting in five years.
+   - Source: [Kickoff Sessions #270 (Buzzsprout)](https://feeds.buzzsprout.com/1499203/episodes/16695382-270-jun-yuh-how-anyone-can-become-a-6-figure-creator)
+   - **Maxsen:** post the first 20 silent reels from the story bank without overthinking. Find the top 4, then make
+     5 variations of each. That's the first 100 posts, guided by data rather than guessing.
+
+2. **Content for revenue, not just reach.** *(confirmed: episode show notes)*
+   The show notes argue most creators stay unprofitable because they make content for reach, not revenue. The episode
+   has chapters on "the student vs expert approach to authority" (47:54), the CREATE framework (~41 min) and
+   repurposing. The content of those chapters isn't in search results.
+   - Source: [Kickoff Sessions #272 (iHeart)](https://www.iheart.com/podcast/269-kickoff-sessions-75163188/episode/272-jun-yuh-how-anyone-269044749)
+   - **Maxsen:** every post should lead somewhere: showroom booking, WhatsApp, or the packages page. A viral reel with no
+     path to the showroom is reach, not revenue.
+
+3. **Attract → nurture → convert is his own framing.** *(confirmed: The 505 Podcast #191 description)*
+   The episode description calls "his attract, nurture, convert framework" the foundation of content that builds trust
+   and revenue. It also covers "why consistency is really a systems problem" and "why followers matter more than people
+   think." The exact 3-1-2-1 split is still from a secondary summary.
+   - Source: [The 505 Podcast #191](https://pocketcasts.com/podcast/the-505-podcast/415eefa0-2da1-013a-d625-0acc26574db2/191-how-to-blow-up-any-personal-brand-in-2026-and-get-rich-ft-jun-yuh/547a570d-7ae0-415e-b65b-bdf1ea05a89b)
+   - **Maxsen:** keeps the 3-1-2-1 week as the plan. The "attract, nurture, convert" part is now confirmed.
+
+4. **His "why" story: from a small part of a big pipeline to visible impact.** *(reported: a mirror of his Substack post "Clearest Beginnings")*
+   While studying biomedical engineering, he worked in drug discovery automation (GSK) and container systems (West
+   Pharmaceutical). He felt like a small part of a large pipeline who rarely saw the results of his work. Social media
+   gave him visible impact.
+   - Source: [junyuh.substack.com: Clearest Beginnings](https://junyuh.substack.com/p/clearest-beginnings)
+   - **Maxsen:** your story has the same shape: NUS engineering, then choosing to build something you can see in real homes
+     instead of a corporate job. "Visible impact" is also what customers get: they press a switch and see the room
+     change. That moment is the payoff shot in every reel.
+
+5. **"Posting your wins won't build an audience."** *(confirmed: an episode title on his podcast, Creator Unplugged)*
+   Other episodes: Chris Do on starting a personal brand with the inner work; a guest on using Claude for content.
+   - Source: [Creator Unplugged (Apple Podcasts)](https://podcasts.apple.com/lk/podcast/creator-unplugged/id1896912377)
+   - **Maxsen:** don't only post finished homes and launches (wins). Post the struggle, the middle and useful advice.
+     It backs up 3P and "Visit 1 of 5".
+
+6. **A 21-post method.** *(reported: one summary of his Storytelling Content Challenge pitch)*
+   The challenge includes templates and a method for posting 21 pieces of content.
+   - Source: [SozAI: How To Become a Master Storyteller](https://sozai.app/transcript/become-master-storyteller-2/)
+   - **Maxsen:** a 21-post sprint for the laminate launch (3 weeks × 7 posts on the 3-1-2-1 plan).
