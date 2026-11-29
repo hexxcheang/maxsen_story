@@ -40,6 +40,8 @@ Anything marked **needs owner** must not be published until the owner decides.
 | Free taster before the paid offer | [JY] 🟡 | Free showroom visit to touch the laminates and see 1,800 K light | to try |
 | MAGIC naming: Magnet, Avatar, Goal, Interval, Container (use 3–5) | [AH] ✅ | "[Launch] Lusano Laminate Collection for New BTO Homes: plan before carpentry" | to try |
 | Guarantees: unconditional or tied to things you control | [AH] ✅ | e.g. scene re-tuning after handover within [period] | needs owner |
+| Money model: attraction → upsell / downsell → continuity | [AH] ✅ (details 🟡) | Attraction: free showroom visit / BTO switch plan. Upsell: Lusano laminate + Swarovski, Light Alchemist 1,800 K. Downsell: entry packages. Continuity: [service plan?] | needs owner |
+| Premium: compete on value, not price; price on outcome | [AH] 🟡 | Don't race mass-market switches on price; show crystal, 100+ laminates, five visits, own electricians | to try |
 | Urgency (time) and scarcity (quantity), only when real | [AH] 🟡 | BTO key collection cohorts; "plan before carpentry"; festive seasons; launch bonus window; [monthly install capacity] | needs owner |
 
 **The Maxsen stack (draft, from facts on maxsen.sg):**
@@ -129,3 +131,4 @@ Anything marked **needs owner** must not be published until the owner decides.
 3. **Referral reward:** what would you give clients or IDs who refer?
 4. **Real capacity:** how many installs can you take per month? (only used if true)
 5. **Laminate matching:** can customers match their carpentry laminate?
+6. **Continuity:** would you offer an ongoing service or maintenance plan?

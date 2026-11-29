@@ -124,3 +124,29 @@ give-ask ratio; referrals; warm outreach and ACA; proof-promise-plan.
       [12 Persuasion Hacks, Ep 888](https://podscripts.co/podcasts/the-game-with-alex-hormozi/12-persuasion-hacks-i-use-to-sell-anything-ep-888)
     - **Maxsen:** ads open on real install footage or the Swarovski certificate (proof), then "beautiful and one touch"
       (promise), then "five planned visits" (plan).
+
+---
+
+## 2026-11-29 06:45 UTC (14:45 SGT) · Scheduled slot
+**Angles tried:** $100M Money Models; premium pricing.
+
+1. **Money Models: attraction → upsell/downsell → continuity** *($100M Money Models; confirmed as the book's core, details reported)*
+   Attraction offers turn strangers into customers (often free or discounted). Upsells raise order value after the
+   first purchase; a downsell is the fallback when someone declines. Continuity offers bring recurring revenue. The aim:
+   each customer is worth more than they cost to win and serve, ideally within the first 30 days.
+   - Sources: [Part 2: What Is A Money Model?](https://shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-08-19-episode-summary-part-2-what-is-a-money-model-100m-money-models-audiobook-ep-939),
+     [Part 8: Making Your Money Model](https://shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-08-19-episode-summary-part-8-making-your-money-model-100m-money-models-audiobook-ep-945),
+     [SuperSummary](https://www.supersummary.com/100m-money-models/summary/)
+   - **Maxsen:** attraction = the free showroom visit or the BTO switch plan. Upsell = Lusano laminate/Swarovski over
+     standard switches, or Light Alchemist 1,800 K in living and bedrooms. Downsell = the entry packages (the website
+     lists packages from a smaller switch set). Continuity = [an ongoing service plan, if the owner wants one].
+
+2. **Premium pricing** *(reported: summaries of several podcast episodes)*
+   He argues businesses do best at the extremes (high-ticket or low-ticket), that higher prices signal value and
+   increase commitment, and that when competing directly it's better to raise value than cut price. Charge on outcome,
+   not effort.
+   - Sources: [The Downsell Math, Ep 986](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-07-09-episode-summary-the-downsell-math-and-how-to-build-an-offer-worth-10x-more-ep-986),
+     [Shortform: Hormozi on pricing](https://www.shortform.com/blog/alex-hormozi-pricing/)
+   - **Maxsen:** Lusano with Swarovski is a premium line, so don't compete with mass-market smart switches on price.
+     Compete on value: genuine crystal, 100+ laminates, five visits, in-house electricians. Pricing itself is the
+     owner's decision.
