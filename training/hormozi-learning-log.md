@@ -150,3 +150,32 @@ give-ask ratio; referrals; warm outreach and ACA; proof-promise-plan.
    - **Maxsen:** Lusano with Swarovski is a premium line, so don't compete with mass-market smart switches on price.
      Compete on value: genuine crystal, 100+ laminates, five visits, in-house electricians. Pricing itself is the
      owner's decision.
+
+---
+
+## 2026-11-29 06:46 UTC (14:46 SGT) · Extra slot, on request
+**Angles tried:** paid ads for local businesses and "more, better, new"; cold outreach.
+
+1. **More → Better → New** *(confirmed: his "Core Four on Steroids" material)*
+   To grow a channel, ask in order: can we do more of it, do it better, or do it somewhere new? "More" is usually the
+   answer early on; "new" carries guaranteed costs and uncertain returns, so it comes last.
+   - Source: [The Game: Part 7, Core Four on Steroids](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-7-core-four-on-steroids-100m-leads-book)
+   - **Maxsen:** before adding TikTok, YouTube or ads, first post more of what works on Instagram, then improve it,
+     and only then add a new platform.
+
+2. **Local businesses and paid ads** *(reported: summaries of his Q&A episodes)*
+   He calls local businesses the easiest to run ads for, because local trust is high. Summaries say founder or team
+   videos build that trust, and he favours dominating a local market before expanding. To find winning ads, make many
+   more variations.
+   - Sources: [Before You Run Ads, Fix This One Thing First, Ep 964](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-04-23-episode-summary-before-you-run-ads-fix-this-one-thing-first-ep-964),
+     [8 Ad Strategies for 8 Different Businesses](https://podscripts.co/podcasts/the-game-with-alex-hormozi/8-ad-strategies-for-8-different-businesses-ep-733)
+   - **Maxsen:** when ads start, use real team footage (your electricians on site, hands installing) for local trust,
+     without needing your face. Test many hook variations from the story bank. Concentrate on one audience first, e.g.
+     new BTO owners before key collection.
+
+3. **Cold outreach: personalise and lead with big, fast value** *(confirmed: episode description of 00M Leads Part 5)*
+   Strangers don't trust you yet, so cold outreach has to be personal and offer big, fast value. The episode covers
+   building a list, personalising, and volume.
+   - Source: [The Game: Part 5, Cold Outreach](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-5-cold-outreach-100m-leads-book)
+   - **Maxsen:** for interior design firms you haven't worked with: mention one of their real projects, then offer
+     something useful straight away, such as a laminate and lighting session at the showroom for their next client.

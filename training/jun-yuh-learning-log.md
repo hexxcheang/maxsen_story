@@ -83,3 +83,17 @@ on-camera tips, or why #juns4wins is a series. Search only returned general advi
    The challenge includes templates and a method for posting 21 pieces of content.
    - Source: [SozAI: How To Become a Master Storyteller](https://sozai.app/transcript/become-master-storyteller-2/)
    - **Maxsen:** a 21-post sprint for the laminate launch (3 weeks × 7 posts on the 3-1-2-1 plan).
+
+---
+
+## 2026-11-29 06:46 UTC (14:46 SGT) · Extra slot, on request
+**Angles tried:** posting time; the Creator Vision framework.
+**Nothing specific to him found on:** posting time (only general advice: check your own analytics).
+
+1. **Creator Vision: you are the niche.** *(reported: one third-party video summary)*
+   Three branches. "What" = the message and content pillars. "Who" = the audience's demographics and psychographics.
+   The third branch isn't in the summary. Instead of one narrow topic, the creator's vision spans several content pillars.
+   - Source: [Video highlight: How To Blow Up ANY Personal Brand in 2026 ft Jun Yuh](https://videohighlight.com/v/H-ktFOfOH98)
+   - **Maxsen:** What = "a beautiful home deserves beautiful intelligence", with pillars from the story bank (products,
+     life at home, myth-busting, how we work). Who = new BTO couples before carpentry, condo owners, landed homes, and
+     interior designers. The brand's point of view (beautiful *and* smart) is the niche, not "smart switches".

@@ -69,6 +69,9 @@ Anything marked **needs owner** must not be published until the owner decides.
 | Master one channel before adding another | [AH] 🟡 | Start with warm outreach to interior designers | to try |
 | Warm outreach daily with ACA: Acknowledge, Compliment, Ask | [AH] 🟡 | WhatsApp template below. Volume: [what's realistic for you] | to try |
 | Referrals compound; most businesses never ask | [AH] 🟡 | Ask at Visit 5 handover; track referrals in a spreadsheet; reward = [owner's choice] | needs owner |
+| More → Better → New: grow a channel before adding one | [AH] ✅ | Post more of what works on Instagram, improve it, only then add TikTok / YouTube / ads | to try |
+| Cold outreach: personalise + big, fast value | [AH] ✅ | New ID firms: name one of their real projects, offer a showroom laminate + lighting session for their next client | to try |
+| Local ads: trust is high; use team footage; dominate one market first | [AH] 🟡 | Team and hands-on-site footage (no face needed); start with new BTO owners before key collection | to try |
 | Content must lead to revenue, not just reach | [JY] ✅ | Every post points to the showroom, WhatsApp or packages page | to try |
 
 **ACA WhatsApp template (interior designer you've worked with):**
@@ -79,6 +82,7 @@ Anything marked **needs owner** must not be published until the owner decides.
 ## 5. Content strategy and calendar
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
+| Creator Vision: What (message + pillars) and Who (audience); you are the niche | [JY] 🟡 | What: "a beautiful home deserves beautiful intelligence", pillars = story bank banks. Who: BTO couples, condo, landed, IDs. | to try |
 | Attract → Nurture → (Position) → Convert | [JY] ✅ (3-1-2-1 split 🟡) | 3 Attract, 1 Nurture, 2 Position, 1 Convert a week (or the same ratio over two weeks) | to try |
 | Give until they ask; ask rarely | [AH] ✅ | Only 1 in 7 posts asks for a booking | to try |
 | 100 video rule: 20 posts → keep top 20% → repeat 5× | [JY] ✅ | First 20 silent reels from the story bank → top 4 → 5 variations each | to try |
