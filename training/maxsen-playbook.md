@@ -8,6 +8,21 @@ Maxsen is kept. Raw notes and sources are in `jun-yuh-learning-log.md`, `hormozi
 **Facts rule:** Maxsen examples only use facts the owner or maxsen.sg has confirmed. Anything unconfirmed is in [brackets].
 Anything marked **needs owner** must not be published until the owner decides.
 
+## Rule zero: every post is a story
+Storytelling is what people watch now. Offers, the stack, CLOSER and outreach are **sales tools**, used in the showroom
+and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, products, offers) is told as a story:
+**a person, a moment, a change.**
+
+| Boring (information) | Story version |
+|---|---|
+| "Smart switches can work without a neutral wire." | "[A couple] in a resale HDB were told they couldn't have smart switches. Their switch box had no neutral wire. Here's what we did." |
+| "Lusano comes in 100+ laminates." | "You chose every finish in this room. Except this one." (the launch reel) |
+| "Plan your switches before carpentry." | "[A client] called us after their carpentry was done. Moving one switch meant [what it cost them]. Here's how to avoid it." |
+| "Book a showroom visit." | "[A visitor] walked in sure they wanted plain white switches. Then they touched the Prestige." |
+
+**The story test for every post:** Is there a person? A moment? A change? If not, rewrite it before posting.
+**Real people only:** the bracketed parts must be real customer moments (with permission), never invented.
+
 ---
 
 ## 1. Hooks and openings
