@@ -234,3 +234,36 @@ give-ask ratio; referrals; warm outreach and ACA; proof-promise-plan.
    - **Maxsen:** a premium Swarovski line needs brand content (the stories), judged over months, not by bookings from
      each post. Repeat the same words everywhere so customers repeat them: "A beautiful home deserves beautiful
      intelligence", "A switch that belongs", "The art of a single touch".
+
+---
+
+## 2026-11-30 19:18 UTC (03:18 SGT) · Batch run (owner's request)
+**Angles tried:** the content accordion; show rates; speed to lead; how his team repurposes content.
+
+1. **The content accordion** *(confirmed: his episode "My Approach To Scalable Content - The Content Accordion"; details reported)*
+   Expand volume to find what resonates, then contract to focus on the top performers, and repeat.
+   - Source: [Shortform summary, Ep 845](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-03-03-episode-summary-my-approach-to-scalable-content-the-content-accordion-ep-845)
+   - **Maxsen:** the same idea as Jun Yuh's 100 video rule: post widely from the story bank for a few weeks, then narrow
+     to the formats that worked (e.g. if "Laminate of the day" beats myth-busting, make more of it).
+
+2. **Show rates for appointments** *(reported: summaries of his case study episode)*
+   In one case study he treats a 70% show rate as the benchmark for appointment businesses. Fixes included a personal
+   voice or video message on the morning of the appointment, and someone owning reminders.
+   - Source: [I Doubled A Business In 60 Days, Ep 598](https://podscripts.co/podcasts/the-game-with-alex-hormozi/i-doubled-a-business-in-60-days-to-show-its-not-luck-ep-598)
+   - **Maxsen:** on the morning of each showroom appointment, send a short personal WhatsApp voice note or video
+     ("See you at 3pm, we've set out laminates for a [BTO kitchen] for you"). Track how many booked visitors actually come.
+
+3. **Speed to lead** *(reported: figures vary between summaries, principle consistent)*
+   Contact new enquiries as fast as possible; the only good reason to wait is that you're already talking to another lead.
+   - Source: [Speed is King, Ep 17](https://www.audioscrape.com/podcast/the-game-with-alex-hormozi/episode/speed-is-king--ep-17-2)
+   - **Maxsen:** reply to every WhatsApp and Instagram enquiry within [a target you set, e.g. minutes during showroom
+     hours]. The reply time is the owner's decision.
+
+4. **Test small, expand the winners** *(reported: third-party breakdowns of his team's workflow)*
+   His team tests ideas in short text posts first, expands the winners into long-form, then cuts long-form into clips,
+   each with its own hook, clipping where retention spikes. Summaries say short clips skip calls to action; long-form
+   carries them.
+   - Sources: [Copyblogger: content repurposing](https://copyblogger.com/content-repurposing/),
+     [How Alex Hormozi Posts 300 Times a Week](https://www.buzzsprout.com/1887347/episodes/17152925-how-alex-hormozi-posts-300-times-a-week)
+   - **Maxsen:** test hooks cheaply in Instagram Stories (text over a photo); the ones that get replies become reels.
+     Keep calls to action for the Convert posts and the caption, not every reel.

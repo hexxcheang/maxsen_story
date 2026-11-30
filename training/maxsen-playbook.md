@@ -103,6 +103,10 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | Attract → Nurture → (Position) → Convert | [JY] ✅ (3-1-2-1 split 🟡) | 3 Attract, 1 Nurture, 2 Position, 1 Convert a week (or the same ratio over two weeks) | to try |
 | Give until they ask; ask rarely | [AH] ✅ | Only 1 in 7 posts asks for a booking | to try |
 | 100 video rule: 20 posts → keep top 20% → repeat 5× | [JY] ✅ | First 20 silent reels from the story bank → top 4 → 5 variations each | to try |
+| Content accordion: expand to find winners, contract to the best | [AH] ✅ (details 🟡) | Post widely from the story bank, then narrow to the formats that worked (merges with the 100 video rule) | to try |
+| Test small, expand winners; CTAs on Convert posts, not every reel | [AH] 🟡 | Test hooks in Instagram Stories first; replies decide what becomes a reel | to try |
+| Give for a long time before asking | [JY] ✅ | Most posts are useful or beautiful with no ask; booking asks live in captions and Convert posts | to try |
+| Lead with what looks best on camera | [JY] ✅ | Lusano crystal and laminate first; AI for drafts only, real moments and voice stay human | to try |
 | Silent film reels for reach | [JY] 🟡 | "Three years" reel; no face needed | to try |
 | Signature series | [JY] ✅ | "Laminate of the day" (100+ episodes); "Visit 1 of 5" | to try |
 | "Save and fill in" formula captions | [JY] ✅ | Caption planner: "Living room: ___ scene. Bedroom: ___. Entrance: ___ keys." Save it → BTO plan | to try |
@@ -117,6 +121,8 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 |---|---|---|---|
 | CLOSER: Clarify, Label, Overview, Sell the vacation, Explain, Reinforce | [AH] ✅ (step wording varies) | Showroom guide below | to try |
 | A pre-visit video that answers concerns before the appointment | [AH] 🟡 | WhatsApp a short story video before each showroom visit: no neutral wire, timing with the ID, Wi-Fi through concrete | to try |
+| Show rate: personal morning-of reminder; track who turns up | [AH] 🟡 | Morning-of WhatsApp voice note or video before each showroom visit; track booked vs came | to try |
+| Speed to lead | [AH] 🟡 | Reply to WhatsApp / Instagram enquiries within [owner's target time] | needs owner |
 | Proof → Promise → Plan; proof first | [AH] 🟡 | Show a real install or the Swarovski certificate before talking features | to try |
 
 **Showroom conversation guide (CLOSER):**

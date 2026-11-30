@@ -162,3 +162,22 @@ so the findings below come from his own TikTok captions, which showed up in earl
      [Short-Form Content Playbook listing](https://udcourse.com/product/creator-college-short-form-content-playbook/)
    - **Maxsen:** build our own three tools: a Maxsen hook swipe file (from the story bank and playbook), one script
      template (the launch reel's shot table), and a retention check on every reel (where do people drop off?).
+
+---
+
+## 2026-11-30 19:18 UTC (03:18 SGT) · Batch run (owner's request)
+**Angles tried:** Creator Unplugged episodes (Senada Greca, AskCatGPT, Leana Deeb); his scene library.
+**Nothing found on:** the Leana Deeb episode, or details of his scene library beyond what's already logged.
+
+1. **Give for a full year before asking** *(confirmed: Creator Unplugged episode description)*
+   Guest Senada Greca posted free workouts every day and never asked her audience for anything for a full year.
+   - Source: [Creator Unplugged (Apple Podcasts)](https://podcasts.apple.com/lk/podcast/creator-unplugged/id1896912377)
+   - **Maxsen:** backs up "give until they ask". Most Maxsen posts should simply be useful or beautiful, with no
+     booking request; the booking ask lives in the caption and Convert posts.
+
+2. **Sell what looks good on camera; keep the human parts human** *(confirmed: episode description, AskCatGPT)*
+   The episode covers how both use Claude in their business, the parts they'd never hand to AI, and why the guest only
+   sells products that look good on camera.
+   - Source: [AskCatGPT episode listing](https://brapodd.se/podd/creator-unplugged/avsnitt/askcatgpt-how-i-use-claude-for-my-content-and-1m-business)
+   - **Maxsen:** Lusano's crystal and laminate are made for camera, so lead content with them. Use AI for drafts and
+     planning, but the real customer moments and your own voice can't be handed over.
