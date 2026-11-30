@@ -35,6 +35,6 @@ summary in chat. Then check CronList and recreate the 15-minute job if it is mis
 send_later for 00:00 SGT the next day, until day 7 (6 Dec), which is the week summary and the last report.
 
 ## Current schedule IDs
-- 15-minute learning job (session cron): `a3e23eda` (recreated 29 Nov 16:00 UTC; the timer has been lost to container restarts twice)
-- Day 1 report: fired 29 Nov 16:00 UTC (`trig_011UvX8xmeAQM6nsCKkjaJLG`)
-- Day 2 report (send_later): `trig_01SyWCnTYY5h2zTJjNpLLJN6`, fires 30 Nov 16:00 UTC (1 Dec 00:00 SGT)
+- 15-minute learning job (session cron): `757ca5c9` (recreated 30 Nov 16:01 UTC; lost to container restarts three times so far)
+- Day 1 and day 2 reports: fired
+- Day 3 report (send_later): `trig_01BRdYnEW9bnv6muz7jwVztf`, fires 1 Dec 16:00 UTC (2 Dec 00:00 SGT)
