@@ -41,6 +41,7 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | Problem → Pursuit → Payoff. Flat without all three. | [JY] ✅ | Laminate launch: switch nobody chose → 3 years of development [the hard part] → 100+ laminates + Swarovski | to try |
 | Hook → Retain → Reward; reward the viewer's time | [AH] ✅ | Every reel ends with a payoff: the reveal or one useful tip | to try |
 | "Posting your wins won't build an audience" | [JY] ✅ | Don't only post finished homes; post the struggle and the middle | to try |
+| The stories you're most afraid to share connect the deepest | [JY] ✅ | Tell the three years of laminate development honestly, including what went wrong | to try |
 | Three depths: safe → real → raw | [JY] 🟡 | "We launched 100+ laminates" → "It took 3 years" → [the moment it nearly failed] | to try |
 | One concrete object carries the story | [JY] ✅ | [The first failed laminate sample] | needs owner |
 | A "why" built on visible impact | [JY] 🟡 | NUS engineering → building something you can see in real homes. Payoff shot: press, room changes. | to try |
@@ -107,12 +108,15 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | "Save and fill in" formula captions | [JY] ✅ | Caption planner: "Living room: ___ scene. Bedroom: ___. Entrance: ___ keys." Save it → BTO plan | to try |
 | Comment-to-commit CTA | [JY] ✅ | "Collecting BTO keys this year? Comment 'KEYS' for the plan-before-carpentry checklist" (only promise what you'll send) | to try |
 | Launch: "live now" + limited early-bird reward | [JY] ✅ | Laminate launch: reward for the first [number] showroom bookings | needs owner |
+| Create for one real person, not for followers | [JY] ✅ | Each post written for e.g. a couple collecting BTO keys, or an ID choosing finishes | to try |
+| Brand vs direct response: judge brand content over months | [AH] ✅ (details 🟡) | Story posts are judged over months, not by bookings per post; repeat the same brand words everywhere | to try |
 | A 21-post launch sprint | [JY] 🟡 | 3 weeks × 7 posts for the laminate launch | to try |
 
 ## 6. Sales conversations (showroom, calls)
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
 | CLOSER: Clarify, Label, Overview, Sell the vacation, Explain, Reinforce | [AH] ✅ (step wording varies) | Showroom guide below | to try |
+| A pre-visit video that answers concerns before the appointment | [AH] 🟡 | WhatsApp a short story video before each showroom visit: no neutral wire, timing with the ID, Wi-Fi through concrete | to try |
 | Proof → Promise → Plan; proof first | [AH] 🟡 | Show a real install or the Swarovski certificate before talking features | to try |
 
 **Showroom conversation guide (CLOSER):**
@@ -131,6 +135,7 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
 | Consistency beats perfection; he started not well-spoken on a broken phone | [JY] ✅ | Practice ladder in `storytelling-plan.md`; one take a day | to try |
+| Rule of 100: high daily volume for ~100 days builds the skill | [AH] ✅ (details 🟡) | Daily minutes on content + replying to everyone who engaged [amount: owner's choice], for 100 days | needs owner |
 | Never miss a day (5 years straight) | [JY] ✅ | Realistic version: never miss a scheduled post day | to try |
 
 ## 8. Systems and production
@@ -139,6 +144,7 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | "Complexity kills consistency"; consistency is a systems problem | [JY] ✅ | Fewer posts before a heavier system | to try |
 | Batch in three phases: plan, film, edit | [JY] 🟡 | Monday plan, one filming afternoon, 30 min a day editing | to try |
 | Scene library of labelled B-roll | [JY] 🟡 | 12 folders (see `learn-from-jun-yuh.md`) | to try |
+| Own toolkit: hook swipe file, script template, retention check | [JY] 🟡 | Maxsen hook swipe file from the story bank; the launch reel's shot table as the template; check where viewers drop off on every reel | to try |
 | Track what works (top 20%) | [JY] ✅ | A simple sheet: post, type, views, saves, enquiries | to try |
 
 ## 9. Proof and trust

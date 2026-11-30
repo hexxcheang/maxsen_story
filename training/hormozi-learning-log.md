@@ -203,3 +203,34 @@ give-ask ratio; referrals; warm outreach and ACA; proof-promise-plan.
    - **Maxsen:** a smart home isn't a subscription, but the same idea applies to happiness and referrals: make Visit 1
      feel organised and calm, and give the client a "first win" early (e.g. seeing their switch and laminate choice
      confirmed). Then check in [after handover, timing to be set by the owner] to re-tune scenes and ask for a referral.
+
+---
+
+## 2026-11-30 19:15 UTC (03:15 SGT) · Batch run (owner's request, option B)
+**Angles tried:** storytelling in his content; hook types; the Rule of 100; branding vs direct response.
+**Nothing reliable on:** a named list of hook types (only an AI-generated skill page), so it isn't logged.
+
+1. **His content shape: hook → story with an opinion → call to action** *(reported: third-party analysis and funnel episode summary)*
+   Summaries also say product businesses should aim content at a targeted audience (relevance over raw views), and that
+   his sales videos answer common objections before the sales call.
+   - Sources: [The Funnel We Use to Make $250M+, Ep 898](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-06-02-episode-summary-the-funnel-we-use-to-make-250m-ep-898),
+     [How to Create Content That Leads to Buyers, Ep 983](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-06-30-episode-summary-how-to-create-content-that-leads-to-buyers-ep-983)
+   - **Maxsen:** a short "before you visit" video that answers the top showroom concerns (no neutral wire, timing with
+     the ID, Wi-Fi through concrete) as a story, sent on WhatsApp before each showroom appointment.
+
+2. **The Rule of 100** *(confirmed: his episode "The Rule of 100"; details reported)*
+   100 primary actions a day (e.g. 100 reach-outs, or 100 minutes of content, or $100 on ads), kept up for around
+   100 days. Volume builds the skill.
+   - Sources: [The Rule of 100, Ep 248](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-rule-of-100-ep-248),
+     [Get 36X More Results, Ep 764](https://podscripts.co/podcasts/the-game-with-alex-hormozi/get-36x-more-results-skool-qa-ep-764)
+   - **Maxsen:** a realistic version to start: [an amount you choose] of daily minutes on content and on replying to
+     everyone who engaged, kept for 100 days. Consistency over intensity.
+
+3. **Branding vs direct response** *(confirmed: his episodes of that title; details reported)*
+   The difference is the time horizon: direct response is judged on immediate return, branding over a long period, as
+   goodwill that compounds. Give people the words to describe your brand.
+   - Sources: [Branding vs Direct Response, Ep 505](https://podscripts.co/podcasts/the-game-with-alex-hormozi/branding-vs-direct-response-ep-505),
+     [Branding vs Direct Response, Ep 377](https://podscripts.co/podcasts/the-game-with-alex-hormozi/branding-vs-direct-response-ep-377)
+   - **Maxsen:** a premium Swarovski line needs brand content (the stories), judged over months, not by bookings from
+     each post. Repeat the same words everywhere so customers repeat them: "A beautiful home deserves beautiful
+     intelligence", "A switch that belongs", "The art of a single touch".

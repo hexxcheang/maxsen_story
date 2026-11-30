@@ -1,5 +1,14 @@
 # Learning loop: instructions
 
+**Mode from 1 Dec 2026: option B, one daily batch (owner's choice).** The 15-minute timer kept dying with container
+restarts, so it's retired. Each night at 00:00 SGT one scheduled run does a batch of learning first, then writes the
+daily report. Owner can also ask for a batch any time.
+
+## Daily batch
+8 sessions: 4 Jun Yuh + 4 Hormozi, one WebSearch each on angles not yet covered (or 2 if the first is thin). Log only
+genuinely new findings in each creator's log (confirmed/reported, sources, Maxsen application), classify into
+`maxsen-playbook.md`, never invent facts about Maxsen. Then write the daily report.
+
 The owner asked for a week of learning from Jun Yuh and Alex Hormozi, classified and customised to Maxsen, with
 a summary report every day at 12am Singapore time.
 
@@ -35,6 +44,5 @@ summary in chat. Then check CronList and recreate the 15-minute job if it is mis
 send_later for 00:00 SGT the next day, until day 7 (6 Dec), which is the week summary and the last report.
 
 ## Current schedule IDs
-- 15-minute learning job (session cron): `757ca5c9` (recreated 30 Nov 16:01 UTC; lost to container restarts three times so far)
-- Day 1 and day 2 reports: fired
-- Day 3 report (send_later): `trig_01BRdYnEW9bnv6muz7jwVztf`, fires 1 Dec 16:00 UTC (2 Dec 00:00 SGT)
+- 15-minute timer: retired 30 Nov (option B chosen)
+- Day 3 batch + report (send_later): `trig_01BRdYnEW9bnv6muz7jwVztf`, fires 1 Dec 16:00 UTC (2 Dec 00:00 SGT)

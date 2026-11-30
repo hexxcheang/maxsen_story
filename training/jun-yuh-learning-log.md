@@ -135,3 +135,30 @@ so the findings below come from his own TikTok captions, which showed up in earl
    - Source: [Socialpruf: @jun_yuh](https://socialpruf.com/tiktok/jun_yuh)
    - **Maxsen:** "Bad, better, best switch for your entrance": plastic switch → plain smart switch → Lusano in laminate
      and crystal.
+
+---
+
+## 2026-11-30 19:15 UTC (03:15 SGT) · Batch run (owner's request, option B)
+**Angles tried:** Creator Unplugged episodes (Travis Mills, Chris Do); long-form YouTube format; Creator College curriculum.
+**Nothing specific to him on:** his long-form YouTube format.
+
+1. **The stories you're most afraid to share connect the deepest** *(confirmed: Creator Unplugged episode description)*
+   Guest Travis Mills: after years of falling engagement, about 50 days of posting vulnerable, honest stories grew his
+   following for the first time in six years.
+   - Source: [Creator Unplugged (Apple Podcasts)](https://podcasts.apple.com/by/podcast/creator-unplugged/id1896912377)
+   - **Maxsen:** the setback story (story 3) and the raw line in the launch reel are worth more than polished wins.
+     Share a real struggle, such as the three years of laminate development, honestly.
+
+2. **Create for the right people, not for followers** *(confirmed: episode title "Chris Do: I Stopped Creating For My Followers. They Showed Up Anyway")*
+   The chapters include pricing for value, not time, and "don't believe your own hype".
+   - Source: [Creator Unplugged on Castbox](https://castbox.fm/channel/Creator-Unplugged-id7269098?skip=0)
+   - **Maxsen:** make each post for one real person, e.g. a couple collecting BTO keys, or an ID choosing finishes,
+     not for likes.
+
+3. **His teaching kit: a hook swipe file, scripting template, content calendar, retention curves** *(official sales page for topics; reseller listings for contents, reported)*
+   His official Content Starter Kit lists short-form storytelling frameworks and "TikTok analytics & retention curves".
+   Reseller listings mention a 100+ hook swipe file, a scripting template and a content calendar.
+   - Sources: [Creator College: Content Starter Kit](https://www.creatorcollege.com/content-starter-kit),
+     [Short-Form Content Playbook listing](https://udcourse.com/product/creator-college-short-form-content-playbook/)
+   - **Maxsen:** build our own three tools: a Maxsen hook swipe file (from the story bank and playbook), one script
+     template (the launch reel's shot table), and a retention check on every reel (where do people drop off?).
