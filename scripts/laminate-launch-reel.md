@@ -92,3 +92,13 @@ After a week, keep the variant with the best 3-second hold and saves, and use th
 - **Watch-through past shot 7:** is the re-hook working?
 - **Saves and shares:** is the payoff strong enough?
 - **Showroom bookings and WhatsApps mentioning the reel:** is it revenue, not just reach?
+
+---
+
+## Gate 1 score: 18/20 ✅
+| 1 First 2s | 2 Muted | 3 Feeling | 4 Send | 5 Story | 6 Payoff | 7 One idea | 8 Useful/beautiful | 9 True | 10 Ask |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 | 2 | 2 (awe) | 1 | 1 | 2 | 2 | 2 | 2* | 2 |
+
+\* Only once shots 5–6 and 11 brackets are filled with confirmed facts.
+**To reach 20:** add the raw line in shot 6 (story → 2) and a send line in the caption, e.g. "Send this to whoever's choosing your finishes" (send → 2).

@@ -87,3 +87,8 @@ The captions are taken from lines already on maxsen.sg, so the social clips and 
 1. **The object from the original Maxsen** for section I. What do you still have?
 2. **Is Dad willing** to appear: hands only, a full shot, or not at all?
 3. **A real finished home** you can film in, with the client's permission.
+
+---
+
+## Gate 1 score: below 16 ❌ (see `training/script-scores.md`)
+Not ready to publish. Also built on the dad story, which the owner removed from the story bank.

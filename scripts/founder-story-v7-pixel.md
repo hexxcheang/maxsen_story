@@ -114,3 +114,8 @@ either. **Music:** sparse, soft piano. No chiptune.
 1. **Narrator voice:** your own recording, or an AI voice?
 2. **Subtitles:** burned in (recommended for social, since most people watch muted), or none?
 3. **End card photo:** confirm which real product photo to use (Lusano+ Prestige is the default).
+
+---
+
+## Gate 1 score: below 16 ❌ (see `training/script-scores.md`)
+Not ready to publish. Also built on the dad story, which the owner removed from the story bank.

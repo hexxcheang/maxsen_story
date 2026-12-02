@@ -125,3 +125,8 @@ Sparse, soft solo piano, slow and warm, nostalgic and hopeful, no drums, no beat
 ### End card (do in your editor, not Higgsfield)
 The final frame dissolves into a real photo of Lusano+ Prestige, then:
 **MAXSEN** / *A beautiful home deserves beautiful intelligence.* / maxsen.sg
+
+---
+
+## Gate 1 score: below 16 ❌ (see `training/script-scores.md`)
+Not ready to publish. Also built on the dad story, which the owner removed from the story bank.

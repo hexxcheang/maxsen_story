@@ -65,3 +65,8 @@ Anything in **[brackets]** still needs a real answer from the owner.
 1. **1,800 K is the Light Alchemist upgrade**, not standard. If you film it, use an upgraded fitting.
 2. **Dad's line.** Still the one detail that isn't on the website. Is he willing to be on camera?
 3. **The website has no founder story.** Once the video is out, consider adding a short "Our story" section so the two match.
+
+---
+
+## Gate 1 score: below 16 ❌ (see `training/script-scores.md`)
+Not ready to publish. Also built on the dad story, which the owner removed from the story bank.
