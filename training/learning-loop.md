@@ -44,6 +44,6 @@ summary in chat. Then check CronList and recreate the 15-minute job if it is mis
 send_later for 00:00 SGT the next day, until day 7 (6 Dec), which is the week summary and the last report.
 
 ## Current schedule IDs
-- 15-minute timer: retired 30 Nov
-- Batches: only when the owner asks (owner, 1 Dec: "I will tell you to do it")
-- Day 4 report, report only (send_later): `trig_01SvYNypVWZjLEm8DXsyiA1A`, fires 2 Dec 16:00 UTC (3 Dec 00:00 SGT)
+- **Daily batch + report, automatic, every day at 00:00 SGT** (owner, 4 Dec: "run them everyday yourself").
+  Scheduled task `trig_01NDAwv2UMgN3cEnjYtx6kvP`, recurring until the owner says stop. The 6 Dec run also writes
+  the week summary. Earlier one-off report reminders are finished or deleted.
