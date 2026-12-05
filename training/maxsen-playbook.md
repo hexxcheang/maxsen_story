@@ -107,6 +107,8 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | Test small, expand winners; CTAs on Convert posts, not every reel | [AH] 🟡 | Test hooks in Instagram Stories first; replies decide what becomes a reel | to try |
 | Give for a long time before asking | [JY] ✅ | Most posts are useful or beautiful with no ask; booking asks live in captions and Convert posts | to try |
 | Lead with what looks best on camera | [JY] ✅ | Lusano crystal and laminate first; AI for drafts only, real moments and voice stay human | to try |
+| Show the work: free audits, documented | [AH] 🟡 | Filmed free "switch and lighting check" of a real home (with permission) | to try |
+| What-Who-When: many ad angles from one offer | [AH] 🟡 (weak) | "Beautiful switches" × "BTO couples" × "before carpentry", etc. | to try |
 | Silent film reels for reach | [JY] 🟡 | "Three years" reel; no face needed | to try |
 | Signature series | [JY] ✅ | "Laminate of the day" (100+ episodes); "Visit 1 of 5" | to try |
 | "Save and fill in" formula captions | [JY] ✅ | Caption planner: "Living room: ___ scene. Bedroom: ___. Entrance: ___ keys." Save it → BTO plan | to try |
@@ -123,6 +125,8 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | A pre-visit video that answers concerns before the appointment | [AH] 🟡 | WhatsApp a short story video before each showroom visit: no neutral wire, timing with the ID, Wi-Fi through concrete | to try |
 | Show rate: personal morning-of reminder; track who turns up | [AH] 🟡 | Morning-of WhatsApp voice note or video before each showroom visit; track booked vs came | to try |
 | Speed to lead | [AH] 🟡 | Reply to WhatsApp / Instagram enquiries within [owner's target time] | needs owner |
+| BAMFAM: book the next meeting before this one ends | [AH] ✅ | No showroom visitor leaves without the next step booked; every install visit ends with the next confirmed | to try |
+| Premium decoy: show the top option first | [AH] 🟡 | Show Lusano+ Prestige first; Noble then feels like the sensible premium choice | to try |
 | Proof → Promise → Plan; proof first | [AH] 🟡 | Show a real install or the Swarovski certificate before talking features | to try |
 
 **Showroom conversation guide (CLOSER):**

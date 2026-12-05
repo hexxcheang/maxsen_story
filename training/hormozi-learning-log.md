@@ -267,3 +267,32 @@ give-ask ratio; referrals; warm outreach and ACA; proof-promise-plan.
      [How Alex Hormozi Posts 300 Times a Week](https://www.buzzsprout.com/1887347/episodes/17152925-how-alex-hormozi-posts-300-times-a-week)
    - **Maxsen:** test hooks cheaply in Instagram Stories (text over a photo); the ones that get replies become reels.
      Keep calls to action for the Convert posts and the caption, not every reel.
+
+---
+
+## 2026-12-05 16:05 UTC (2026-12-06 00:05 SGT) · Daily batch (automatic)
+**Angles tried:** BAMFAM; the What-Who-When framework; pricing a service business; documenting vs creating.
+
+1. **BAMFAM: book a meeting from a meeting** *(confirmed: his podcast, "BamFam is a way of life")*
+   Before any interaction ends, book the next one, and back it with reminders.
+   - Source: [Answering Your Top Business Questions, Ep 828](https://podscripts.co/podcasts/the-game-with-alex-hormozi/answering-your-top-business-questions-for-1-hour-ep-828)
+   - **Maxsen:** no showroom visitor leaves without the next step booked (e.g. a site visit date). Every install visit
+     ends with the next visit confirmed.
+
+2. **Show the work: free audits, documented** *(reported: summary of his 2026 clip "The New Way of Making Content")*
+   Bring customers in, walk through the work, or do free audits and document them as content. Credibility wins.
+   - Source: [The New Way of Making Content In The Age of AI](https://rosetta.to/u/alexhormozi/the-new-way-of-making-content-in-the-age-of-ai)
+   - **Maxsen:** a free "switch and lighting check" of a real home (with permission), filmed: what's wrong today, what
+     we'd change. It's useful, it's proof, and it's a real story.
+
+3. **Premium decoy and bundles** *(reported: episode summaries, Ep 954 and Ep 1002)*
+   A much pricier option makes the standard one look reasonable; bundles and repeat customers raise lifetime value.
+   - Sources: [Ep 954 summary](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-10-08-episode-summary-from-day-3-of-my-105m-money-models-book-launch-ep-954),
+     [Ep 1002 summary](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-09-25-episode-summary-how-to-price-a-service-business-so-it-actually-makes-money-ep-1002)
+   - **Maxsen:** in the showroom, show Lusano+ Prestige (full crystal) first; Lusano Noble then feels like the sensible
+     premium choice. Pricing itself stays the owner's decision.
+
+4. **What-Who-When ad angles** *(reported: third-party notes only, weakest evidence)*
+   Generate many ad versions from one offer by combining what it gives, who it's for, and when it matters.
+   - Source: [Margin Notes: What-Who-When](https://margin-notes-600.pages.dev/frameworks/what-who-when-framework)
+   - **Maxsen:** "Beautiful switches" × "for BTO couples" × "before carpentry"; × "for condo owners" × "before handover"; etc.

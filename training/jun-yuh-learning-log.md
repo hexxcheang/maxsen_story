@@ -181,3 +181,11 @@ so the findings below come from his own TikTok captions, which showed up in earl
    - Source: [AskCatGPT episode listing](https://brapodd.se/podd/creator-unplugged/avsnitt/askcatgpt-how-i-use-claude-for-my-content-and-1m-business)
    - **Maxsen:** Lusano's crystal and laminate are made for camera, so lead content with them. Use AI for drafts and
      planning, but the real customer moments and your own voice can't be handed over.
+
+---
+
+## 2026-12-05 16:05 UTC (2026-12-06 00:05 SGT) · Daily batch (automatic)
+**Angles tried:** The 505 Podcast on followers and systems; Hot Smart Rich Substack; new December material; the Gabriel
+DeSanti episode. **Nothing genuinely new.** Only a repeat of "consistency is a systems problem" and "make starting as
+easy as possible" (already in the playbook). His public material appears exhausted; recommend replacing him in the
+daily batch with another creator (owner to choose).
