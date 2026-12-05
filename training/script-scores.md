@@ -5,6 +5,7 @@ Pass mark: **16/20**. Checks: 1 first 2 seconds · 2 works muted · 3 one strong
 
 | Script | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Total | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **"One press" viral reel** (`scripts/one-press-reel.md`) | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2* | 2 | **20** | ✅ Pass (film in a real install) |
 | Laminate launch reel "Except this one" (`scripts/laminate-launch-reel.md`) | 2 | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2* | 2 | **18** | ✅ Pass (once brackets are filled) |
 | "The 2 a.m. walk" (`training/learn-from-jun-yuh.md`, C) | 2 | 1 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | **18** | ✅ Pass |
 | "The one thing nobody chooses" (`learn-from-jun-yuh.md`, A) | 2 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | 2 | **15** | ❌ Fix first |
