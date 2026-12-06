@@ -57,3 +57,25 @@ send it.
 \* Only if filmed in a real install with the features shown (see "Must be true").
 Story: a person (hands, keys) comes home at 9pm (moment), and one press changes the room (change).
 Ask: none in the video; one light question in the caption.
+
+---
+
+## Version B: made from our picture references (AI image-to-video)
+For when real footage isn't filmed yet. Built with the `maxsen-video-from-references` skill.
+
+| # | Reference (website `assets/`) | How it's made |
+|---|---|---|
+| 1 | `ra-on.jpg` (room, lights on) | Start frame; slow push-in. Text "9pm. Every light in the house on full." |
+| 2 | `sg-switch-scene-display-closeup.jpg` or `work-panel-living.jpg` | Still with slight push-in; text "Watch what one press does." |
+| 3 | `ra-on.jpg` → `ra-evening.jpg` | **Start + end frame** image-to-video: only the light dims and warms; camera locked |
+| 4 | `ra-evening.jpg` | Wide hold; text "Same room. Same lights. One press." |
+| 5 | `work-lusano-crystal.jpg` | Close-up, slow push; text "Send this to whoever's doing your reno." |
+
+**Honesty changes for Version B** (required):
+- Drop the "one continuous take proves it's real" idea; this version is visualised.
+- Turn on Instagram's AI label. Caption adds: "Scene visualised from a real Maxsen room."
+- The `ra-*` scenes are relit from a real room photo, so show only what those frames show (no curtains closing).
+
+**Gate 1 re-score for Version B: 18/20 ✅** (check 9 stays 2 with the AI label and caption; check 5 drops to 1 because
+there's no real person, and check 6 to 1 because the reveal is less surprising when it isn't real footage.)
+Real footage (Version A) remains the 20/20 version and should be filmed when a home is available.
