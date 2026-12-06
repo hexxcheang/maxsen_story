@@ -1,5 +1,9 @@
 # Maxsen reference library
 
+> **The working library now lives in the `hexxcheang/maxsen-content` repo** (`marketing/sources/photos/`, with picture
+> ads in `marketing/sources/photos/picture-ads/`) and its `picture-ads-to-video` skill. That repo's tags win:
+> `ra-`, `rb-`, `alc-`, `lt-` and `j-` images are **concept renders**, never customer homes. This file is kept as an overview.
+
 Every picture we can use as a reference for videos: picture ads, real installation photos, relit scenes and product
 shots. **It grows:** every new picture ad goes into `library/picture-ads/` and gets a row here. The more references,
 the better and more accurate the videos.
@@ -21,8 +25,8 @@ Paths below are in the website repo (`maxsen_website/assets/`) unless stated.
 ## Real rooms in scene pairs (best for "before → after" videos)
 | Files | What | Tag | Use for |
 |---|---|---|---|
-| `ra-off, ra-on, ra-morning, ra-evening, ra-movie, ra-night, ra-path, ra-cove, ra-down, ra-pic` | One living room in 10 lighting states (curved sofa, stone TV wall, cove, downlights, curtains, artwork) | RELIT (site: "a real room, relit") | Start/end frames for "One press" and scene videos |
-| `rb-off, rb-on, rb-morning, rb-evening, rb-movie, rb-night` | A second living room in 6 states (arched niches, fan, curtains) | RELIT (same series, check) | Same |
+| `ra-off, ra-on, ra-morning, ra-evening, ra-movie, ra-night, ra-path, ra-cove, ra-down, ra-pic` | One living room in 10 lighting states (curved sofa, stone TV wall, cove, downlights, curtains, artwork) | CONCEPT (content repo files it as a concept render) | Start/end frames for "One press" and scene videos |
+| `rb-off, rb-on, rb-morning, rb-evening, rb-movie, rb-night` | A second living room in 6 states (arched niches, fan, curtains) | CONCEPT | Same |
 | `alc-living-2200, alc-dining-1800, alc-bedroom-1900, alc-path-1800` | Rooms at candlelight warmth (1,800–2,200 K) | VISUAL (Light Alchemist page says visualisation) | Candlelight end frames; label as visualised |
 
 ## Real installations

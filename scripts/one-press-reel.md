@@ -79,3 +79,9 @@ For when real footage isn't filmed yet. Built with the `maxsen-video-from-refere
 **Gate 1 re-score for Version B: 18/20 ✅** (check 9 stays 2 with the AI label and caption; check 5 drops to 1 because
 there's no real person, and check 6 to 1 because the reveal is less surprising when it isn't real footage.)
 Real footage (Version A) remains the 20/20 version and should be filmed when a home is available.
+
+
+---
+
+## Draft made (6 Dec 2026)
+Built from real-installation stills in the content repo: `maxsen-content/marketing/output/2026-12-picture-reels/P1_one_press.mp4` (18/20, light change graded in the edit, disclosed in its NOTES). Version B above (AI from `ra-*` concept renders) is superseded.

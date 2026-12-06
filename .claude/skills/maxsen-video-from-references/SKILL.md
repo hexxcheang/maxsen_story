@@ -5,6 +5,10 @@ description: Turn Maxsen picture ads and photos from the reference library into 
 
 # Maxsen: videos from our picture references
 
+> **Use the `picture-ads-to-video` skill in the `hexxcheang/maxsen-content` repo for real work.** It builds reels from
+> stills with the team's brand toolkit (`marketing/production/scripts/picture_ad.py`) and keeps the picture-ad index.
+> This file stays as the planning summary; where they differ, the content repo wins.
+
 The library in `library/catalog.md` holds every picture we can build videos from: picture ads, real installs, relit
 scenes, product shots. It grows with every new picture ad, and each new video is made from the best references in it.
 
