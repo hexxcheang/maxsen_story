@@ -89,6 +89,7 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | More → Better → New: grow a channel before adding one | [AH] ✅ | Post more of what works on Instagram, improve it, only then add TikTok / YouTube / ads | to try |
 | Cold outreach: personalise + big, fast value | [AH] ✅ | New ID firms: name one of their real projects, offer a showroom laminate + lighting session for their next client | to try |
 | Local ads: trust is high; use team footage; dominate one market first | [AH] 🟡 | Team and hands-on-site footage (no face needed); start with new BTO owners before key collection | to try |
+| Lead getters: referrals, employees, agencies, affiliates | [AH] ✅ | IDs and MyDigitalLock outlets as partners who bring homeowners; terms are the owner's decision | needs owner |
 | Content must lead to revenue, not just reach | [JY] ✅ | Every post points to the showroom, WhatsApp or packages page | to try |
 
 **ACA WhatsApp template (interior designer you've worked with):**
@@ -109,6 +110,7 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | Lead with what looks best on camera | [JY] ✅ | Lusano crystal and laminate first; AI for drafts only, real moments and voice stay human | to try |
 | Show the work: free audits, documented | [AH] 🟡 | Filmed free "switch and lighting check" of a real home (with permission) | to try |
 | What-Who-When: many ad angles from one offer | [AH] 🟡 (weak) | "Beautiful switches" × "BTO couples" × "before carpentry", etc. | to try |
+| Reels for reach, carousels for saves | 🟡 (platform studies) | Reels for Attract posts; carousels for Position posts (five visits, choosing a switch, Prestige vs Noble) | to try |
 | Silent film reels for reach | [JY] 🟡 | "Three years" reel; no face needed | to try |
 | Signature series | [JY] ✅ | "Laminate of the day" (100+ episodes); "Visit 1 of 5" | to try |
 | "Save and fill in" formula captions | [JY] ✅ | Caption planner: "Living room: ___ scene. Bedroom: ___. Entrance: ___ keys." Save it → BTO plan | to try |
@@ -162,6 +164,7 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 |---|---|---|---|
 | Raise perceived likelihood of success | [AH] ✅ | Swarovski certificate, 5.0 rating (check count), hundreds of homes, real home stories | to try |
 | Before-and-after at every job; keep proof fresh and plentiful | [AH] 🟡 ("Proof > Promise" ✅) | Film the same wall before (old switch) and after (Maxsen) + the first press at handover, with permission, at every install | to try |
+| Testimonials: ask about the worry before and the impact after | [AH] 🟡 | Film three questions at handover (with permission): worry before, first thing they did, advice to a friend | to try |
 | Promises sound alike; proof is unique. Use proof that's hard to fake. | [AH] 🟡 | Real install footage, the certificate, named reviews (with permission) | to try |
 | Talk to the audience; turn repeated questions into content | [JY] ✅ | Reply to every comment and DM; repeated questions → myth-busting posts | to try |
 

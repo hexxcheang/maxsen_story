@@ -296,3 +296,32 @@ give-ask ratio; referrals; warm outreach and ACA; proof-promise-plan.
    Generate many ad versions from one offer by combining what it gives, who it's for, and when it matters.
    - Source: [Margin Notes: What-Who-When](https://margin-notes-600.pages.dev/frameworks/what-who-when-framework)
    - **Maxsen:** "Beautiful switches" × "for BTO couples" × "before carpentry"; × "for condo owners" × "before handover"; etc.
+
+---
+
+## 2026-12-06 16:04 UTC (2026-12-07 00:04 SGT) · Daily batch (automatic)
+**Angles tried:** lead getters (referrals, employees, agencies, affiliates); advertising in real life; testimonial
+questions; carousels vs reels. **Nothing detailed found on:** advertising in real life / the roadmap chapter.
+
+1. **Lead getters: get others to bring leads** *(confirmed: $100M Leads chapter structure and episode descriptions)*
+   After the Core Four, he lists four "lead getters": customer referrals, employees, agencies, and affiliates and
+   partners. He calls affiliates "one of the highest leveraged lead getters"; referral chains run through partners
+   who each bring their own customers.
+   - Sources: [Part 10: Affiliates and Partners](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-10-affiliates-and-partners-100m-leads-book),
+     [Part 9: Employees and Agencies](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-9-employees-and-agencies-100m-leads-book)
+   - **Maxsen:** interior designers and MyDigitalLock (20+ outlets) are natural affiliates: each one already meets
+     many homeowners. A simple partner arrangement (terms: owner's decision) beats chasing every homeowner yourself.
+
+2. **Collect testimonials continuously, ask about the problem and the impact** *(reported: Hormozi on proof, plus
+   general testimonial guidance; his exact questionnaire wasn't in the results)*
+   - Sources: [Stop Making So Many Promises, Show More Proof](https://podscripts.co/podcasts/the-game-with-alex-hormozi/stop-making-so-many-promises-show-more-proof-ep-730),
+     [HubSpot: testimonial questions](https://blog.hubspot.com/service/testimonial-questions)
+   - **Maxsen:** at handover (with permission), film three answers: "What were you worried about before?",
+     "What did you do first when the scenes came on?", "What would you tell a friend who's renovating?"
+
+3. **Reels for reach, carousels for saves** *(reported: 2026 platform studies; not Hormozi's own words)*
+   Reels reach new people; carousels earn far more saves and suit step-by-step, comparisons and guides.
+   - Sources: [Hootsuite experiment](https://blog.hootsuite.com/experiment-carousels-vs-reels/),
+     [Fanpage Karma format reach](https://www.fanpagekarma.com/insights/instagram-format-reach/)
+   - **Maxsen:** reels for the Attract posts; carousels for the Position posts (the five visits, "how to choose your
+     switch", Prestige vs Noble).
