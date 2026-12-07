@@ -325,3 +325,22 @@ questions; carousels vs reels. **Nothing detailed found on:** advertising in rea
      [Fanpage Karma format reach](https://www.fanpagekarma.com/insights/instagram-format-reach/)
    - **Maxsen:** reels for the Attract posts; carousels for the Position posts (the five visits, "how to choose your
      switch", Prestige vs Noble).
+
+---
+
+## 2026-12-07 16:04 UTC (2026-12-08 00:04 SGT) · Daily batch (automatic; focused on organic reels, per the owner's 7 Dec note)
+**Angles tried:** organic short-form retention; packaging (topic, title, headline).
+
+1. **Clear beats clever for new viewers** *(reported: third-party analysis of his 2026 channel)*
+   His packaging moved "from vague and clever to clear"; vague titles such as "A Day in the Life" don't give a stranger
+   a reason to click, and he had drifted into content only his warm audience understood. A narrower topic brought a
+   more qualified audience.
+   - Source: [Postiz: The Hormozi 2026 Playbook](https://postiz.com/blog/hormozi-2026-audience-growth-playbook)
+   - **Maxsen:** for organic reels, keep the picture ads' quiet luxury look, but make the first words **clear** to a
+     stranger: "Hidden cove lighting in a BTO" before "A collection of quiet gestures". Poetic lines go second.
+
+2. **Short and fully watched beats long and half watched** *(reported: channel analysis and general Shorts guidance)*
+   Shorts carry most of his channel's views; summaries stress one takeaway per video and clipping where retention spikes.
+   - Sources: [OutlierKit: Hormozi growth strategy](https://outlierkit.com/resources/alex-hormozi-growth-strategy/),
+     [Reap: Hormozi-style Shorts](https://reap.video/blog/3-simple-strategies-to-create-viral-youtube-shorts-inspired-by-alex-hormozi)
+   - **Maxsen:** keep aesthetic reels to one idea and 7–12 s, so most viewers finish and rewatch.

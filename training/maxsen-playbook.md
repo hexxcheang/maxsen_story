@@ -33,6 +33,8 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | Open on pain, move to transformation | [JY] 🟡 | Plain white plastic switch → Lusano in laminate and crystal | to try |
 | Contrarian / myth-busting openers | [JY] 🟡 | "Your smart home isn't stupid. Your walls are concrete." | to try |
 | "Bad → better → best" progression | [JY] 🟡 | "Bad, better, best switch for your entrance": plastic → plain smart switch → Lusano laminate + crystal | to try |
+| Clear beats clever for strangers | [AH] 🟡 | Organic reels: clear first words ("Hidden cove lighting in a BTO"), poetic line second | to try |
+| One idea, 7–12 s, fully watched | [AH] 🟡 | Aesthetic reels short enough to finish and rewatch | to try |
 | Name the offer or freebie well: naming drives engagement most | [AH] 🟡 | See MAGIC naming (section 3) | to try |
 
 ## 2. Story structure
