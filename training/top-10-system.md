@@ -23,6 +23,7 @@ Score each line 0, 1 or 2. **Only film scripts that score 16 or more.** Below 16
 | 10 | **Ask** | Hard sell | Two asks | None, or one light ask |
 
 Check 9 has no 1: content is either original and true or it doesn't go out.
+**Check 5 must score 2** (owner, 8 Dec 2026): a script without a person, a moment and a change fails, whatever its total.
 
 ---
 

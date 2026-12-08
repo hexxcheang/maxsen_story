@@ -11,7 +11,8 @@ Pass mark: **16/20**. Checks: 1 first 2 seconds · 2 works muted · 3 one strong
 | P3 "What S$1,990 gets your home" (maxsen-content) | 2 | 2 | 1 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | **17** | ✅ Pass |
 | P4 "5.0 from 145 reviews" (maxsen-content) | 2 | 2 | 1 | 1 | 1 | 1 | 2 | 2 | 2* | 2 | **16** | ✅ Pass (check review count) |
 | Laminate launch reel "Except this one" (`scripts/laminate-launch-reel.md`) | 2 | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2* | 2 | **18** | ✅ Pass (once brackets are filled) |
-| Y2 "Spend more, unlock more" v2 with the gift list (maxsen-content, 7 Dec) | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 2 | 2* | 2 | **18** | ⏳ Pass once the gift list, end date and website are confirmed |
+| Y2 "Spend more, unlock more" v2 (honest re-score, 8 Dec: a price list, not a story) | 1 | 2 | 1 | 2 | 0 | 1 | 1 | 2 | 2* | 2 | **14** | ❌ Replaced by v3 |
+| **Y3 "You crossed these off"** (`scripts/year-end-wishlist-reel.md`) | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2* | 1 | **19** | ✅ Pass once the gifts, end date and website are confirmed |
 | "The 2 a.m. walk" (`training/learn-from-jun-yuh.md`, C) | 2 | 1 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | **18** | ✅ Pass |
 | "The one thing nobody chooses" (`learn-from-jun-yuh.md`, A) | 2 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | 2 | **15** | ❌ Fix first |
 | "No neutral wire? Not the end." (`learn-from-jun-yuh.md`, B) | 2 | 1 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | **14** | ❌ Fix first |
@@ -31,3 +32,8 @@ Pass mark: **16/20**. Checks: 1 first 2 seconds · 2 works muted · 3 one strong
 
 ## Lowest scores across all scripts
 **Check 4, reason to send**, is the weakest everywhere. Every new script should name who the viewer will send it to.
+
+## Lesson (8 Dec 2026): I scored a price list 18/20
+Y2 was a tier ladder and a gift catalogue, and I gave it 1 on check 5 instead of 0 and passed it. The owner caught it.
+From now on: **if check 5 is 0 or 1, the script fails, whatever the total.** An offer is the turning point of a story,
+never the story itself.

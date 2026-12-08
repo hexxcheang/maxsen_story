@@ -20,6 +20,10 @@ and in WhatsApp, not posted as they are. Anything that is posted (tips, myths, p
 | "Plan your switches before carpentry." | "[A client] called us after their carpentry was done. Moving one switch meant [what it cost them]. Here's how to avoid it." |
 | "Book a showroom visit." | "[A visitor] walked in sure they wanted plain white switches. Then they touched the Prestige." |
 
+**Offers are stories too (owner, 8 Dec 2026):** the offer is the turning point, not the content. Find the moment the
+viewer already lives (crossing the nice things off the reno list) and let the offer change it ("this year-end, they come
+back"). Tell it as "you" when the person in the pictures is an AI character. See `scripts/year-end-wishlist-reel.md`.
+
 **The story test for every post:** Is there a person? A moment? A change? If not, rewrite it before posting.
 **Real people only:** the bracketed parts must be real customer moments (with permission), never invented.
 
