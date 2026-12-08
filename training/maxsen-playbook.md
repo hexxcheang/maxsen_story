@@ -66,6 +66,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Money model: attraction → upsell / downsell → continuity | [AH] ✅ (details 🟡) | Attraction: free showroom visit / BTO switch plan. Upsell: Lusano laminate + Swarovski, Light Alchemist 1,800 K. Downsell: entry packages. Continuity: [service plan?] | needs owner |
 | Premium: compete on value, not price; price on outcome | [AH] 🟡 | Don't race mass-market switches on price; show crystal, 100+ laminates, five visits, own electricians | to try |
 | Urgency (time) and scarcity (quantity), only when real | [AH] 🟡 | BTO key collection cohorts; "plan before carpentry"; festive seasons; launch bonus window; [monthly install capacity] | needs owner |
+| Holiday offers: gift with purchase, "free with prepay", gift cards | [AH] 🟡 | Year-end tier gifts unlock when the deposit is paid by [end date]; a festive gift voucher is an idea only. Terms on maxsen.sg before posting | needs owner |
+| Willingness to pay rises with speed, specificity, less friction | [AH] 🟡 | Specific: "for BTO homes, before carpentry". Less friction: five visits, in-house electricians. Speed: only with a confirmed [lead time] | to try |
 
 **The Maxsen stack (draft, from facts on maxsen.sg):**
 | Homeowner problem | Named part of the offer |
@@ -172,6 +174,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Before-and-after at every job; keep proof fresh and plentiful | [AH] 🟡 ("Proof > Promise" ✅) | Film the same wall before (old switch) and after (Maxsen) + the first press at handover, with permission, at every install | to try |
 | Testimonials: ask about the worry before and the impact after | [AH] 🟡 | Film three questions at handover (with permission): worry before, first thing they did, advice to a friend | to try |
 | Promises sound alike; proof is unique. Use proof that's hard to fake. | [AH] 🟡 | Real install footage, the certificate, named reviews (with permission) | to try |
+| Reality is the moat: as AI content spreads, real proof matters more | [AH] 🟡 | Every AI reel labelled and paired with real proof (install clip, real hand at a switch); cut "not X, it's Y" caption lines | to try |
 | Talk to the audience; turn repeated questions into content | [JY] ✅ | Reply to every comment and DM; repeated questions → myth-busting posts | to try |
 
 ---
@@ -184,3 +187,4 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 5. **Laminate matching:** can customers match their carpentry laminate?
 6. **Continuity:** would you offer an ongoing service or maintenance plan?
 7. **Early-bird reward:** for the laminate launch, what reward, and for how many bookings?
+8. **Year-end tier offer:** the gift list and values, end date, terms, and putting it on maxsen.sg before posting.

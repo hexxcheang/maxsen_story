@@ -344,3 +344,41 @@ questions; carousels vs reels. **Nothing detailed found on:** advertising in rea
    - Sources: [OutlierKit: Hormozi growth strategy](https://outlierkit.com/resources/alex-hormozi-growth-strategy/),
      [Reap: Hormozi-style Shorts](https://reap.video/blog/3-simple-strategies-to-create-viral-youtube-shorts-inspired-by-alex-hormozi)
    - **Maxsen:** keep aesthetic reels to one idea and 7–12 s, so most viewers finish and rewatch.
+
+---
+
+## 2026-12-08 16:04 UTC (2026-12-09 00:04 SGT) · Daily batch (automatic)
+**Angles tried:** holiday promotions and gift-with-purchase; tiered (good/better/best) offers; getting more Google
+reviews; AI content and authenticity; downsell / premium pricing math. **Nothing from him found on:** tiered offers or
+Google reviews (only general guides came back, not logged).
+
+1. **Holiday offers: gift cards and "free with prepay"** *(reported: episode outline and summaries of "How to Get Rich
+   This Holiday Season", 2023; listed as Ep 619 and Ep 638)*
+   His holiday strategies include loss leaders, gift cards, high-ticket items with real scarcity, and "free with
+   prepay": the customer pays up front and gets extra value free. He argues gift-card buyers are new customers you are
+   paid to acquire.
+   - Sources: [Ep 619 outline (podscripts)](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-get-rich-this-holiday-season-ep-619),
+     [Ep 638 summary (Deciphr)](https://www.deciphr.ai/podcast/how-to-get-rich-this-holiday-season-ep-638)
+   - **Maxsen:** the year-end tier offer is already a gift-with-purchase. "Free with prepay" fits it: the gift is
+     unlocked when the deposit is paid by [end date]. A Maxsen gift voucher for the festive season is an idea only;
+     both need the owner's terms before anything is posted.
+
+2. **Reality is the moat: proof beats content as AI spreads** *(reported: summaries of "How to Build a Brand in the Age
+   of AI", Ep 976, and "The New Way of Making Content in the Age of AI", 2026)*
+   As AI content floods feeds, people trust verifiable results and real-world experience more. One write-up also
+   reports him calling out AI-writing tells such as forced "it's not X, it's Y" lines.
+   - Sources: [Ep 976 summary (Shortform)](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-06-04-episode-summary-how-to-build-a-brand-in-the-age-of-ai-ep-976),
+     [nowbam: Hormozi on content in the age of AI](https://nowbam.com/how-alex-hormozi-thinks-about-content-in-the-age-of-ai-what-agents-can-implement-today/),
+     [MindStudio: Hormozi AI strategy 2026](https://www.mindstudio.ai/blog/alex-hormozi-ai-strategy-2026)
+   - **Maxsen:** AI picture reels can attract, but every AI reel is labelled and sits next to real proof (a real
+     install clip, a real hand at a switch). Cut "not X, it's Y" lines from captions; they read as AI-written.
+
+3. **Speed, specificity and less friction raise what people will pay** *(reported: summaries of "The Downsell Math and
+   How to Build an Offer Worth 10x More", Ep 986, Jul 2026)*
+   He argues against muddled mid-range pricing and names three levers on willingness to pay: speed, specificity (built
+   for one clear avatar) and friction removed.
+   - Sources: [Ep 986 summary (Shortform)](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-07-09-episode-summary-the-downsell-math-and-how-to-build-an-offer-worth-10x-more-ep-986),
+     [Ep 986 (Podscan)](https://podscan.fm/e/ep_3eoyjmmb8266jmbk)
+   - **Maxsen:** sell the premium on the levers it really has: **specific** ("for BTO homes, before carpentry"),
+     **less friction** (five planned visits, in-house electricians, one network). **Speed** only if the owner confirms
+     a real timeline [install lead time].
