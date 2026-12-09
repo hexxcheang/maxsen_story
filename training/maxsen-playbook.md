@@ -68,6 +68,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Urgency (time) and scarcity (quantity), only when real | [AH] 🟡 | BTO key collection cohorts; "plan before carpentry"; festive seasons; launch bonus window; [monthly install capacity] | needs owner |
 | Holiday offers: gift with purchase, "free with prepay", gift cards | [AH] 🟡 | Year-end tier gifts unlock when the deposit is paid by [end date]; a festive gift voucher is an idea only. Terms on maxsen.sg before posting | needs owner |
 | Willingness to pay rises with speed, specificity, less friction | [AH] 🟡 | Specific: "for BTO homes, before carpentry". Less friction: five visits, in-house electricians. Speed: only with a confirmed [lead time] | to try |
+| Rollover: credit a past purchase towards a bigger offer | [AH] 🟡 | Past clients adding rooms they skipped; any credit is the owner's decision | needs owner |
 
 **The Maxsen stack (draft, from facts on maxsen.sg):**
 | Homeowner problem | Named part of the offer |
@@ -99,6 +100,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Local ads: trust is high; use team footage; dominate one market first | [AH] 🟡 | Team and hands-on-site footage (no face needed); start with new BTO owners before key collection | to try |
 | Lead getters: referrals, employees, agencies, affiliates | [AH] ✅ | IDs and MyDigitalLock outlets as partners who bring homeowners; terms are the owner's decision | needs owner |
 | Content must lead to revenue, not just reach | [JY] ✅ | Every post points to the showroom, WhatsApp or packages page | to try |
+| Winback: re-contact past leads and customers with one short line | [AH] 🟡 | WhatsApp past showroom visitors / enquiries who never booked: "Are you still planning the switches for your new home?" Most valuable first, personally | to try |
 
 **ACA WhatsApp template (interior designer you've worked with):**
 > Hi [name], hope [the project / your week] is going well. *(Acknowledge)*
@@ -138,6 +140,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | BAMFAM: book the next meeting before this one ends | [AH] ✅ | No showroom visitor leaves without the next step booked; every install visit ends with the next confirmed | to try |
 | Premium decoy: show the top option first | [AH] 🟡 | Show Lusano+ Prestige first; Noble then feels like the sensible premium choice | to try |
 | Proof → Promise → Plan; proof first | [AH] 🟡 | Show a real install or the Swarovski certificate before talking features | to try |
+| Price objection: test it, then reframe against use, never discount | [AH] 🟡 | Ask "If price weren't a question, is the Lusano the one you'd want?" Then the switch you touch every day for [years]; a per-day figure only with a real price and lifespan. Show the quote written down | to try |
 
 **Showroom conversation guide (CLOSER):**
 | Step | What to do at Maxsen |
@@ -161,7 +164,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 ## 8. Systems and production
 | Skill | Source | Maxsen version | Status |
 |---|---|---|---|
-| "Complexity kills consistency"; consistency is a systems problem | [JY] ✅ | Fewer posts before a heavier system | to try |
+| "Complexity kills consistency"; consistency is a systems problem | [JY] ✅ | Fewer posts before a heavier system. Beginners stall on filming and editing, not ideas ([JY] 🟡): one fixed shot template, one filming afternoon | to try |
 | Batch in three phases: plan, film, edit | [JY] 🟡 | Monday plan, one filming afternoon, 30 min a day editing | to try |
 | Scene library of labelled B-roll | [JY] 🟡 | 12 folders (see `learn-from-jun-yuh.md`) | to try |
 | Own toolkit: hook swipe file, script template, retention check | [JY] 🟡 | Maxsen hook swipe file from the story bank; the launch reel's shot table as the template; check where viewers drop off on every reel | to try |
@@ -188,3 +191,5 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 6. **Continuity:** would you offer an ongoing service or maintenance plan?
 7. **Early-bird reward:** for the laminate launch, what reward, and for how many bookings?
 8. **Year-end tier offer:** the gift list and values, end date, terms, and putting it on maxsen.sg before posting.
+9. **Rollover credit:** would past clients get any credit towards adding rooms later?
+10. **Price and lifespan facts:** a real price range and how long the switches last, before any "per day" comparison.

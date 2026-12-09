@@ -382,3 +382,38 @@ Google reviews (only general guides came back, not logged).
    - **Maxsen:** sell the premium on the levers it really has: **specific** ("for BTO homes, before carpentry"),
      **less friction** (five planned visits, in-house electricians, one network). **Speed** only if the owner confirms
      a real timeline [install lead time].
+
+---
+
+## 2026-12-09 16:04 UTC (2026-12-10 00:04 SGT) · Daily batch (automatic)
+**Angles tried:** reactivating past leads and customers (winback); price objections ("too expensive", "I need to think
+about it"); the Ostrich Jacket price episode; new episodes from Sept to Dec 2026. **Nothing found on:** episodes after
+Ep 998 (Sept 2026; its summary is paywalled), or a Hormozi script for "I need to think about it".
+
+1. **Winback: go back to the people who already said "maybe"** *(reported: third-party summaries of $100M Money
+   Models and $100M Leads; book text not checked)*
+   Past customers who left in the last 6 to 18 months are the first winback group; prioritise them by what they
+   originally bought, and reach the most valuable personally. The short reactivation message he cites (Dean Jackson's
+   "9-word email") is simply: "Are you still looking to [get the result]?" The rollover upsell credits some or all of a
+   past purchase towards a bigger offer.
+   - Sources: [jxnl: $100M Money Models complete report](https://jxnl.co/writing/2025/08/20/the-100m-money-models-the-complete-report),
+     [Margin Notes: rollover upsell](https://margin-notes-site.pages.dev/p/framework/rollover-upsell-system.html),
+     [Margin Notes: winback process](https://margin-notes-600.pages.dev/frameworks/winback-campaign-process)
+   - **Maxsen:** WhatsApp past showroom visitors and enquiries who never booked, one short line each: "Are you still
+     planning the switches for your new home?" Past clients first in line for "add the rooms you skipped". Any credit
+     for past purchases (rollover) is the owner's decision; nothing promised until set.
+
+2. **Price objections: reframe against use, don't discount; check if price is the real reason** *(reported: episode
+   outline of "The Ostrich Jacket Price Overcome", Ep 69, 2018; a transcript summary of his sales content; Shortform
+   preview of "Rich People Buy Differently", Ep 949, Mar 2026)*
+   Answer "too expensive" by comparing the cost with how often it is used and enjoyed (his cost-per-wear jacket
+   example), not by dropping the price; your own discomfort with the price shouldn't stop the sale. To test whether
+   price is the real objection, ask the hypothetical: "If this were perfect, would you do it?" Ep 949 suggests writing
+   the price down or showing it on a calculator if saying a high price aloud is uncomfortable.
+   - Sources: [Ep 69 (Audioscrape)](https://www.audioscrape.com/podcast/the-game-with-alex-hormozi/episode/the-ostrich-jacket-price-overcome-how-to-sell-anyone-on-anything-at-any-price-related-to-fitness--one-of-the-most-solid-price-objections-i-know-ofand-why-everyone-loves-to-buy--ep-69-2),
+     [Ep 69 summary (Deciphr)](https://deciphr.ai/podcast/the-ostrich-jacket-price-overcome-how-to-sell-anyone-on-anything-at-any-price-related-to-fitness-one-of-the-most-solid-price-objections-i-know-ofand-why-everyone-loves-to-buy-ep-69),
+     [Price objections summary (Recapio)](https://recapio.com/digest/how-to-handle-price-objections-by-hormozi-highlights),
+     [Ep 949 (Shortform)](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-03-03-episode-summary-rich-people-buy-differently-so-price-like-it-ep-949)
+   - **Maxsen:** in the showroom, first ask "If price weren't a question, is the Lusano the one you'd want at your
+     entrance?" If yes, talk about use: the switch you touch every day, for [years it lasts]. A per-day figure only
+     with the real price and a real lifespan the owner confirms; never invented. Show the quote written down.

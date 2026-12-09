@@ -212,3 +212,18 @@ business storytelling returned nothing from him.
   logged)*. Source: [Creator Unplugged (Apple Podcasts)](https://podcasts.apple.com/ky/podcast/creator-unplugged/id1896912377).
   Aileen Xu (Lavendaire) is listed as a guest, but no episode content was found.
 - Recommendation stands: replace him in the daily batch (owner to choose who).
+
+---
+
+## 2026-12-09 16:04 UTC (2026-12-10 00:04 SGT) · Daily batch (automatic)
+**Angles tried:** December 2026 videos and podcast episodes; the Mark Manson Creator Unplugged episode; his Substack /
+Instagram storytelling tips in 2026. **Nothing substantive new (sixth day).** No December material is indexed, and no
+summary or transcript of the Mark Manson episode exists online. One minor point only:
+- **Beginners get stuck on filming and editing, not on the story** *(reported: third-party summaries of his
+  Storytelling Content Challenge promo video; his own claim about his challenge students)*. Feedback from his second
+  challenge round reportedly showed beginners struggled less with storytelling than with filming and editing.
+  - Sources: [YouTube summary](https://youtubesummary.com/summary/tUJgaUXyCfs),
+    [SozAI transcript summary](https://sozai.app/transcript/become-master-storyteller-2/)
+  - **Maxsen:** the story bank already has the ideas; the bottleneck will be getting them filmed. Keep one fixed shot
+    template (the launch reel's shot table) and one filming afternoon a week, so filming is the easy part.
+- Recommendation stands: replace him in the daily batch (owner to choose who).
