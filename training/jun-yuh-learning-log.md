@@ -227,3 +227,12 @@ summary or transcript of the Mark Manson episode exists online. One minor point 
   - **Maxsen:** the story bank already has the ideas; the bottleneck will be getting them filmed. Keep one fixed shot
     template (the launch reel's shot table) and one filming afternoon a week, so filming is the easy part.
 - Recommendation stands: replace him in the daily batch (owner to choose who).
+
+---
+
+## 2026-12-10 16:04 UTC (2026-12-11 00:04 SGT) · Daily batch (automatic)
+**Angles tried:** December 2026 storytelling material; newest Creator Unplugged episodes; his long-form YouTube in
+2026; recent Instagram reel captions and comment CTAs. **Nothing new (seventh day).** The newest indexed episode is
+still the Mark Manson one (listed Aug 2026), with no summary. Searches on his long-form channel returned only
+third-party subscriber estimates (not a lesson, not logged); Instagram searches returned nothing about him.
+- Recommendation stands: replace him in the daily batch (owner to choose who).

@@ -417,3 +417,48 @@ Ep 998 (Sept 2026; its summary is paywalled), or a Hormozi script for "I need to
    - **Maxsen:** in the showroom, first ask "If price weren't a question, is the Lusano the one you'd want at your
      entrance?" If yes, talk about use: the switch you touch every day, for [years it lasts]. A per-day figure only
      with the real price and a real lifespan the owner confirms; never invented. Show the quote written down.
+
+---
+
+## 2026-12-10 16:04 UTC (2026-12-11 00:04 SGT) · Daily batch (automatic)
+**Angles tried:** the "I need to talk to my spouse" objection; the menu upsell ($100M Money Models, Part 5); local
+events as a lead source; bonuses after the sale and continuity "lifetime upgrades" ($100M Lost Chapters).
+**Nothing new to use on:** bonuses after the sale (pitch core first, then bonuses, is already logged; "fast wins" is
+already under onboarding) or continuity upgrades (only an auto-generated summary, and it suits memberships, not a
+one-off install).
+
+1. **Five surface objections, three causes ("the onion of blame")** *(reported: third-party summaries of Ep 897 "Why
+   People Don't Buy Your Offer" and a newsletter summary of the same idea)*
+   Objections show up as time, value, fit, authority or avoidance. Underneath they blame circumstances, then other
+   people, then (at the core) the buyer's own fear of deciding. "I need to talk to my spouse" is the authority
+   objection. The "would you do it if it were perfect?" test (already logged) separates a fit problem from the rest.
+   No direct Hormozi script for the spouse objection was found; the common sales advice in the results (not his) is to
+   get both decision-makers to the appointment.
+   - Sources: [Shortform: Why People Don't Buy Your Offer, Ep 897](https://shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-05-31-episode-summary-why-people-dont-buy-your-offer-ep-897),
+     [Peeling back the onion of blame](https://podup.substack.com/p/peeling-back-the-onion-of-blame)
+   - **Maxsen:** a home is usually a joint decision. When a showroom visit is booked, invite both partners ("Will you
+     both be able to come? It's easier to choose finishes together"). If one comes alone and says "I need to ask my
+     wife/husband", name it kindly, ask what they think their partner will ask, and book a time for both to come back
+     or a short video call (BAMFAM).
+
+2. **The menu upsell: unsell, prescribe, give a choice of A or B** *(reported: several summaries of $100M Money
+   Models Part 5, Ep 942; step wording varies, and a fourth step, card on file, doesn't fit Maxsen)*
+   First tell the customer what they don't need (builds trust), then prescribe what they do need as if they've already
+   bought it, then offer a choice between two options instead of a yes/no question.
+   - Sources: [Shortform: Part 5 Upsell Offers, Ep 942](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-08-19-episode-summary-part-5-upsell-offers-100m-money-models-audiobook-ep-942),
+     [Margin Notes: menu upsell](https://margin-notes-site.pages.dev/p/framework/menu-upsell-four-tactics.html),
+     [The $100M Money Models complete report](https://jxnl.co/writing/2025/08/20/the-100m-money-models-the-complete-report)
+   - **Maxsen:** in the switch plan, say honestly which rooms don't need a smart switch (e.g. a store room), prescribe
+     the rooms that do ("for your entrance and living room, this is what we'd put in"), then ask "Lusano in laminate or
+     Lusano with crystal for the entrance?" rather than "do you want an upgrade?". Only real recommendations.
+
+3. **Local events instead of booths** *(reported: a third-party summary of "How I'd Turn One Event Into $2.5 Million",
+   Sept 2026, plus an earlier summary of his local-marketing advice; figures in the episode are about clinics, not
+   Maxsen)*
+   He favours small, regular local events built around a genuinely useful diagnostic, and with other people's events
+   he'd negotiate stage time, the email list or a referral arrangement rather than just paying for a booth.
+   - Sources: [Shortform: How I'd Turn One Event Into $2.5 Million](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-09-17-episode-summary-how-i-d-turn-one-event-into-2-5-million)
+   - **Maxsen:** a small showroom evening for new BTO owners, "plan your switches before carpentry", where each household
+     brings its floor plan and leaves with a rough switch plan (the "one step" lead magnet, done live). With an ID firm
+     or a home fair, ask for a short talk or a joint session rather than only a booth. Frequency, dates and capacity are
+     the owner's decision.

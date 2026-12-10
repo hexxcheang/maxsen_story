@@ -101,6 +101,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Lead getters: referrals, employees, agencies, affiliates | [AH] ✅ | IDs and MyDigitalLock outlets as partners who bring homeowners; terms are the owner's decision | needs owner |
 | Content must lead to revenue, not just reach | [JY] ✅ | Every post points to the showroom, WhatsApp or packages page | to try |
 | Winback: re-contact past leads and customers with one short line | [AH] 🟡 | WhatsApp past showroom visitors / enquiries who never booked: "Are you still planning the switches for your new home?" Most valuable first, personally | to try |
+| Small regular local events, not just booths | [AH] 🟡 | Showroom evening for new BTO owners: bring your floor plan, leave with a rough switch plan. With ID firms / home fairs, ask for a talk or joint session, not only a booth. Dates and capacity: owner | needs owner |
 
 **ACA WhatsApp template (interior designer you've worked with):**
 > Hi [name], hope [the project / your week] is going well. *(Acknowledge)*
@@ -141,6 +142,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Premium decoy: show the top option first | [AH] 🟡 | Show Lusano+ Prestige first; Noble then feels like the sensible premium choice | to try |
 | Proof → Promise → Plan; proof first | [AH] 🟡 | Show a real install or the Swarovski certificate before talking features | to try |
 | Price objection: test it, then reframe against use, never discount | [AH] 🟡 | Ask "If price weren't a question, is the Lusano the one you'd want?" Then the switch you touch every day for [years]; a per-day figure only with a real price and lifespan. Show the quote written down | to try |
+| Five objections (time, value, fit, authority, avoidance); "I need to ask my partner" = authority | [AH] 🟡 | Invite both partners when booking the showroom visit. If one comes alone: ask what their partner will want to know, answer it, then book a time for both (BAMFAM) | to try |
+| Menu upsell: unsell what they don't need, prescribe what they do, offer A or B | [AH] 🟡 | Say which rooms don't need smart switches; prescribe entrance and living room; ask "laminate or crystal for the entrance?" not "want an upgrade?" | to try |
 
 **Showroom conversation guide (CLOSER):**
 | Step | What to do at Maxsen |
@@ -193,3 +196,4 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 8. **Year-end tier offer:** the gift list and values, end date, terms, and putting it on maxsen.sg before posting.
 9. **Rollover credit:** would past clients get any credit towards adding rooms later?
 10. **Price and lifespan facts:** a real price range and how long the switches last, before any "per day" comparison.
+11. **Showroom evening:** would you host a small "plan before carpentry" evening for new BTO owners? How often, how many households, and what do they leave with?
