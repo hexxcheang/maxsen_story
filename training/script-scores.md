@@ -13,6 +13,11 @@ Pass mark: **16/20**. Checks: 1 first 2 seconds · 2 works muted · 3 one strong
 | Laminate launch reel "Except this one" (`scripts/laminate-launch-reel.md`) | 2 | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2* | 2 | **18** | ✅ Pass (once brackets are filled) |
 | Y2 "Spend more, unlock more" v2 (honest re-score, 8 Dec: a price list, not a story) | 1 | 2 | 1 | 2 | 0 | 1 | 1 | 2 | 2* | 2 | **14** | ❌ Replaced by v3 |
 | **Y3 "You crossed these off"** (`scripts/year-end-wishlist-reel.md`) | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2* | 1 | **19** | ✅ Pass once the gifts, end date and website are confirmed |
+| **Shoot 11 Dec, Showroom 1 "11pm. Hands full."** (`scripts/shoot-11-dec-showroom-and-site.md`) | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2* | 2 | **20** | ✅ Pass (fill key name and scene) |
+| Shoot 11 Dec, Showroom 2 "They came in for white." (real visitor only) | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2* | 1 | **19** | ✅ Pass if it really happens, with permission |
+| Shoot 11 Dec, backup "The ones that didn't make it." | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2* | 2 | **19** | ✅ Pass if real rejected samples exist |
+| Shoot 11 Dec, Site 1 "The cheapest day to move a switch." | 2 | 2 | 1 | 2 | 2 | 1 | 2 | 2 | 2* | 1 | **17** | ✅ Pass (series: Visit 1 of 5) |
+| Shoot 11 Dec, Site 2 "What were you worried about?" | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 1 | 2* | 2 | **18** | ✅ Pass (client's real words, permission) |
 | "The 2 a.m. walk" (`training/learn-from-jun-yuh.md`, C) | 2 | 1 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | **18** | ✅ Pass |
 | "The one thing nobody chooses" (`learn-from-jun-yuh.md`, A) | 2 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | 2 | **15** | ❌ Fix first |
 | "No neutral wire? Not the end." (`learn-from-jun-yuh.md`, B) | 2 | 1 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | **14** | ❌ Fix first |
