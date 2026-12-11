@@ -462,3 +462,55 @@ one-off install).
      brings its floor plan and leaves with a rough switch plan (the "one step" lead magnet, done live). With an ID firm
      or a home fair, ask for a short talk or a joint session rather than only a booth. Frequency, dates and capacity are
      the owner's decision.
+
+---
+
+## 2026-12-11 16:05 UTC (2026-12-12 00:05 SGT) · Daily batch (automatic)
+**Angles tried:** downsells ($100M Money Models, Part 6 / Chapter 13); lead nurture and follow-up cadence; turning
+customer questions into content (Ep 998, "If You Hate Selling, Watch This", Sept 2026, now summarised); his newest
+episode ("Unfortunately, Business Really Is This Simple", 3 Dec 2026). **Nothing new to use on:** lead nurture (the
+"four pillars" and follow-up counts only appear in third-party templates and blog summaries; the morning-of reminder
+is already logged under show rates).
+
+1. **Downsell: something different for less, never the same thing for less** *(reported: a chapter summary of $100M
+   Money Models Ch 13 and the Ep 943 listing, "Part 6: Downsell Offers")*
+   Downselling changes **how they pay** (payment plans, trial with penalty) or **what they get** (feature downsell),
+   never the price of the same thing. Rules in the summary: a "no" to one offer isn't a "no" to everything; every
+   downsell is a trade; personalise, don't pressure; never lower the price just to close. A 1–10 check ("how bad do you
+   want to do this?") decides whether to keep adjusting terms. He prefers rewarding full payment ("prepay discount")
+   over perks for paying slowly: "If you give people the option to pay slower, they will pay slower."
+   - Sources: [Margin Notes: $100M Money Models Ch 13](https://margin-notes-600.pages.dev/books/100m-money-models/ch-13),
+     [Shortform: Part 6 Downsell Offers, Ep 943](https://shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-08-19-episode-summary-part-6-downsell-offers-100m-money-models-audiobook-ep-943)
+   - **Maxsen:** when the budget is the issue, never cut the price of the same plan. Change what they get: Lusano where
+     guests see and touch it (entrance, living room), another Maxsen range in the other rooms; or fewer rooms now and
+     the rest later. Payment options (instalments, any prepay reward) only if the owner sets them.
+
+2. **Show the question on screen and answer it straight away** *(reported: Shortform summary of Ep 998, a coaching
+   session with Tina Su)*
+   Turn the questions you answer every week into short posts; repetition that feels old to you is new to the audience.
+   Put a real community question on screen and answer it immediately, without a lead-in like "A lot of people have
+   been asking me this." Sort DM questions by how often they come up and answer the most common first.
+   - Source: [Shortform: If You Hate Selling, Watch This, Ep 998](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-09-10-episode-summary-if-you-hate-selling-watch-this-ep-998)
+   - **Maxsen:** for the wiring-check Q&A reels, the first frame is the real question as text (from a WhatsApp or
+     comment, with permission or anonymised), then the answer on site, no warm-up line. Keep a simple tally of the
+     questions customers ask most; that list is the order of the next Q&A reels.
+
+3. **Top three objections, each with layered proof** *(reported: same Ep 998 summary; it's a webinar structure)*
+   For each objection: state it the way the prospect believes it, say why it's mistaken, give the right view, then
+   layer proof (examples, stories, numbers). He also suggests pitching add-ons when enthusiasm peaks mid-programme,
+   not at the end, and answering spouse or partner worries with transparency and a short guarantee, not a lower price.
+   - Source: as above.
+   - **Maxsen:** three posts (or one carousel each) on the beliefs that stop people: "no neutral wire means no smart
+     switches", "Wi-Fi won't get through concrete walls", [the third most common worry, from the question tally].
+     Proof must be real installs. Mention add-on rooms when the client first sees their scenes come on, not after
+     handover. Any partner-approval guarantee is the owner's decision.
+
+4. **Educate while the quote is being prepared; check if you could deliver double** *(reported: Shortform summary of
+   "Unfortunately, Business Really Is This Simple", 3 Dec 2026; part of the summary is paywalled)*
+   Play a short proof and education video (e.g. on a tablet) while the quote is being drafted, so the buyer decides
+   primed. Before chasing more leads ask: "If all your leads doubled tomorrow, could you deliver?" If not, fix capacity
+   first. Keep a weekly "stop doing" list.
+   - Source: [Shortform: Unfortunately, Business Really Is This Simple](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-12-03-episode-summary-unfortunately-business-really-is-this-simple)
+   - **Maxsen:** while a showroom quote is written up, let the visitor watch a 1–2 minute reel of real installs and
+     the five visits. Before any paid-ads push, the owner answers the "double" question (ties to the open capacity
+     decision).

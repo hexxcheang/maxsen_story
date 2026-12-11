@@ -236,3 +236,12 @@ summary or transcript of the Mark Manson episode exists online. One minor point 
 still the Mark Manson one (listed Aug 2026), with no summary. Searches on his long-form channel returned only
 third-party subscriber estimates (not a lesson, not logged); Instagram searches returned nothing about him.
 - Recommendation stands: replace him in the daily batch (owner to choose who).
+
+---
+
+## 2026-12-11 16:05 UTC (2026-12-12 00:05 SGT) · Daily batch (automatic)
+**Angles tried:** "part 2" series and cliffhangers; monetisation and brand deals; reply-to-comment / Q&A videos; his
+filming routine; newest Creator Unplugged guests. **Nothing new (eighth day).** Cliffhanger searches returned only
+general advice, not his. Monetisation searches returned only third-party sponsor trackers (no lesson). Nothing on
+comment-reply videos or his filming routine. The newest Creator Unplugged guests listed are the ones already logged.
+- Recommendation stands: replace him in the daily batch (owner to choose who).

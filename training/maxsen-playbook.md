@@ -39,6 +39,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | "Bad → better → best" progression | [JY] 🟡 | "Bad, better, best switch for your entrance": plastic → plain smart switch → Lusano laminate + crystal | to try |
 | Clear beats clever for strangers | [AH] 🟡 | Organic reels: clear first words ("Hidden cove lighting in a BTO"), poetic line second | to try |
 | One idea, 7–12 s, fully watched | [AH] 🟡 | Aesthetic reels short enough to finish and rewatch | to try |
+| Q&A reels: the real question on screen in frame 1, answer at once (no "a lot of people ask") | [AH] 🟡 | Wiring-check Q&A: the customer's question as text (with permission or anonymised), then the answer on site | to try |
 | Name the offer or freebie well: naming drives engagement most | [AH] 🟡 | See MAGIC naming (section 3) | to try |
 
 ## 2. Story structure
@@ -69,6 +70,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Holiday offers: gift with purchase, "free with prepay", gift cards | [AH] 🟡 | Year-end tier gifts unlock when the deposit is paid by [end date]; a festive gift voucher is an idea only. Terms on maxsen.sg before posting | needs owner |
 | Willingness to pay rises with speed, specificity, less friction | [AH] 🟡 | Specific: "for BTO homes, before carpentry". Less friction: five visits, in-house electricians. Speed: only with a confirmed [lead time] | to try |
 | Rollover: credit a past purchase towards a bigger offer | [AH] 🟡 | Past clients adding rooms they skipped; any credit is the owner's decision | needs owner |
+| Downsell: something different for less, never the same thing for less | [AH] 🟡 | Budget issue: Lusano where guests see it (entrance, living room), another Maxsen range elsewhere, or fewer rooms now. Payment options / prepay reward only if the owner sets them | to try (payment terms: needs owner) |
 
 **The Maxsen stack (draft, from facts on maxsen.sg):**
 | Homeowner problem | Named part of the offer |
@@ -130,6 +132,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Create for one real person, not for followers | [JY] ✅ | Each post written for e.g. a couple collecting BTO keys, or an ID choosing finishes | to try |
 | Brand vs direct response: judge brand content over months | [AH] ✅ (details 🟡) | Story posts are judged over months, not by bookings per post; repeat the same brand words everywhere | to try |
 | A 21-post launch sprint | [JY] 🟡 | 3 weeks × 7 posts for the laminate launch | to try |
+| Turn the questions you answer every week into posts, most common first | [AH] 🟡 | Tally WhatsApp / showroom / site questions; the top of the tally is the order of the next Q&A reels | to try |
+| Top three objections: the belief, why it's wrong, the right view, layered proof | [AH] 🟡 | "No neutral, no smart switches", "Wi-Fi can't get through concrete", [third from the tally]; proof from real installs only | to try |
 
 ## 6. Sales conversations (showroom, calls)
 | Skill | Source | Maxsen version | Status |
@@ -144,6 +148,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Price objection: test it, then reframe against use, never discount | [AH] 🟡 | Ask "If price weren't a question, is the Lusano the one you'd want?" Then the switch you touch every day for [years]; a per-day figure only with a real price and lifespan. Show the quote written down | to try |
 | Five objections (time, value, fit, authority, avoidance); "I need to ask my partner" = authority | [AH] 🟡 | Invite both partners when booking the showroom visit. If one comes alone: ask what their partner will want to know, answer it, then book a time for both (BAMFAM) | to try |
 | Menu upsell: unsell what they don't need, prescribe what they do, offer A or B | [AH] 🟡 | Say which rooms don't need smart switches; prescribe entrance and living room; ask "laminate or crystal for the entrance?" not "want an upgrade?" | to try |
+| Educate while the quote is prepared | [AH] 🟡 | While a showroom quote is written up, the visitor watches a 1–2 min reel of real installs and the five visits | to try |
+| Offer add-ons when enthusiasm peaks | [AH] 🟡 | Mention add-on rooms when the client first sees their scenes come on, not after handover | to try |
 
 **Showroom conversation guide (CLOSER):**
 | Step | What to do at Maxsen |
@@ -172,6 +178,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Scene library of labelled B-roll | [JY] 🟡 | 12 folders (see `learn-from-jun-yuh.md`) | to try |
 | Own toolkit: hook swipe file, script template, retention check | [JY] 🟡 | Maxsen hook swipe file from the story bank; the launch reel's shot table as the template; check where viewers drop off on every reel | to try |
 | Track what works (top 20%) | [JY] ✅ | A simple sheet: post, type, views, saves, enquiries | to try |
+| "If leads doubled tomorrow, could you deliver?" Fix the constraint first | [AH] 🟡 | Answer before any paid-ads push; ties to the capacity decision. Weekly "stop doing" list | needs owner |
 
 ## 9. Proof and trust
 | Skill | Source | Maxsen version | Status |
@@ -197,3 +204,6 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 9. **Rollover credit:** would past clients get any credit towards adding rooms later?
 10. **Price and lifespan facts:** a real price range and how long the switches last, before any "per day" comparison.
 11. **Showroom evening:** would you host a small "plan before carpentry" evening for new BTO owners? How often, how many households, and what do they leave with?
+12. **Payment options:** are instalments or a prepay reward possible? (Only used if real; never a discount on the same plan.)
+13. **Partner-approval window:** would you offer a short window to change your mind if a partner objects? (Hormozi's answer to the spouse objection; only if you choose it.)
+14. **Most-asked questions:** which 3–5 questions do customers ask most on WhatsApp and on site? They set the order of the Q&A reels.
