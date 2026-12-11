@@ -23,6 +23,7 @@ Pass mark: **16/20**. Checks: 1 first 2 seconds · 2 works muted · 3 one strong
 | **Q&A home review "[n] weeks after moving in"** (`scripts/content-series.md`, series 6) | 2 | 2 | 1 | 2 | 2 | 1 | 2 | 2 | 2* | 2 | **18** | ✅ Pass (real answers, permission) |
 | **"Making Lusano" Ep 1 version B, Q&A cliffhanger** (`scripts/making-lusano-series.md`) | 2 | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 2* | 2 | **18** | ✅ Pass (post part 2 within 2–3 days) |
 | **Site 11 Dec "Their electrician started early", Q&A cliffhanger** (`scripts/shoot-11-dec-showroom-and-site.md`) | 2 | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 2* | 2 | **18** | ✅ Pass (part 2 within 1–2 days) |
+| **Site 11 Dec landed home "Before the walls close", part 1 (edited)** (maxsen-content `output/2026-12-site-qa/`) | 2 | 2 | 1 | 1 | 2 | 1 | 2 | 2 | 2 | 2 | **17** | ✅ Pass (homeowner OK before posting) |
 | "The 2 a.m. walk" (`training/learn-from-jun-yuh.md`, C) | 2 | 1 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | **18** | ✅ Pass |
 | "The one thing nobody chooses" (`learn-from-jun-yuh.md`, A) | 2 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | 2 | **15** | ❌ Fix first |
 | "No neutral wire? Not the end." (`learn-from-jun-yuh.md`, B) | 2 | 1 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | **14** | ❌ Fix first |
