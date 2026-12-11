@@ -1,6 +1,6 @@
 # Maxsen content series
 
-Five series, each with a fixed format so they're quick to film and easy to recognise. Every episode is a story
+Six series, each with a fixed format so they're quick to film and easy to recognise. Every episode is a story
 (a person, a moment, a change) and is scored before filming (pass 16/20, check 5 must be 2).
 **[Brackets]** are real details only the owner can give. Contact on every end card: **WhatsApp +65 8761 6101 · maxsen.sg**.
 
@@ -84,6 +84,47 @@ question, the home and the wiring are real and permitted)
 times each came up. The most-asked become the next episodes.
 
 ---
+
+## 6. Q&A at site visits and home reviews (owner, 11 Dec 2026)
+Questions on screen, real answers on camera. The question cards carry the story (worry → moment → change), and the
+answers are the person's own words, never scripted. Works for *Visit 1 of 5*, *You asked* and handover reviews.
+
+**Format rules**
+- **Cold open:** start on the best 2–3 seconds of an answer (the most surprising or honest line), then the first question.
+- **Question as a text card** (white text, 1 s), then cut to the answer. Subtitle every answer so it works muted.
+- **Ask, don't lead:** "What were you worried about?", never "Were you worried it wouldn't work?"
+- **Ask for moments, not opinions:** "Tell me about the first night…" gets a story; "Do you like it?" gets "yes".
+- **Ask them to answer in a full sentence** that repeats the question ("Before we started, I was worried that…"), so
+  each answer stands on its own.
+- **Film B-roll of what they mention** (the key they press most, the room they talk about) to cut over the answer.
+- Faces optional; voice and hands are enough. Written permission (WhatsApp is fine) before posting. Keep honest
+  answers, including what they'd change: it's what makes the rest believable.
+
+**Question bank**
+| When | Who answers | Questions |
+|---|---|---|
+| Visit 1 (before carpentry) | Homeowner | What's the one thing you're most worried about in this reno? · What does a perfect evening in this home look like? · What made you start looking at smart switches? |
+| Visit 2–3 (wiring, install) | Our electrician | What's the most common thing you find behind old switches? · What do you check first in a new home? · What's one mistake homeowners make before carpentry? |
+| Visit 2–3 | Interior designer (if they agree) | Why do you plan switches this early? · What finish do clients regret not choosing? |
+| Handover / home review | Homeowner | Before we started, what were you worried about? · What's the first thing you did with it? · Which key do you press most? · Anything you'd change? · What would you tell a friend who's renovating? |
+| Weeks after moving in | Homeowner | What surprised you after living with it? · What do guests ask about? · What's your evening routine now? |
+
+### Pilot: "[n] weeks after moving in" (home review, about 25 s)
+**Needs:** a real client home, [n] weeks after handover, and permission. **Feeling:** relief and warmth.
+**Send to:** a friend who's renovating.
+
+| # | Time | On screen | Shot |
+|---|---|---|---|
+| 1 | 0–3s | **"[Their best line, e.g. the surprising or honest one]"** (cold open) | Their answer, close |
+| 2 | 3–4s | **We asked [first name], [n] weeks after moving in.** | Wide of the home, evening |
+| 3 | 4–8s | **Q: What were you worried about before?** → answer subtitled | Their face or hands; cut to the old wall photo if there is one |
+| 4 | 8–13s | **Q: Which key do you press most?** → they show it | **One take:** they press it, the room changes |
+| 5 | 13–17s | **Q: Anything you'd change?** → honest answer | Their face or hands |
+| 6 | 17–22s | **Q: What would you tell a friend who's renovating?** → answer | Slow push into the switch |
+| 7 | 22–25s | **Send this to a friend who's renovating.** | End card |
+
+Gate 1: 2 · 2 · 1 · 2 · 2 · 1 · 2 · 2 · 2* · 2 = **18/20** ✅ (check 3 and 6 = 1 unless the answers are strong;
+check 9 once every answer, name and home is real and permitted)
 
 ## Daily filming brief (owner, 11 Dec 2026)
 The owner sends the day's schedule; Claude replies with what to film at each stop, tied to a series above:
