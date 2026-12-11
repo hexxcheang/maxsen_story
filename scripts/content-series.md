@@ -85,6 +85,13 @@ times each came up. The most-asked become the next episodes.
 
 ---
 
+## Daily filming brief (owner, 11 Dec 2026)
+The owner sends the day's schedule; Claude replies with what to film at each stop, tied to a series above:
+1. For each appointment: which series it feeds, the 2–4 shots to get (with on-screen text drafted), and who must say yes first.
+2. Stories are built only from what really happens that day; brackets stay until the owner confirms the detail.
+3. Each brief adds 5 minutes of B-roll for the scene library.
+4. When clips come back: cut them, score the script (Gate 1), and prepare the Trial Reel versions.
+
 ## Open questions for the owner
 1. How many posts a week is realistic (the plan above assumes 4)?
 2. Which client could we follow for *Visit 1 of 5*, ideally before carpentry?
