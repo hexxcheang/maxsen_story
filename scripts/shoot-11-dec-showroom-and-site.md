@@ -161,3 +161,32 @@ Check 5 scores 2 on all five (a person, a moment, a change), so none fails the h
 - **Site 1:** useful, but the feeling is milder and the real payoff comes in later episodes (checks 3 and 6 = 1). It
   has two asks (follow, send).
 - **Site 2:** relief rather than awe (check 3 = 1); it's proof more than teaching (check 8 = 1).
+
+---
+
+## SITE (11 Dec, rush visit): "Their electrician started early", Q&A with a cliffhanger
+Real event: the client's electrician started work without telling us, and we went to agree the wiring with him.
+Told as questions on screen, real answers on camera, ending before the reveal so part 2 gets watched.
+Keep it blame-free ("earlier than planned"). Permission from the homeowner and the electrician before posting; no
+address, unit number or faces unless they agree.
+
+| # | Time | On-screen | Shot |
+|---|---|---|---|
+| 1 | 0–3s | **"[Your strongest true line from the site, e.g. what goes wrong if a wire is missed]"** (cold open) | You or the electrician, on site |
+| 2 | 3–4s | **Q: Why did we rush here today?** | Text card |
+| 3 | 4–9s | A (selfie, car or walking in): "Their electrician started today, / earlier than planned. // Before anything gets closed up, / we need to agree every wire." | Selfie, then walking in |
+| 4 | 9–10s | **Q: What's the first thing you check?** | Text card |
+| 5 | 10–15s | A: "[What you really check first]." | Your hands: plan, then the wall, then a switch box |
+| 6 | 15–16s | **Q: What happens if it's wired wrong now?** | Text card |
+| 7 | 16–21s | A: the electrician's real answer (voice only is fine) | Wires and boxes |
+| 8 | 21–22s | **Q: So… did we make it in time?** | Text card |
+| 9 | 22–25s | A: "We found…" **cut to black** | You to camera |
+| 10 | 25–27s | **Part 2: what we found.** | End card |
+
+**Part 2 (post 1–2 days later):** opens with the end of that sentence, shows what was sorted, and lands the lesson:
+**"Tell your smart home team the day your electrician starts."** / **"Send this to someone renovating."**
+
+**Caption (part 1):** "Their electrician started a day early. Would you have known what to check? 👇"
+
+Gate 1 (part 1): 2 · 2 · 2 · 1 · 2 · 1 · 2 · 2 · 2* · 2 = **18/20** ✅ (check 6 = 1: the payoff is held for part 2
+on purpose; check 4 = 1: the send line is in part 2; check 9 once every answer is real and permitted)
