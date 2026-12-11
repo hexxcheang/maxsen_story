@@ -21,6 +21,7 @@ Pass mark: **16/20**. Checks: 1 first 2 seconds · 2 works muted · 3 one strong
 | **"Making Lusano" Ep 1 "This switch took three years."** (`scripts/making-lusano-series.md`) | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2* | 2 | **19** | ✅ Pass (fill dates and real photos) |
 | **"You asked" pilot "Told no because of the wiring."** (`scripts/content-series.md`) | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2* | 2 | **19** | ✅ Pass (real question, home and wiring, with permission) |
 | **Q&A home review "[n] weeks after moving in"** (`scripts/content-series.md`, series 6) | 2 | 2 | 1 | 2 | 2 | 1 | 2 | 2 | 2* | 2 | **18** | ✅ Pass (real answers, permission) |
+| **"Making Lusano" Ep 1 version B, Q&A cliffhanger** (`scripts/making-lusano-series.md`) | 2 | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 2* | 2 | **18** | ✅ Pass (post part 2 within 2–3 days) |
 | "The 2 a.m. walk" (`training/learn-from-jun-yuh.md`, C) | 2 | 1 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | **18** | ✅ Pass |
 | "The one thing nobody chooses" (`learn-from-jun-yuh.md`, A) | 2 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | 2 | **15** | ❌ Fix first |
 | "No neutral wire? Not the end." (`learn-from-jun-yuh.md`, B) | 2 | 1 | 1 | 1 | 0 | 1 | 2 | 2 | 2 | 2 | **14** | ❌ Fix first |

@@ -76,3 +76,49 @@ what really happened; if there's no photo of a moment, leave that moment out rat
 - **Check 4 = 1:** "the friend who chose every finish" is a real kind of person, but it's in the caption, not the video.
   To get a 2, put it on screen in shot 9 instead of "Part 2". Trial both.
 - **Check 9:** passes only when every bracket holds a real date and detail from your own photos.
+
+---
+
+## Episode 1, version B: Q&A with a cliffhanger (about 30 s, you on camera)
+Same story as episode 1, told as questions and answers. Each answer opens the next question, and the last one is cut
+off, so viewers wait for part 2. **Feeling:** curiosity. **Send to:** someone who notices the details.
+Good practice for talking to camera: hold a Lusano, and use the pace marks (`/` breath, `//` full pause).
+
+**Your answers must be your own true words.** The lines below are suggestions; replace every [bracket] with what really
+happened, or say it your way.
+
+| # | Time | On-screen | Shot |
+|---|---|---|---|
+| 1 | 0–3s | **"[Your strongest true line, e.g. 'We threw away [n] samples before this one.']"** (cold open, subtitled) | You to camera, holding the Lusano. Tight framing. |
+| 2 | 3–4s | **Q: Why did a light switch take three years?** | Text card on black, 1 s |
+| 3 | 4–10s | A: "Because laminate / isn't made for something this small. // [The real problem, in one line]." | You to camera; cut to a real old photo of the problem while you talk |
+| 4 | 10–11s | **Q: Why not just use plastic like everyone else?** | Text card |
+| 5 | 11–17s | A: "Because it's the thing you **touch most**. // It should belong to your home." | You press a key: the name glows on the glass screen. **One take.** |
+| 6 | 17–19s | *(no text)* | Macro: light rolls across the laminate and the crystal edge |
+| 7 | 19–20s | **Q: So what nearly made you give up?** | Text card |
+| 8 | 20–24s | A: "[Sample [n]]. // It looked perfect. / Then…" | You to camera. **Cut to black mid-sentence.** |
+| 9 | 24–27s | **Part 2: the ones that didn't make it.** | Black, then the end card: WhatsApp +65 8761 6101 · maxsen.sg |
+
+**How to keep them curious**
+- **Never answer everything.** Each answer gives one piece and raises the next question.
+- **Cut mid-sentence** on the last answer, just before the reveal. Part 2 starts with the end of that sentence.
+- **Ask in the caption, not in the video:** "Guess what went wrong with sample [n] 👇". The comments become proof
+  people want part 2.
+- Post part 2 within 2–3 days, while people remember.
+
+**Caption:**
+> Three years for one light switch. Part 1 of how we made Lusano.
+> Guess what went wrong with sample [n] 👇
+
+**Who asks the questions:** text cards only (no interviewer needed), or someone off camera reading them so your answers
+sound natural. Either way, film each answer two or three times and keep the most natural one, not the most polished.
+
+### Gate 1 score: 18/20 ✅
+| 1 Hook | 2 Muted | 3 Feeling | 4 Send | 5 Story | 6 Payoff | 7 One idea | 8 Useful/beautiful | 9 True | 10 Ask | Total |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 2* | 2 | **18** |
+
+- **Check 6 = 1:** the cliffhanger holds back the full payoff on purpose; the glowing key in shot 5 is the payoff inside
+  this episode. Version A (the camera roll) is the safer choice if it's posted alone; version B wins if part 2 follows.
+- **Check 4 = 1:** no one specific to send it to. Trial a version ending "Send this to someone who notices the details."
+- **Check 9:** the cold open, the problem and sample [n] must all be true; leave out anything you can't confirm.
