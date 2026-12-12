@@ -514,3 +514,50 @@ is already logged under show rates).
    - **Maxsen:** while a showroom quote is written up, let the visitor watch a 1–2 minute reel of real installs and
      the five visits. Before any paid-ads push, the owner answers the "double" question (ties to the open capacity
      decision).
+
+---
+
+## 2026-12-12 16:06 UTC (2026-12-13 00:06 SGT) · Daily batch (automatic)
+**Angles tried:** his newest "start a business" episode (Ep 1017, 24 Nov 2026); service-business offer simplification
+(Ep 999, Feb 2026); selling services to wealthy clients (Ep 957, Mar 2026); "avoid the middle" pricing (Ep 977, Dec
+2025). **Nothing new to use on:** calls to action in short-form (third-party sources contradict each other on whether
+he uses them at all); asking for reviews (no Hormozi material found, only generic review-tool blogs).
+
+1. **Ask for referrals, not sales; visible consistency is what makes people refer** *(reported: Shortform summary of
+   Ep 1017, "If I Had to Start a Business Tomorrow, I'd Do This", 24 Nov 2026)*
+   Message people you know with a personal video, text or email and ask for introductions, not purchases: "Hey, I am
+   starting this thing. This is what we're doing. This is what I'm solving. Do you know anybody?" People hesitate to
+   refer someone who looks unreliable; visible, ongoing work reassures them their reputation is safe. (The same
+   episode's "first ten free" and "raise 20% every five customers" are for brand-new businesses; not used for Maxsen.)
+   - Source: [Shortform: Ep 1017](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-11-24-episode-summary-if-i-had-to-start-a-business-tomorrow-i-d-do-this-ep-1017)
+   - **Maxsen:** the warm WhatsApp to past clients and IDs asks "Do you know anyone collecting keys or renovating this
+     year?", not "do you need more switches?". Posting on schedule is part of the referral system: an ID only passes
+     on a brand that looks active and dependable.
+
+2. **Reward customers for filming their experience; ask what they valued most** *(reported: Shortform summary of
+   Ep 999, "If I Wanted To Scale A Service Business In 2026", Feb 2026; partly paywalled)*
+   In a coaching segment he suggested giving attendees a rebate for filming their experience, which becomes marketing
+   material, and surveying customers after delivery to learn which parts of the service they value most. He also
+   advised trimming the offer to its most valued parts and replacing frequent check-ins with a monthly update.
+   - Source: [Shortform: Ep 999](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-02-03-episode-summary-if-i-wanted-to-scale-a-service-business-in-2026-here-s-what-i-d-do-ep-999)
+   - **Maxsen:** at handover, ask one question: "Which of the five visits mattered most to you?" Tally the answers;
+     the top one leads the offer and the next reels. Any reward for a client filming their own home is the owner's
+     choice, must be disclosed in the post, and never depends on what they say.
+
+3. **Wealthy clients: fewer tiers, a yearly consultation built in** *(reported: listing pages and one summary of
+   Ep 957, "How To Sell Services To The Ultra Wealthy", 31 Mar 2026)*
+   For a service sold to very wealthy families, he advised cutting the number of pricing tiers ("why the
+   undifferentiated pricing ladder fails") and building yearly consultations into the price as ongoing value.
+   - Source: [Ep 957 summary (Podcast Insider)](https://podcast-insider.on-forge.com/blog/the-game-with-alex-hormozi/how-to-sell-services-to-the-ultra-wealthy-ep-957)
+   - **Maxsen:** for landed and high-end condo clients, present one clear premium package rather than a long ladder.
+     A yearly scene check-up included in it would answer the open continuity question; whether to offer it is the
+     owner's decision.
+
+4. **Avoid the middle: very premium for a few, or very cheap for many** *(reported: several summaries and the
+   episode timestamps of Ep 977, "If I Started A Business in 2026, I'd Do This", Dec 2025)*
+   "The middle is where people die." Start premium, because the margin funds growth (his example: one-on-one
+   training clients funded his first gym's growth).
+   - Sources: [Shortform: Ep 977](https://shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-12-11-episode-summary-if-i-started-a-business-in-2026-i-d-do-this-ep-977),
+     [Recapio digest](https://recapio.com/digest/if-i-started-a-business-in-2026-heres-what-id-do-by-alex-hormozi)
+   - **Maxsen:** reinforces the existing premium row: lead with Lusano, crystal and the five visits, and never let a
+     post or quote drift into a mid-market price comparison.

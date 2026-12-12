@@ -66,6 +66,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Guarantees: unconditional or tied to things you control | [AH] ✅ | e.g. scene re-tuning after handover within [period] | needs owner |
 | Money model: attraction → upsell / downsell → continuity | [AH] ✅ (details 🟡) | Attraction: free showroom visit / BTO switch plan. Upsell: Lusano laminate + Swarovski, Light Alchemist 1,800 K. Downsell: entry packages. Continuity: [service plan?] | needs owner |
 | Premium: compete on value, not price; price on outcome | [AH] 🟡 | Don't race mass-market switches on price; show crystal, 100+ laminates, five visits, own electricians | to try |
+| Avoid the middle: premium for a few or cheap for many; wealthy clients get fewer tiers, a yearly consultation built in | [AH] 🟡 | Lead with Lusano, crystal and the five visits; one clear premium package for landed / high-end condo clients. A yearly scene check-up only if the owner offers it | needs owner |
 | Urgency (time) and scarcity (quantity), only when real | [AH] 🟡 | BTO key collection cohorts; "plan before carpentry"; festive seasons; launch bonus window; [monthly install capacity] | needs owner |
 | Holiday offers: gift with purchase, "free with prepay", gift cards | [AH] 🟡 | Year-end tier gifts unlock when the deposit is paid by [end date]; a festive gift voucher is an idea only. Terms on maxsen.sg before posting | needs owner |
 | Willingness to pay rises with speed, specificity, less friction | [AH] 🟡 | Specific: "for BTO homes, before carpentry". Less friction: five visits, in-house electricians. Speed: only with a confirmed [lead time] | to try |
@@ -97,6 +98,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Master one channel before adding another | [AH] 🟡 | Start with warm outreach to interior designers | to try |
 | Warm outreach daily with ACA: Acknowledge, Compliment, Ask | [AH] 🟡 | WhatsApp template below. Volume: [what's realistic for you] | to try |
 | Referrals compound; most businesses never ask | [AH] 🟡 | Ask at Visit 5 handover; track referrals in a spreadsheet; reward = [owner's choice] | needs owner |
+| Ask for introductions, not sales ("Do you know anybody?"); visible consistency makes people refer | [AH] 🟡 | Warm WhatsApp: "Do you know anyone collecting keys or renovating this year?" Posting on schedule shows IDs we're dependable | to try |
 | More → Better → New: grow a channel before adding one | [AH] ✅ | Post more of what works on Instagram, improve it, only then add TikTok / YouTube / ads | to try |
 | Cold outreach: personalise + big, fast value | [AH] ✅ | New ID firms: name one of their real projects, offer a showroom laminate + lighting session for their next client | to try |
 | Local ads: trust is high; use team footage; dominate one market first | [AH] 🟡 | Team and hands-on-site footage (no face needed); start with new BTO owners before key collection | to try |
@@ -104,6 +106,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Content must lead to revenue, not just reach | [JY] ✅ | Every post points to the showroom, WhatsApp or packages page | to try |
 | Winback: re-contact past leads and customers with one short line | [AH] 🟡 | WhatsApp past showroom visitors / enquiries who never booked: "Are you still planning the switches for your new home?" Most valuable first, personally | to try |
 | Small regular local events, not just booths | [AH] 🟡 | Showroom evening for new BTO owners: bring your floor plan, leave with a rough switch plan. With ID firms / home fairs, ask for a talk or joint session, not only a booth. Dates and capacity: owner | needs owner |
+| Free events teach, not pitch; one clear next step at the end | [JY] 🟡 | Showroom evening (if held): teach the switch plan; the only ask is one booking line at the end | needs owner |
 
 **ACA WhatsApp template (interior designer you've worked with):**
 > Hi [name], hope [the project / your week] is going well. *(Acknowledge)*
@@ -119,6 +122,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | 100 video rule: 20 posts → keep top 20% → repeat 5× | [JY] ✅ | First 20 silent reels from the story bank → top 4 → 5 variations each | to try |
 | Content accordion: expand to find winners, contract to the best | [AH] ✅ (details 🟡) | Post widely from the story bank, then narrow to the formats that worked (merges with the 100 video rule) | to try |
 | Test small, expand winners; CTAs on Convert posts, not every reel | [AH] 🟡 | Test hooks in Instagram Stories first; replies decide what becomes a reel | to try |
+| Trial Reels test whole formulas; no near-copies of earlier reels (Meta is tightening on similar reposts) | [JY] 🟡 | In Gate 2, trial a new format + hook + story shape, not only a new first frame; never republish a near-copy | to try |
 | Give for a long time before asking | [JY] ✅ | Most posts are useful or beautiful with no ask; booking asks live in captions and Convert posts | to try |
 | Lead with what looks best on camera | [JY] ✅ | Lusano crystal and laminate first; AI for drafts only, real moments and voice stay human | to try |
 | Show the work: free audits, documented | [AH] 🟡 | Filmed free "switch and lighting check" of a real home (with permission) | to try |
@@ -178,6 +182,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Scene library of labelled B-roll | [JY] 🟡 | 12 folders (see `learn-from-jun-yuh.md`) | to try |
 | Own toolkit: hook swipe file, script template, retention check | [JY] 🟡 | Maxsen hook swipe file from the story bank; the launch reel's shot table as the template; check where viewers drop off on every reel | to try |
 | Track what works (top 20%) | [JY] ✅ | A simple sheet: post, type, views, saves, enquiries | to try |
+| "7 by 7": every two weeks, study the top formats of seven creators; 80% proven formats, 20% experiments | [JY] 🟡 | Every other Friday, add the best format from seven home / interior / lighting accounts to a "formats to steal" list. Of every five reels, four reuse a winning format, one experiments | to try |
 | "If leads doubled tomorrow, could you deliver?" Fix the constraint first | [AH] 🟡 | Answer before any paid-ads push; ties to the capacity decision. Weekly "stop doing" list | needs owner |
 
 ## 9. Proof and trust
@@ -186,6 +191,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Raise perceived likelihood of success | [AH] ✅ | Swarovski certificate, 5.0 rating (check count), hundreds of homes, real home stories | to try |
 | Before-and-after at every job; keep proof fresh and plentiful | [AH] 🟡 ("Proof > Promise" ✅) | Film the same wall before (old switch) and after (Maxsen) + the first press at handover, with permission, at every install | to try |
 | Testimonials: ask about the worry before and the impact after | [AH] 🟡 | Film three questions at handover (with permission): worry before, first thing they did, advice to a friend | to try |
+| After delivery, ask what they valued most; a disclosed reward for clients who film their own experience | [AH] 🟡 | Handover question: "Which of the five visits mattered most to you?" Tally it; the top answer leads the offer and next reels. Any filming reward is the owner's call, disclosed, never tied to what they say | to try / needs owner |
 | Promises sound alike; proof is unique. Use proof that's hard to fake. | [AH] 🟡 | Real install footage, the certificate, named reviews (with permission) | to try |
 | Reality is the moat: as AI content spreads, real proof matters more | [AH] 🟡 | Every AI reel labelled and paired with real proof (install clip, real hand at a switch); cut "not X, it's Y" caption lines | to try |
 | Talk to the audience; turn repeated questions into content | [JY] ✅ | Reply to every comment and DM; repeated questions → myth-busting posts | to try |
@@ -207,3 +213,4 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 12. **Payment options:** are instalments or a prepay reward possible? (Only used if real; never a discount on the same plan.)
 13. **Partner-approval window:** would you offer a short window to change your mind if a partner objects? (Hormozi's answer to the spouse objection; only if you choose it.)
 14. **Most-asked questions:** which 3–5 questions do customers ask most on WhatsApp and on site? They set the order of the Q&A reels.
+15. **Filming reward:** would you give anything to clients who film their own finished home for us (disclosed, never tied to what they say)?

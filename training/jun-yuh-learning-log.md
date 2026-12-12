@@ -245,3 +245,31 @@ filming routine; newest Creator Unplugged guests. **Nothing new (eighth day).** 
 general advice, not his. Monetisation searches returned only third-party sponsor trackers (no lesson). Nothing on
 comment-reply videos or his filming routine. The newest Creator Unplugged guests listed are the ones already logged.
 - Recommendation stands: replace him in the daily batch (owner to choose who).
+
+---
+
+## 2026-12-12 16:06 UTC (2026-12-13 00:06 SGT) · Daily batch (automatic)
+**Angles tried:** his own 2026 YouTube uploads; podcast appearances as a guest in 2026; his course / landing pages;
+the first Creator Unplugged episode (Cat Goetze, June 2026); a fuller summary of The 505 Podcast #191. **Mostly dry
+(ninth day), with one useful find.** No 2026 guest appearances or course pages are indexed. His 2026 YouTube titles
+are listed by a tracker ("How To Actually Grow And Monetize Online in 2026!", April; "how i'm building a $100M empire
+from my phone", June 7; "POV: You're 25…", June 25) but no summaries exist, so no lesson. The Cat Goetze episode has
+show notes only, and its points are the guest's, not his (not logged). The useful find: an AI-generated summary of
+The 505 Podcast #191 gives four points not yet in this log.
+
+1. **"7 by 7", 80/20, trial whole formulas, events that teach** *(reported: one AI-generated summary of The 505 Podcast
+   #191, "How To Blow Up ANY Personal Brand in 2026 (and Get Rich) ft Jun Yuh"; the episode itself is confirmed as his)*
+   - Every two weeks he studies the top-performing formats of seven creators ("7 by 7").
+   - About 80% of posts use formats that already work; about 20% are experiments.
+   - Trial reels: test whole formulas (format + hook + story shape), and expect a few winners a month. He notes Meta
+     is tightening rules against reposting similar content.
+   - Monetise only after the audience is built, through repeated exposure (the "rule of seven") and free events that
+     teach rather than pitch.
+   - Sources: [VideoHighlight summary](https://videohighlight.com/v/H-ktFOfOH98),
+     [The 505 Podcast #191 (Pocket Casts)](https://pocketcasts.com/podcast/the-505-podcast/415eefa0-2da1-013a-d625-0acc26574db2/191-how-to-blow-up-any-personal-brand-in-2026-and-get-rich-ft-jun-yuh/547a570d-7ae0-415e-b65b-bdf1ea05a89b)
+   - **Maxsen:** every other Friday, note the best-performing format from seven home, interior or lighting accounts
+     in a "formats to steal" list. Of every five reels, four reuse a format that already won in the tracker and one
+     is an experiment. In Trial Reels, test a whole new formula, not just a new first frame, and don't publish
+     near-copies of an earlier reel (Gate 1 check 9 already fails reposts). The showroom evening, if the owner holds
+     it, teaches the switch plan; the only ask is one booking line at the end.
+- Recommendation stands: replace him in the daily batch (owner to choose who).
