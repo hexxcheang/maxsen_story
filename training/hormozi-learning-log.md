@@ -561,3 +561,60 @@ he uses them at all); asking for reviews (no Hormozi material found, only generi
      [Recapio digest](https://recapio.com/digest/if-i-started-a-business-in-2026-heres-what-id-do-by-alex-hormozi)
    - **Maxsen:** reinforces the existing premium row: lead with Lusano, crystal and the five visits, and never let a
      post or quote drift into a mid-market price comparison.
+
+---
+
+## 2026-12-13 16:04 UTC (2026-12-14 00:04 SGT) · Daily batch (automatic)
+**Angles tried (chosen for the China trip and the year-end recap):** documenting effort and process as content
+("show the work"); raw, unscripted formats vs polished production; quality, vertical integration and brand as a moat
+(for filming at the supplier); his own year-end review episode. **Nothing new to use on:** a "factory tour" or
+"how it's made" format of his own (none found; the closest summary site, Recapio, closed on 1 Dec 2026, so its
+"How I Actually Make YouTube Videos" digest could not be read).
+
+1. **Document the effort, not only the result** *(reported: AI-generated summary of his Q&A video "My Social Media
+   Strategy for 2026", 4 Aug 2026; timestamps 1:09:58 and 1:11:49)*
+   Even without content skills, documenting the process (the effort, the struggles, the lessons from each attempt)
+   is valuable content. His examples: make 100 pieces of content and show the least bad one and what you learned;
+   document 100 cold calls. The same summary says he ran an iPhone experiment to show that useful content is found
+   "regardless of polish", and that heavy production can distract from a weak message.
+   - Source: [Summify key moments](https://summify.io/discover/my-social-media-strategy-for-2026-alex-hormozi-answers-your--WeH2E1)
+   - **Maxsen:** for the China trip, the story is the checking, not the factory. Film the owner's own effort: the
+     samples from the showroom held next to the new ones, the ones that fail and why, the question at each step
+     ("How do you know when it's right?"). Phone only; no extra crew or polish needed. Only steps, counts and names
+     the owner actually sees and is told.
+
+2. **Raw, unscripted formats build trust; consistency finds the outliers** *(reported: Shortform preview of Ep 972,
+   "How to Monetize an Audience Without Selling Out", 21 May 2026)*
+   He sees a shift to "unscripted, transparent formats"; raw, valuable communication builds more trust than
+   perfected content, and live video is the most real format because it can't be edited. About one in ten pieces
+   becomes a 2–3× outlier, so steady output is what makes results predictable. Praise from respected peers and target
+   customers counts more than view counts.
+   - Source: [Shortform: Ep 972](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-05-21-episode-summary-how-to-monetize-an-audience-without-selling-out-ep-972)
+   - **Maxsen:** the day-by-day trip Stories stay raw and unedited (already planned). If the supplier agrees in
+     writing, one short Instagram Live from the quality-check table is the most believable version of "I flew to
+     China to check one thing". Judge the trip episodes as a set: expect about one in ten reels to stand out.
+
+3. **Quality control and consistency are the brand; without a brand, copies undercut you** *(reported: Shortform
+   previews of Ep 989, "Economies of Scale, Vertical Integration, and the Brand I Love Most", 30 Jul 2026, and
+   Ep 962, "How to Scale an E-Commerce Business Past the $10M Wall", 16 Apr 2026)*
+   Owning more stages of making a product controls quality and reduces dependence on vendors; a strong brand is
+   built by skill and keeping promises consistently, not by money, and it lets you charge more and spend less to
+   win customers. "If the product delivers, it strengthens the brand… if not, it destroys the brand." Knock-offs
+   undercut on price when a business has no brand defence.
+   - Sources: [Shortform: Ep 989](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-07-30-episode-summary-economies-of-scale-vertical-integration-and-the-brand-i-love-most-ep-989),
+     [Shortform: Ep 962](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-04-16-episode-summary-how-to-scale-an-e-commerce-business-past-the-10m-wall-ep-962)
+   - **Maxsen:** Maxsen doesn't own the factory, so never imply it does. What it can show truthfully is its own part:
+     the owner going to the source to check the batch against the showroom samples. That visible check is the brand
+     defence against cheaper lookalikes, without naming or attacking anyone. Say only what the owner confirms about
+     who designs and who makes each part.
+
+4. **Year-end review: improve what already works; one new bet a year; clear beats clever** *(reported: Shortform
+   preview of Ep 985, "26 Harsh Lessons I Learned in 2025", 31 Dec 2025; the journaling exercises on that page are the
+   summariser's, not his)*
+   Focus on incremental gains in proven strategies and commit to only one new initiative per year. Messaging should
+   be "crystal-clear" rather than clever. Fear looks bigger in your head than in reality: write the fear down in
+   detail and picture the realistic outcome.
+   - Source: [Shortform: Ep 985](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-12-31-episode-summary-26-harsh-lessons-i-learned-in-2025-ep-985)
+   - **Maxsen:** the "life as a business owner 2026" recap ends on one plain line about what worked (only if true,
+     e.g. filming the real work) and names one new thing for 2027, not a list of plans. The owner chooses the one new
+     thing; the China series could be it.

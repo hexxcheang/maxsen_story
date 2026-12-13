@@ -126,6 +126,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Give for a long time before asking | [JY] ✅ | Most posts are useful or beautiful with no ask; booking asks live in captions and Convert posts | to try |
 | Lead with what looks best on camera | [JY] ✅ | Lusano crystal and laminate first; AI for drafts only, real moments and voice stay human | to try |
 | Show the work: free audits, documented | [AH] 🟡 | Filmed free "switch and lighting check" of a real home (with permission) | to try |
+| Document the effort, not only the result; an iPhone beats polish when the content is useful | [AH] 🟡 | China trip: film the owner checking (showroom samples next to new ones, rejects and why, one question per step). Phone only. Only steps and names the owner sees and is told | to try |
+| Raw, unscripted formats build trust; live is the most real; ~1 in 10 pieces is an outlier | [AH] 🟡 | Trip Stories stay raw. One Instagram Live from the quality check only with the supplier's written OK. Judge the trip reels as a set | to try / needs owner |
 | What-Who-When: many ad angles from one offer | [AH] 🟡 (weak) | "Beautiful switches" × "BTO couples" × "before carpentry", etc. | to try |
 | Reels for reach, carousels for saves | 🟡 (platform studies) | Reels for Attract posts; carousels for Position posts (five visits, choosing a switch, Prestige vs Noble) | to try |
 | Silent film reels for reach | [JY] 🟡 | "Three years" reel; no face needed | to try |
@@ -184,6 +186,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Track what works (top 20%) | [JY] ✅ | A simple sheet: post, type, views, saves, enquiries | to try |
 | "7 by 7": every two weeks, study the top formats of seven creators; 80% proven formats, 20% experiments | [JY] 🟡 | Every other Friday, add the best format from seven home / interior / lighting accounts to a "formats to steal" list. Of every five reels, four reuse a winning format, one experiments | to try |
 | "If leads doubled tomorrow, could you deliver?" Fix the constraint first | [AH] 🟡 | Answer before any paid-ads push; ties to the capacity decision. Weekly "stop doing" list | needs owner |
+| Year-end review: incremental gains on what works; one new initiative a year; clear beats clever | [AH] 🟡 | The 2026 recap ends on one true line about what worked and one new thing for 2027 (owner chooses) | needs owner |
 
 ## 9. Proof and trust
 | Skill | Source | Maxsen version | Status |
@@ -194,6 +197,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | After delivery, ask what they valued most; a disclosed reward for clients who film their own experience | [AH] 🟡 | Handover question: "Which of the five visits mattered most to you?" Tally it; the top answer leads the offer and next reels. Any filming reward is the owner's call, disclosed, never tied to what they say | to try / needs owner |
 | Promises sound alike; proof is unique. Use proof that's hard to fake. | [AH] 🟡 | Real install footage, the certificate, named reviews (with permission) | to try |
 | Reality is the moat: as AI content spreads, real proof matters more | [AH] 🟡 | Every AI reel labelled and paired with real proof (install clip, real hand at a switch); cut "not X, it's Y" caption lines | to try |
+| Quality and kept promises are the brand; without a brand, copies undercut on price | [AH] 🟡 | Show Maxsen's own part truthfully: the owner checking the batch at the source. Never imply Maxsen owns the factory; never name or attack lookalikes | to try |
 | Talk to the audience; turn repeated questions into content | [JY] ✅ | Reply to every comment and DM; repeated questions → myth-busting posts | to try |
 
 ---
@@ -214,3 +218,5 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 13. **Partner-approval window:** would you offer a short window to change your mind if a partner objects? (Hormozi's answer to the spouse objection; only if you choose it.)
 14. **Most-asked questions:** which 3–5 questions do customers ask most on WhatsApp and on site? They set the order of the Q&A reels.
 15. **Filming reward:** would you give anything to clients who film their own finished home for us (disclosed, never tied to what they say)?
+16. **China trip filming:** which part of Lusano the factory makes; the one thing you're checking; new batch, laminate or version; written filming permission (and a Live?); which days you film.
+17. **One new thing for 2027:** for the end of the year-in-review reel (Hormozi: one new initiative a year).

@@ -273,3 +273,12 @@ The 505 Podcast #191 gives four points not yet in this log.
      near-copies of an earlier reel (Gate 1 check 9 already fails reposts). The showroom evening, if the owner holds
      it, teaches the switch plan; the only ask is one booking line at the end.
 - Recommendation stands: replace him in the daily batch (owner to choose who).
+
+---
+
+## 2026-12-13 16:04 UTC (2026-12-14 00:04 SGT) · Daily batch (automatic)
+**Angles tried (chosen for the China trip and the year-end recap):** behind-the-scenes and day-in-the-life videos;
+a year-in-review / recap video; how he films while travelling; product or merch launches shown "behind the scenes";
+anything dated December 2026. **Nothing new (tenth day).** Every search returned only generic vlog, travel-filming
+and merch guides with no mention of him; the "December 2026" search returned nothing about him at all. Nothing logged.
+- Recommendation stands: replace him in the daily batch (owner to choose who).
