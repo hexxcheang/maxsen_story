@@ -122,3 +122,87 @@ sound natural. Either way, film each answer two or three times and keep the most
   this episode. Version A (the camera roll) is the safer choice if it's posted alone; version B wins if part 2 follows.
 - **Check 4 = 1:** no one specific to send it to. Trial a version ending "Send this to someone who notices the details."
 - **Check 9:** the cold open, the problem and sample [n] must all be true; leave out anything you can't confirm.
+
+---
+
+# China trip (week of 14 Dec 2026): filming the making of Lusano
+
+The owner is visiting the supplier in China this week and wants to film making the Lusano switch and the process.
+This replaces the single optional episode 5 with a short run of episodes from the trip. Everything below is a plan;
+**every step name, count and detail comes from what you actually see and are told there.** I don't know the factory's
+process, so the steps are left for you to name on the day.
+
+## Before you fly (do these first)
+1. **Ask the supplier, in writing (WeChat is fine), what you may film.** Ask specifically: the production line, the
+   workers' faces, the factory name and sign, any machines. Film only what they agree to.
+2. **Never film** their other clients' products, drawings, price lists, screens or documents.
+3. **Know who does what.** Before you film, be clear in your own words: what Maxsen designed (the look, the laminate
+   and crystal choices, the glass key band?) and what the factory makes. Say it accurately in the videos. Don't call
+   them a "partner" unless you've both agreed to it.
+4. **Pack:** phone mount or small tripod, a clip-on mic (factories are loud), a small LED light, wipes for the lens,
+   and the Lusano samples from the showroom to compare against.
+
+## How to film every step (the same recipe each time, so the edit is easy)
+At each stage of making the switch, get **four shots, about 10 seconds each, phone vertical:**
+1. **Wide:** where the step happens (only if faces and the room are OK to show).
+2. **Hands:** the hands doing the step, filmed from beside them.
+3. **Macro:** as close as the phone focuses: the laminate edge, a crystal, the glass band, a key.
+4. **You:** your face or hands reacting, checking, asking.
+
+Plus: **record the sound** of each step on its own for 10 seconds (it makes the edit feel real), and **hold still for
+3 seconds before and after** every shot so there's room to cut. Write down the name of each step as the factory says
+it, and in what order, in your phone notes. That list becomes the captions.
+
+**Ask one question at every step and film the answer** (Q&A style, it's the strongest material you'll bring back):
+- "What's the hardest part of this step?"
+- "What goes wrong here most often?"
+- "How do you know when it's right?"
+If the person answering doesn't want to be on camera, film their hands while they answer, or just note the answer.
+
+## The episodes from the trip
+| Ep | Hook | What it is | Film it at |
+|---|---|---|---|
+| 5 | **"I flew to China to check one thing."** | The trip in one story: arrive, the one check that matters, the result. Scored below. | Whole trip |
+| 5b | **"Every Lusano goes through [n] steps."** | The process, one step per beat, macro shots, each step named on screen. Satisfying, no talking. | Production line |
+| 5c | **"I rejected these."** | You at the quality check, pulling out the ones that fail and saying why. Feeds episode 2 ("the ones that didn't make it"). | Quality check |
+| Stories | Day-by-day Instagram Stories | Raw and short: the flight, the first sample on the table, dinner, the last day. Not scored; they warm up followers for the reels. | Every day |
+
+### Episode 5: "I flew to China to check one thing." (about 30 s, you on camera + process shots)
+**Person:** you. **Moment:** the first time you see this batch / sample being made. **Change:** from not sure it's
+right to holding the one that is. **Feeling:** curiosity, then satisfaction. **Send to:** someone who notices the
+details.
+
+| # | Time | On screen | Shot | You say (your own true words) |
+|---|---|---|---|---|
+| 1 | 0–2 s | **I flew to China to check one thing.** | Selfie at the airport or in the taxi, Lusano in hand | "I flew to China / to check one thing." |
+| 2 | 2–4 s | **Q: What thing?** | Text card on black | |
+| 3 | 4–9 s | A: [the one thing, e.g. "Whether the crystal edge lines up on every single switch."] | You at the factory table, holding a sample to the light | "[The one thing, in one sentence]." |
+| 4 | 9–16 s | *[Step 1 name] · [Step 2 name] · [Step 3 name]* | Fast macro cuts of the process, one per beat, with the real sound of each | (no voice, real sound) |
+| 5 | 16–18 s | **Q: And?** | Text card | |
+| 6 | 18–23 s | A: [the honest result, e.g. "Not all of them. // We sent [n] back."] | Your hands sorting good from bad | "[The honest result]." |
+| 7 | 23–27 s | **This one passed.** | One take: you press a finished key, the name glows on the glass band | (pause, let it glow) |
+| 8 | 27–30 s | **Part 2: I rejected these.** / end card | End card: WhatsApp +65 8761 6101 · maxsen.sg | |
+
+**Caption (draft):** "I flew to China to check one thing on Lusano: [the thing]. [The honest result.] Part 2: the ones
+I sent back."
+
+**If nothing fails** that's fine, but then the story changes: the honest answer in shot 6 becomes what you saw that
+reassured you, and part 2 becomes episode 5b (the process). Never stage a rejection.
+
+### Gate 1 score: 18/20 ✅ (once the brackets hold what really happened)
+| 1 Hook | 2 Muted | 3 Feeling | 4 Send | 5 Story | 6 Payoff | 7 One idea | 8 Useful/beautiful | 9 True | 10 Ask | Total |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 2* | 2 | **18** |
+
+- **Check 5 = 2:** you, the check at the factory, not sure → the one that passed.
+- **Check 6 = 1:** the cliffhanger holds back part of the payoff; the glowing key is the payoff inside this episode.
+- **Check 4 = 1:** put "Send this to someone who notices the details" on screen to trial for a 2.
+- **Check 9:** the one thing, the step names and the result must all be real. No staged rejections.
+
+## Questions for the owner before you go
+1. Which supplier or factory are you visiting, and what part of Lusano do they make (the whole switch, the laminate
+   plate, the crystal setting, the glass band, assembly)?
+2. What is the **one thing** you most want to check on this trip? That becomes the hook of episode 5.
+3. Is this a new batch, a new laminate, or a new version (e.g. a new sample number)?
+4. Has the supplier agreed to filming, and can workers' faces and the factory name be shown?
+5. Which days are you there, so the morning brief can plan each day?
