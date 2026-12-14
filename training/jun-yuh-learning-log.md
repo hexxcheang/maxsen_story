@@ -282,3 +282,13 @@ a year-in-review / recap video; how he films while travelling; product or merch 
 anything dated December 2026. **Nothing new (tenth day).** Every search returned only generic vlog, travel-filming
 and merch guides with no mention of him; the "December 2026" search returned nothing about him at all. Nothing logged.
 - Recommendation stands: replace him in the daily batch (owner to choose who).
+
+---
+
+## 2026-12-14 16:04 UTC (2026-12-15 00:04 SGT) · Daily batch (automatic)
+**Angles tried:** newest Creator Unplugged guests; his June 2026 video "how i'm building a $100M empire from my phone";
+voiceover and narration technique; Substack / newsletter posts in Nov–Dec 2026. **Nothing new (eleventh day).**
+Creator Unplugged listings add guest names only (Leana Deeb, Senada Greca), with no summaries; the June video is
+listed by a tracker with no transcript; narration searches returned only generic voiceover guides; no newsletter post
+from him was found. Nothing logged.
+- Recommendation stands: replace him in the daily batch (owner to choose who).

@@ -618,3 +618,66 @@ he uses them at all); asking for reviews (no Hormozi material found, only generi
    - **Maxsen:** the "life as a business owner 2026" recap ends on one plain line about what worked (only if true,
      e.g. filming the real work) and names one new thing for 2027, not a list of plans. The owner chooses the one new
      thing; the China series could be it.
+
+---
+
+## 2026-12-14 16:04 UTC (2026-12-15 00:04 SGT) · Daily batch (automatic)
+**Angles tried (new to this log):** raising prices on existing customers (his price-increase letter); the owner as
+the face of the business ("key man" risk); how his team delegates editing (output targets, buffers); his newest
+episodes since 3 Dec 2026 (Ep 1018 to Ep 1020). **Nothing new to use on:** Ep 1016 "My 2027 Framework" (the "Idiot
+Index" ranks business models by difficulty and pay; it's about choosing a business, not running Maxsen's) and Ep 1018
+(a compilation on consistent volume, already logged as the Rule of 100).
+
+1. **Raising prices: a letter about the customer, not a blunt notice** *(reported: auto-generated transcript page of
+   "How To Raise Your Prices [plus the letter I actually sent to customers]", 19 Jul 2021; the letter's text itself is
+   not reproduced, only its structure; episode listings Ep 318/319 confirm the topic is his)*
+   "The wrong way to do it is send an email out saying hey we're raising our prices." His letter: (1) why you're
+   writing, framed around the customer; (2) what you already do that they may not notice; (3) what's coming next;
+   (4) tie the increase to a value you won't break (keeping the promised service); (5) make it feel small (per week or
+   per day); (6) a PS inviting anyone seriously affected to talk. Expect pushback, and "don't chicken out once you
+   commit". Pricing summaries add: be measured about it, and grandfathering loyal customers for a period is an option.
+   - Sources: [Rosetta transcript: How To Raise Your Prices](https://rosetta.to/u/alexhormozi/how-to-raise-your-prices-plus-the-letter-i-actually-sent-to-customers),
+     [Podscripts: The EXACT letter I used to INCREASE customer prices, Ep 318](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-exact-letter-i-used-to-increase-customer-pricesdont-chicken-out-ep-318)
+   - **Maxsen:** only if the owner decides to change prices for 2027 (nothing is known about that). If so: tell past
+     clients, IDs and open quotes before the date, in that order: what the five visits and the after-service already
+     include, what's new in 2027 (only real things, e.g. new laminates), the date, and an honest window for anyone
+     with an open quote to book at today's price (the owner sets it). Never post the increase as a public "buy before
+     prices go up" scare unless it's true and dated.
+
+2. **"If your face gets the customers, you are the key man"** *(reported: Rosetta transcript page of "If I Wanted to
+   Create a Business That Runs Itself, Here's What I'd Do", 4 Nov 2025, at 00:23:12)*
+   He calls owner-dependence one of the biggest risks: revenue drops when the founder steps away. The aim is to
+   "remove your face from your market" over time, replacing it with systems: reuse customer comments and reviews as
+   ads, turn recordings from sales and delivery into the customer's full journey, capture the emotional milestones in
+   a customer's result, and reward customers for testimonials. (Elsewhere, already logged, he says founder or team
+   videos build local trust, so this is about balance, not hiding the owner.)
+   - Source: [Rosetta: If I Wanted to Create a Business That Runs Itself](https://rosetta.to/u/alexhormozi/if-i-wanted-to-create-a-business-that-runs-itself-here-s-what-i-d-do)
+   - **Maxsen:** the China series rightly has the owner on camera, but the recap reel and the 2027 calendar should
+     also show the team and the customer: the electrician's hands at Visit 3, the client's first press at handover
+     (with permission). Over time the story is "the Maxsen way" (the five visits, the check at the source), not one
+     person. The owner decides who else appears.
+
+3. **His editors work to an output target and a buffer** *(reported: search snippets of Acquisition.com job postings
+   for short-form and long-form editors; the posting pages have since been taken down, so they couldn't be read in
+   full)*
+   The short-form editor posting mentions 6 videos a day for him on TikTok and YouTube Shorts, reporting to a content
+   manager; the long-form posting says the editor will "maintain a 2 video buffer". A secondary summary says he
+   records about two days a month and a team handles ideas, research, scripts and editing.
+   - Sources: [Acquisition.com: YouTube Editor, Long Form (listing)](https://acquisition.na.teamtailor.com/jobs/125790-youtube-editor-long-form),
+     [Async: The $100M Man (secondary)](https://async.com/blog/alex-hormozi/)
+   - **Maxsen:** before the owner flies, have at least two finished, scored reels scheduled so posting doesn't stop
+     while he's in China; the trip Stories are the only live content that week. After the trip, keep a two-reel buffer
+     as a standing rule. Whether anyone else edits is the owner's choice.
+
+4. **Your worst performer is your real standard; an empty seat beats a bad fit** *(reported: Shortform summary of
+   Ep 1020, "Your Worst Employee Is Your Real Standard", 10 Dec 2026; most of the page is paywalled)*
+   The lowest performer sets the team's real standard, and teams settle at the minimum the leader accepts. "An empty
+   seat is better than a bad fit." Automate only what is tied to the number of customers or how long they stay: "If
+   you're using AI all day and you're not making more money, it means you have the same problem you had before AI."
+   "Nail before you scale." He puts most effort into the channels that return the most (YouTube and Instagram are
+   80%+ of returns in his media business).
+   - Source: [Shortform: Ep 1020](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-12-10-episode-summary-your-worst-employee-is-your-real-standard-ep-1020)
+   - **Maxsen:** customers judge Maxsen by its weakest install, not its best one; the Visit 4 check is where that
+     standard is held. If hiring for 2027 (installer, editor), wait for the right fit rather than fill the seat. AI
+     video and tools stay only where they lead to showroom bookings; the tracker (Gate 3) decides which channel gets
+     the effort.

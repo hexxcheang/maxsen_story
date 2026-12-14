@@ -72,6 +72,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Willingness to pay rises with speed, specificity, less friction | [AH] 🟡 | Specific: "for BTO homes, before carpentry". Less friction: five visits, in-house electricians. Speed: only with a confirmed [lead time] | to try |
 | Rollover: credit a past purchase towards a bigger offer | [AH] 🟡 | Past clients adding rooms they skipped; any credit is the owner's decision | needs owner |
 | Downsell: something different for less, never the same thing for less | [AH] 🟡 | Budget issue: Lusano where guests see it (entrance, living room), another Maxsen range elsewhere, or fewer rooms now. Payment options / prepay reward only if the owner sets them | to try (payment terms: needs owner) |
+| Raising prices: a letter about the customer (what you already do, what's coming, the value you keep, per day, a PS to talk), never a blunt notice | [AH] 🟡 | Only if you change prices for 2027: tell past clients, IDs and open quotes first, with the date and an honest window to book at today's price. No "prices going up" scare unless true and dated | needs owner |
 
 **The Maxsen stack (draft, from facts on maxsen.sg):**
 | Homeowner problem | Named part of the offer |
@@ -128,6 +129,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Show the work: free audits, documented | [AH] 🟡 | Filmed free "switch and lighting check" of a real home (with permission) | to try |
 | Document the effort, not only the result; an iPhone beats polish when the content is useful | [AH] 🟡 | China trip: film the owner checking (showroom samples next to new ones, rejects and why, one question per step). Phone only. Only steps and names the owner sees and is told | to try |
 | Raw, unscripted formats build trust; live is the most real; ~1 in 10 pieces is an outlier | [AH] 🟡 | Trip Stories stay raw. One Instagram Live from the quality check only with the supplier's written OK. Judge the trip reels as a set | to try / needs owner |
+| "If your face gets the customers, you are the key man": balance the owner with the team and the customer | [AH] 🟡 | The China series has the owner on camera; the recap reel and 2027 calendar also show the electrician's hands and the client's first press (with permission). The story is "the Maxsen way", not one person. Owner decides who appears | to try |
 | What-Who-When: many ad angles from one offer | [AH] 🟡 (weak) | "Beautiful switches" × "BTO couples" × "before carpentry", etc. | to try |
 | Reels for reach, carousels for saves | 🟡 (platform studies) | Reels for Attract posts; carousels for Position posts (five visits, choosing a switch, Prestige vs Noble) | to try |
 | Silent film reels for reach | [JY] 🟡 | "Three years" reel; no face needed | to try |
@@ -187,6 +189,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | "7 by 7": every two weeks, study the top formats of seven creators; 80% proven formats, 20% experiments | [JY] 🟡 | Every other Friday, add the best format from seven home / interior / lighting accounts to a "formats to steal" list. Of every five reels, four reuse a winning format, one experiments | to try |
 | "If leads doubled tomorrow, could you deliver?" Fix the constraint first | [AH] 🟡 | Answer before any paid-ads push; ties to the capacity decision. Weekly "stop doing" list | needs owner |
 | Year-end review: incremental gains on what works; one new initiative a year; clear beats clever | [AH] 🟡 | The 2026 recap ends on one true line about what worked and one new thing for 2027 (owner chooses) | needs owner |
+| Keep a buffer: his editors work to an output target and "a 2 video buffer" | [AH] 🟡 | At least two finished, scored reels scheduled before the China trip so posting doesn't stop; keep a two-reel buffer after | to try |
+| Your worst performer is your real standard; an empty seat beats a bad fit; automate only what brings or keeps customers | [AH] 🟡 | Customers judge Maxsen by its weakest install (Visit 4 holds the standard). Hire for fit, not to fill a seat. AI tools stay only where they lead to bookings; Gate 3 decides channel effort | to try |
 
 ## 9. Proof and trust
 | Skill | Source | Maxsen version | Status |
@@ -220,3 +224,5 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 15. **Filming reward:** would you give anything to clients who film their own finished home for us (disclosed, never tied to what they say)?
 16. **China trip filming:** which part of Lusano the factory makes; the one thing you're checking; new batch, laminate or version; written filming permission (and a Live?); which days you film.
 17. **One new thing for 2027:** for the end of the year-in-review reel (Hormozi: one new initiative a year).
+18. **2027 prices:** are any prices changing in 2027? If so, the date, and would open quotes keep today's price for a set time?
+19. **Before the trip:** which two finished reels are scheduled while you're in China?
