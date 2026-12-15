@@ -681,3 +681,57 @@ Index" ranks business models by difficulty and pay; it's about choosing a busine
      standard is held. If hiring for 2027 (installer, editor), wait for the right fit rather than fill the seat. AI
      video and tools stay only where they lead to showroom bookings; the tracker (Gate 3) decides which channel gets
      the effort.
+
+---
+
+## 2026-12-15 16:05 UTC (2026-12-16 00:05 SGT) · Daily batch (automatic)
+**Angles tried (new to this log):** fixing a mistake with an unhappy customer (service recovery); training someone
+to do a job you now do yourself (the "3Ds"); the "I'll get other quotes" problem (making an offer hard to compare);
+his newest episodes after Ep 1020. **Nothing new to use on:** the episode listing shows nothing after Ep 1020 (10 Dec);
+Ep 1019 ("More Listings Do Not Solve a Market With Unmotivated Sellers", 8 Dec) is about real estate and its summary
+page returned no text. No direct Hormozi answer to "I'll shop around" was found, only the category-of-one idea below.
+
+1. **When you've made a mistake: own it, be more upset than they are, and go past a refund** *(reported: Rosetta
+   transcript page of "You Made Your Customers ANGRY... Now What?", 3 Jun 2024, with timestamps; search snippets of
+   Ep 692 / Ep 704 on mistakes agree on "overcompensate")*
+   "It's always immediately your fault and you have to be angrier about it than they are" (00:10:31). Don't minimise
+   or point to what the customer should have done. "A refund to a customer is an apology but you have to do better
+   than that" (00:06:04): they also lost time and trust. Go past neutral (his Ritz-Carlton example). Give frontline
+   staff a small, pre-approved set of ways to make it right, and review the process if they're used often. Then make
+   sure it never happens again: people judge you on making it right and on preventing a repeat.
+   - Sources: [Rosetta: You Made Your Customers ANGRY... Now What?](https://rosetta.to/u/alexhormozi/you-made-your-customers-angry-now-what),
+     [Podscripts: How to Recover From Huge Mistakes in Business, Ep 704](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-recover-from-huge-mistakes-in-business-ep-704)
+   - **Maxsen:** when an install goes wrong (a scene not set, a switch fault, a missed date), the owner or lead
+     electrician calls the same day, says it's on Maxsen, fixes it, and adds something the client didn't ask for.
+     What that "something" is (an extra scene-tuning visit, say) and who may offer it on site is the owner's decision;
+     write it down so the electricians can offer it without asking. Each case goes on the Visit 4 checklist so it
+     doesn't repeat. If the client agrees, the honest "what went wrong and how we fixed it" story is a strong Position
+     post. Never invent one.
+
+2. **Training someone to take over a job: Document, Demonstrate, Duplicate** *(reported: a third-party notes site
+   attributes it to $100M Leads; several other summaries agree on the three steps; the repetition numbers come from
+   the notes site only)*
+   Document: write the checklist of how you do the job, and test it: if someone new following only the checklist
+   can't reach an acceptable result, the checklist is incomplete. Demonstrate: do it while they watch (2–3 times).
+   Duplicate: they do it while you watch and correct, at least three times at acceptable quality before working
+   alone. "Acceptable" means your minimum standard, not your personal best.
+   - Sources: [Margin Notes: 3Ds training model](https://margin-notes-600.pages.dev/frameworks/3ds-training-model),
+     [Bryce Watson: Hormozi's 15 lessons on hiring](https://brycewatson.com/research/hormozi-15-lessons/)
+   - **Maxsen:** the five visits are already a process. Write each visit as a one-page checklist (Visit 4 first, since
+     it holds the standard), and test it by having a team member run a visit from the checklist alone. The same
+     applies to content: the filming shot list and the Gate 1 scorecard are the checklist for whoever films or edits
+     while the owner is away. Who is trained, and when, is the owner's choice.
+
+3. **"Category of one": make the offer hard to compare, so the choice is you or nothing** *(reported: $100M Offers
+   idea as quoted on summary and quote pages; "too difficult to compare prices" is a summary's paraphrase, not
+   confirmed as his wording)*
+   A commodity is bought on price; a differentiated offer is bought on value. When the offer is specific to one kind
+   of buyer, stacked, guaranteed and well named, a buyer can't line it up feature by feature against a rival quote.
+   One summary's test: ask prospects what they'd compare it to; "nothing" means it works.
+   - Sources: [Margin Notes: category-of-one pricing](https://margin-notes-600.pages.dev/frameworks/the-category-of-one-pricing-strategy),
+     [Quotewise: Hormozi quote](https://quotewise.io/q/4xidtu/)
+   - **Maxsen:** when a client says "I'm getting other quotes", don't argue price. Show what a cheaper quote usually
+     leaves out by walking through the named parts of the offer (the five visits, the wiring check, the in-house
+     electricians, the laminate and crystal choice), so they compare like with like. Never name or knock a competitor,
+     and only list what Maxsen truly includes. Ask showroom visitors "What else are you comparing us with?" and tally
+     the answers: that tells us which part of the stack to show more.

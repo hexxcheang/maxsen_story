@@ -73,6 +73,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Rollover: credit a past purchase towards a bigger offer | [AH] 🟡 | Past clients adding rooms they skipped; any credit is the owner's decision | needs owner |
 | Downsell: something different for less, never the same thing for less | [AH] 🟡 | Budget issue: Lusano where guests see it (entrance, living room), another Maxsen range elsewhere, or fewer rooms now. Payment options / prepay reward only if the owner sets them | to try (payment terms: needs owner) |
 | Raising prices: a letter about the customer (what you already do, what's coming, the value you keep, per day, a PS to talk), never a blunt notice | [AH] 🟡 | Only if you change prices for 2027: tell past clients, IDs and open quotes first, with the date and an honest window to book at today's price. No "prices going up" scare unless true and dated | needs owner |
+| Category of one: make the offer hard to compare, so the choice is you or nothing (commodity = price, different = value) | [AH] 🟡 | "I'm getting other quotes": walk through the named parts (five visits, wiring check, in-house electricians, laminate + crystal) so they compare like with like. Never name or knock a competitor; only list what Maxsen truly includes. Ask "What else are you comparing us with?" and tally it | to try |
 
 **The Maxsen stack (draft, from facts on maxsen.sg):**
 | Homeowner problem | Named part of the offer |
@@ -158,6 +159,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Menu upsell: unsell what they don't need, prescribe what they do, offer A or B | [AH] 🟡 | Say which rooms don't need smart switches; prescribe entrance and living room; ask "laminate or crystal for the entrance?" not "want an upgrade?" | to try |
 | Educate while the quote is prepared | [AH] 🟡 | While a showroom quote is written up, the visitor watches a 1–2 min reel of real installs and the five visits | to try |
 | Offer add-ons when enthusiasm peaks | [AH] 🟡 | Mention add-on rooms when the client first sees their scenes come on, not after handover | to try |
+| Mistakes: own it at once, be more upset than they are; a refund is only an apology, so go past neutral; frontline staff get pre-approved ways to make it right; prevent a repeat | [AH] 🟡 | Same-day call from the owner or lead electrician, "that's on us", fix it, plus one thing they didn't ask for (what, and who may offer it on site: owner). Each case goes on the Visit 4 checklist. With the client's OK, a true "what went wrong and how we fixed it" post | needs owner |
 
 **Showroom conversation guide (CLOSER):**
 | Step | What to do at Maxsen |
@@ -191,6 +193,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Year-end review: incremental gains on what works; one new initiative a year; clear beats clever | [AH] 🟡 | The 2026 recap ends on one true line about what worked and one new thing for 2027 (owner chooses) | needs owner |
 | Keep a buffer: his editors work to an output target and "a 2 video buffer" | [AH] 🟡 | At least two finished, scored reels scheduled before the China trip so posting doesn't stop; keep a two-reel buffer after | to try |
 | Your worst performer is your real standard; an empty seat beats a bad fit; automate only what brings or keeps customers | [AH] 🟡 | Customers judge Maxsen by its weakest install (Visit 4 holds the standard). Hire for fit, not to fill a seat. AI tools stay only where they lead to bookings; Gate 3 decides channel effort | to try |
+| Train with the 3Ds: Document (a checklist a newcomer can follow), Demonstrate (2–3 times), Duplicate (they do it while you watch, 3+ times at your minimum standard) | [AH] 🟡 | One-page checklist per visit, Visit 4 first; test it by having a team member run a visit from it alone. Shot list + Gate 1 scorecard are the checklist for whoever films or edits while the owner is away. Who and when: owner | to try |
 
 ## 9. Proof and trust
 | Skill | Source | Maxsen version | Status |
@@ -226,3 +229,4 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 17. **One new thing for 2027:** for the end of the year-in-review reel (Hormozi: one new initiative a year).
 18. **2027 prices:** are any prices changing in 2027? If so, the date, and would open quotes keep today's price for a set time?
 19. **Before the trip:** which two finished reels are scheduled while you're in China?
+20. **Making it right:** when an install goes wrong, what may the team offer on the spot (and up to what), and who calls the client?

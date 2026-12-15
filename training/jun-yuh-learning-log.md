@@ -292,3 +292,13 @@ Creator Unplugged listings add guest names only (Leana Deeb, Senada Greca), with
 listed by a tracker with no transcript; narration searches returned only generic voiceover guides; no newsletter post
 from him was found. Nothing logged.
 - Recommendation stands: replace him in the daily batch (owner to choose who).
+
+---
+
+## 2026-12-15 16:05 UTC (2026-12-16 00:05 SGT) · Daily batch (automatic)
+**Angles tried:** a 2026 year-in-review video; filming how a product is made (factory behind the scenes); Threads /
+LinkedIn posts in December 2026; guest podcast appearances in 2026 aimed at business owners. **Nothing new (twelfth
+day).** The year-review and guest searches returned nothing about him; the factory search returned only generic
+behind-the-scenes guides; the only hit (an undated YouTube summary on treating each post as an experiment) was
+already logged on 9 Dec. Nothing logged.
+- Recommendation stands: replace him in the daily batch (owner to choose who).
