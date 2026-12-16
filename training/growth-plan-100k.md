@@ -20,12 +20,16 @@
   possible but unlikely. The plan below is built to give it the best real chance; if we fall short, it should still be
   the biggest growth Maxsen has had, with followers who can actually buy.
 
+## Organic only (owner, 17 Dec 2026)
+**No paid ads for follower growth.** Growth and leads come from videos good enough to be shared. Existing message ads
+are a separate decision and don't count toward this plan.
+
 ## What has to change (the four levers)
 | Lever | Today | Target from January |
 |---|---|---|
 | **1. Volume** | 5 reels a month | **1 reel a day** (5 filmed + 2 edited from the library each week), plus Stories daily |
 | **2. Hooks that travel** | Views stay under 100 | Every reel ≥ 16/20, and Trial Reels first; the winners get **5 variations each** (top-10 system) |
-| **3. Reach beyond our followers** | Ads aimed at messages only | Add a small **"profile visits / follow" ad** on the best organic reel each week, and measure the cost per follower before scaling |
+| **3. Made to be sent** | Few shares | Every reel is built for **sends** (Instagram's strongest signal for reaching non-followers): each names who to send it to, and we judge reels by sends ÷ reach first |
 | **4. Other people's audiences** | None | **Collab posts** (Instagram collab feature) with interior designers, home creators and clients: 2 a month |
 
 Plus: post the same reels to **YouTube Shorts and TikTok** (Maxsen's YouTube is already connected in Metricool). Only
@@ -44,12 +48,24 @@ Instagram counts toward the 100k unless the owner says the total across platform
 | Film 5 short clips a week (the morning brief says what) | Cut every clip into a reel the same day, scored, with captions |
 | Say yes/no to each reel before it goes out | Plan the week, write hooks, make 5 variations of every winner |
 | Get permission from clients and collaborators | Track followers, views, shares and saves every night in the report (Metricool) |
-| Decide the follower-ad budget | Schedule approved posts in Metricool, if the owner wants that |
+| Reply to every comment in the first hour | Schedule approved posts in Metricool, if the owner wants that |
 
 ## Checkpoints (we change course at each one)
 | Date | Check |
 |---|---|
-| 31 Dec 2026 | Posting 1 a day? Any reel over 10k views? First cost-per-follower result from the follow ad |
+| 31 Dec 2026 | Posting 1 a day? Any reel over 10k views? Which reel had the most sends per reach |
 | 31 Jan 2027 | Followers and growth rate; double down on the 2 best formats, drop the rest |
 | 28 Feb 2027 | Is the daily growth rate on track? If not, say so plainly and reset the target |
 | 31 Mar 2027 | Final count |
+
+## What "so good it spreads" means for us (the quality bar)
+1. **First frame does the work:** mid-action, a surprising line, or a question; never a logo or a slow pan.
+2. **One feeling, felt hard:** awe (the crystal catching light), satisfaction (one press, the whole home changes),
+   curiosity (Q&A, cut mid-sentence), or respect (11pm on site).
+3. **Made to be sent:** a specific person to send it to, said on screen ("Send this to whoever's choosing the
+   switches").
+4. **Only Maxsen can film it:** the factory in China, real sites, the showroom at night, the founder's face. Nobody
+   else can copy these, which is why they spread.
+5. **Series and part 2s:** people follow to see what happens next. That's the step from a view to a follow.
+6. **Make 5 versions of every winner:** the same story with a new hook, a new home or a new product.
+7. **Comments become the next videos:** every question in the comments is a "You asked" reel.
