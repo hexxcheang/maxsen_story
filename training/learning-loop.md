@@ -5,9 +5,17 @@ restarts, so it's retired. Each night at 00:00 SGT one scheduled run does a batc
 daily report. Owner can also ask for a batch any time.
 
 ## Daily batch
-8 sessions: 4 Jun Yuh + 4 Hormozi, one WebSearch each on angles not yet covered (or 2 if the first is thin). Log only
-genuinely new findings in each creator's log (confirmed/reported, sources, Maxsen application), classify into
-`maxsen-playbook.md`, never invent facts about Maxsen. Then write the daily report.
+**Changed 17 Dec 2026 (owner):** Jun Yuh is retired from the batch after 13 dry days in a row. His 4 slots now go to
+**Alex Hormozi in his own words**: his long-form YouTube videos (transcripts), his books ($100M Offers, $100M Leads,
+$100M Money Models), his own podcast transcripts and his own site. `jun-yuh-learning-log.md` stays as an archive.
+
+8 sessions, one WebSearch each on angles not yet covered (or 2 if the first is thin):
+- **4 × Hormozi, own words:** a specific long video, book chapter or podcast transcript, quoted or closely
+  paraphrased from the source itself. Mark these **confirmed** when read in his own words.
+- **4 × Hormozi, topic angles:** the angle list below; summaries are allowed but marked **reported**.
+If a slot comes up dry, say so in one line rather than padding. Log only genuinely new findings in
+`hormozi-learning-log.md` (confirmed/reported, sources, Maxsen application), classify into `maxsen-playbook.md`,
+never invent facts about Maxsen. Then write the daily report.
 
 The owner asked for a week of learning from Jun Yuh and Alex Hormozi, classified and customised to Maxsen, with
 a summary report every day at 12am Singapore time.
@@ -25,7 +33,7 @@ Maxsen learning loop, one 15-minute slot. Read /home/user/maxsen_story/training/
 ```
 
 ## Angles to cover
-**Jun Yuh:** specific reels and their hooks; re-hooks; the five steps of silent film reels; LIFE letters F and E; the
+**Jun Yuh (archived 17 Dec 2026, no longer searched):** specific reels and their hooks; re-hooks; the five steps of silent film reels; LIFE letters F and E; the
 CREATE framework; the 4-step framework; captions and calls to action; editing style; series formats; audience
 engagement; monetisation; his podcast episodes; his Substack posts.
 

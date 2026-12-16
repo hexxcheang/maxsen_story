@@ -311,3 +311,6 @@ storytelling for brands; travel vlogs / filming abroad (for the China trip). **N
 four returned only unrelated pages or generic guides with no mention of him. Nothing logged.
 - Recommendation stands: replace him in the daily batch (owner to choose who; suggested: Hormozi's own long-form
   videos and books as primary sources).
+
+---
+**Archived 17 Dec 2026 (owner):** no longer searched in the daily batch after 13 dry days in a row. Slots moved to Alex Hormozi in his own words (see `learning-loop.md`).
