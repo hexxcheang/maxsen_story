@@ -68,6 +68,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Premium: compete on value, not price; price on outcome | [AH] 🟡 | Don't race mass-market switches on price; show crystal, 100+ laminates, five visits, own electricians | to try |
 | Avoid the middle: premium for a few or cheap for many; wealthy clients get fewer tiers, a yearly consultation built in | [AH] 🟡 | Lead with Lusano, crystal and the five visits; one clear premium package for landed / high-end condo clients. A yearly scene check-up only if the owner offers it | needs owner |
 | Urgency (time) and scarcity (quantity), only when real | [AH] 🟡 | BTO key collection cohorts; "plan before carpentry"; festive seasons; launch bonus window; [monthly install capacity] | needs owner |
+| Starving crowd: market > offer > persuasion. Pick a market with real pain, money to pay, easy to find, and growing; then stay with it | [AH] 🟡 | New BTO owners before carpentry fit all four (pain: one chance before walls close; easy to find: key collection cohorts). Pick the one crowd that leads 2027 reels and ads, and don't hop | needs owner |
 | Holiday offers: gift with purchase, "free with prepay", gift cards | [AH] 🟡 | Year-end tier gifts unlock when the deposit is paid by [end date]; a festive gift voucher is an idea only. Terms on maxsen.sg before posting | needs owner |
 | Willingness to pay rises with speed, specificity, less friction | [AH] 🟡 | Specific: "for BTO homes, before carpentry". Less friction: five visits, in-house electricians. Speed: only with a confirmed [lead time] | to try |
 | Rollover: credit a past purchase towards a bigger offer | [AH] 🟡 | Past clients adding rooms they skipped; any credit is the owner's decision | needs owner |
@@ -109,6 +110,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Winback: re-contact past leads and customers with one short line | [AH] 🟡 | WhatsApp past showroom visitors / enquiries who never booked: "Are you still planning the switches for your new home?" Most valuable first, personally | to try |
 | Small regular local events, not just booths | [AH] 🟡 | Showroom evening for new BTO owners: bring your floor plan, leave with a rough switch plan. With ID firms / home fairs, ask for a talk or joint session, not only a booth. Dates and capacity: owner | needs owner |
 | Free events teach, not pitch; one clear next step at the end | [JY] 🟡 | Showroom evening (if held): teach the switch plan; the only ask is one booking line at the end | needs owner |
+| Know what a client is worth before paying for leads: lifetime gross profit vs cost to get a client (3:1 is his floor only for software-like businesses; more people in delivery means a higher ratio); aim to get the cost back fast | [AH] 🟡 | Before any paid-ads push: the owner works out gross profit per typical client and what one booked showroom visit costs from ads. Internal only, never posted. Gate 3 tracker supplies the cost side | needs owner |
 
 **ACA WhatsApp template (interior designer you've worked with):**
 > Hi [name], hope [the project / your week] is going well. *(Acknowledge)*
@@ -143,6 +145,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | A 21-post launch sprint | [JY] 🟡 | 3 weeks × 7 posts for the laminate launch | to try |
 | Turn the questions you answer every week into posts, most common first | [AH] 🟡 | Tally WhatsApp / showroom / site questions; the top of the tally is the order of the next Q&A reels | to try |
 | Top three objections: the belief, why it's wrong, the right view, layered proof | [AH] 🟡 | "No neutral, no smart switches", "Wi-Fi can't get through concrete", [third from the tally]; proof from real installs only | to try |
+| Long-form converts, shorts reach: his 2026 advice is to expect sales from longer videos, use shorts for awareness, use clear descriptive titles, and republish what already worked | [AH] 🟡 | The China trip gives one longer "making of Lusano" video (YouTube / website) as the piece that converts, with the reels as reach. Repost the best past reel rather than always making new | to try |
 
 ## 6. Sales conversations (showroom, calls)
 | Skill | Source | Maxsen version | Status |
@@ -172,6 +175,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | **Reinforce** the decision | "Good choice planning before carpentry. That's the point where it's easiest to get right." |
 
 | Onboarding: calm first visit, early first win, check-in later | [AH] 🟡 | Organised Visit 1; confirm their switch + laminate choice early; post-handover check-in [timing: owner] to re-tune scenes and ask for a referral | needs owner |
+| Negotiate from your best alternative (BATNA); trade terms, not price: speed, risk, ease, payment; offer several equal options and let their choice show what matters | [AH] 🟡 | With the supplier: know your fallback before you ask. With clients: if someone pushes on price, trade a term (install date, payment schedule, scope) instead of cutting the price. Which terms may be traded is the owner's call | needs owner |
 
 ## 7. Delivery and confidence
 | Skill | Source | Maxsen version | Status |
@@ -230,3 +234,6 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 18. **2027 prices:** are any prices changing in 2027? If so, the date, and would open quotes keep today's price for a set time?
 19. **Before the trip:** which two finished reels are scheduled while you're in China?
 20. **Making it right:** when an install goes wrong, what may the team offer on the spot (and up to what), and who calls the client?
+21. **One crowd for 2027:** which group leads reels and ads next year (new BTO owners, condo, landed)? (Hormozi: market > offer > persuasion.)
+22. **What a client is worth:** gross profit on a typical job and what one booked showroom visit costs from ads (internal only, before any paid push).
+23. **Tradeable terms:** if a client pushes on price, which terms may the team trade instead (install date, payment schedule, scope)?

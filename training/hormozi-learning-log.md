@@ -735,3 +735,67 @@ page returned no text. No direct Hormozi answer to "I'll shop around" was found,
      electricians, the laminate and crystal choice), so they compare like with like. Never name or knock a competitor,
      and only list what Maxsen truly includes. Ask showroom visitors "What else are you comparing us with?" and tally
      the answers: that tells us which part of the stack to show more.
+
+---
+
+## 2026-12-16 16:05 UTC (2026-12-17 00:05 SGT) · Daily batch (automatic)
+**Angles tried (new to this log):** choosing the market ("starving crowd"); the numbers that decide if paid
+customers are worth it (lifetime gross profit vs cost to acquire, payback); negotiation (BATNA, trading terms, which
+also fits the China supplier visit); his 2026 view on long-form vs short-form. Own-words sources were preferred: the
+Rosetta auto-transcript of his own video, and an Audioscrape partial transcript. **Thin:** the $100M Offers
+audiobook transcript (Podchaser) returned 403 and Podscripts 503, so the market finding rests on summaries; the
+negotiation transcript is a preview (first tactics only); no primary Hormozi source on titles or thumbnails was found.
+
+1. **"Starving crowd": the market matters more than the offer, and the offer more than persuasion** *(reported: many
+   $100M Offers summaries agree on the four indicators and the ranking; his exact wording not checked, transcript
+   blocked)*
+   Pick a market with massive pain (they need it, not just want it), purchasing power, easy to target, and growing.
+   Ranking: starving crowd > offer strength > persuasion skill (his hot dog stand example: a hungry crowd buys even
+   average hot dogs). Once chosen, stay long enough to learn it; niche-hopping restarts you.
+   - Sources: [Shortform: starving crowd](https://www.shortform.com/blog/?p=134533),
+     [SuperSummary: $100M Offers section 2](https://www.supersummary.com/100m-offers/section-2-summary/),
+     [Readingraphics summary](https://readingraphics.com/book-summary-100m-offers-alex-hormozi/163221)
+   - **Maxsen:** new BTO owners before carpentry fit all four (real pain: one chance before walls close; easy to find
+     by key collection; a steady flow of new flats). Whether they, condo or landed owners lead 2027 is the owner's
+     choice; once chosen, the reels, ads and showroom evenings all speak to that one crowd. No claim about market
+     size or growth goes in a post unless sourced.
+
+2. **Know what a customer is worth before paying to get one: LTGP vs CAC, and payback** *(reported: Rosetta
+   auto-transcript of his own video "The Mathematics of Business, Explained", 9 Jan 2026; chapter timestamps
+   approximate)*
+   LTV is "how much gross profit you make over the entire lifetime of the customer"; CAC is the cost of getting them
+   in the door. 3:1 is "a very traditional rule of thumb here in the software world" that holds only "under specific
+   conditions which only apply to like 5% of businesses"; each human in the loop (sales, delivery) raises the target
+   (he names 6:1, 9:1, 12:1). Payback: "how fast you get the money back from what it cost you to get somebody",
+   ideally within 30 days.
+   - Sources: [Rosetta: The Mathematics of Business, Explained](https://rosetta.to/u/alexhormozi/the-mathematics-of-business-explained),
+     [Margin Notes: LTGP to CAC](https://margin-notes-600.pages.dev/frameworks/ltgp-to-cac-ratio)
+   - **Maxsen:** Maxsen has people in sales and delivery (showroom, five visits, in-house electricians), so by his
+     rule it needs a higher ratio than software. Before any paid-ads push, the owner works out gross profit on a
+     typical job and what one booked showroom visit costs from ads (Gate 3 tracker). Internal only; never post
+     these numbers.
+
+3. **Negotiate from your best alternative, and trade terms instead of moving price** *(reported: Audioscrape partial
+   transcript of Ep 847 "Brutally Effective Negotiation Tactics", Apr 2025; Shortform preview of Ep 977, 9 Jun 2026)*
+   BATNA: "a decision standard that you only accept deals that are better than your best alternative"; "Negotiation
+   is all about leverage"; "You want to buy when you don't want to buy because you have something else." Ep 977
+   (summary): don't move the headline price; trade other terms (speed, risk, ease, payment), offer several
+   equivalent options and let the choice show what they value, frame your own price as an investment ("I see me
+   coming in as an investment, not a cost") and the other side's as cost.
+   - Sources: [Audioscrape: Ep 847/874](https://www.audioscrape.com/podcast/the-game-with-alex-hormozi/episode/brutally-effective-negotiation-tactics--ep-874),
+     [Shortform: Ep 977](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-06-09-episode-summary-how-to-trade-your-way-to-a-better-deal-without-moving-your-price-ep-977)
+   - **Maxsen:** at the supplier this week, know the fallback before asking for anything (not for filming). In the
+     showroom, when a client pushes on price, offer to trade a term (install date, payment schedule, scope) rather
+     than cut the price; which terms may be traded is the owner's decision. Negotiations are never filmed or posted
+     without both sides agreeing.
+
+4. **Long-form converts, shorts reach; clear titles; republish winners** *(reported: Summify summary of his own video
+   "If I wanted to grow an audience in 2026, I'd do this", 14 Mar 2026)*
+   "Emphasize long-form content for higher conversions"; the shorts → long-form → customer funnel "is largely
+   unsubstantiated by data"; shorts are for awareness. Use clear, descriptive packaging rather than curiosity titles,
+   assume new viewers know nothing about you, republish your best content, and spend effort on research over
+   post-production.
+   - Source: [Summify: If I wanted to grow an audience in 2026](https://summify.io/discover/if-i-wanted-to-grow-an-audience-in-2026-i-d-do-this-Jmkq5R/)
+   - **Maxsen:** the China footage can make one longer "making of Lusano" video for YouTube and the website (the piece
+     that converts), with the reels for reach. Title it plainly (what it is, for whom). Repost the best past reel
+     instead of always making new. Every fact in it still needs the owner's confirmation (Gate 1, check 9).

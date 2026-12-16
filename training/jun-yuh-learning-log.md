@@ -302,3 +302,12 @@ day).** The year-review and guest searches returned nothing about him; the facto
 behind-the-scenes guides; the only hit (an undated YouTube summary on treating each post as an experiment) was
 already logged on 9 Dec. Nothing logged.
 - Recommendation stands: replace him in the daily batch (owner to choose who).
+
+---
+
+## 2026-12-16 16:05 UTC (2026-12-17 00:05 SGT) · Daily batch (automatic)
+**Angles tried:** anything dated December 2026; his camera, lighting and phone setup; a 2026 interview on
+storytelling for brands; travel vlogs / filming abroad (for the China trip). **Nothing new (thirteenth day).** All
+four returned only unrelated pages or generic guides with no mention of him. Nothing logged.
+- Recommendation stands: replace him in the daily batch (owner to choose who; suggested: Hormozi's own long-form
+  videos and books as primary sources).
