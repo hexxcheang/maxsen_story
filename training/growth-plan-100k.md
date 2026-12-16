@@ -69,3 +69,19 @@ Instagram counts toward the 100k unless the owner says the total across platform
 5. **Series and part 2s:** people follow to see what happens next. That's the step from a view to a follow.
 6. **Make 5 versions of every winner:** the same story with a new hook, a new home or a new product.
 7. **Comments become the next videos:** every question in the comments is a "You asked" reel.
+
+## Diagnosis from all 34 reels since 25 Oct 2026 (Metricool, read 17 Dec)
+- **Best organic reach: 223** (the 25 Oct tap-to-the-beat reel). Most reels reached 5–110 people.
+- **Skip rate in the first 3 seconds: 62–100%**, mostly 80–95%. Average watch time 1–9 s.
+- **Shares: 0 or 1 on every reel.** Nothing was sent on.
+- **What they have in common:** product and mood clips with no person, no moment and no change ("Light creates
+  emotion", "Light transforms a space"), several posted 3–7 times on the same day, and the old 8988 number.
+- **Conclusion:** the problem isn't the algorithm; it's that the first 3 seconds give people no reason to stay and
+  nothing to send. Every reel from now on has a person, a moment and a change in its first frame (rule zero), and
+  we never post near-duplicates on the same day.
+
+## Day 1 (17 Dec 2026)
+- **Post today:** the landed home Q&A, part 1 (17/20), once the homeowner says OK. It's the first reel with a person,
+  a question and a cliffhanger. Trial Reel first.
+- **Film today:** Making Lusano ep 1 "This switch took three years." (19/20), made from the owner's camera roll; it
+  needs only 30 minutes with old photos and sets up the China trip.
