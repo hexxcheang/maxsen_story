@@ -799,3 +799,100 @@ negotiation transcript is a preview (first tactics only); no primary Hormozi sou
    - **Maxsen:** the China footage can make one longer "making of Lusano" video for YouTube and the website (the piece
      that converts), with the reels for reach. Title it plainly (what it is, for whom). Repost the best past reel
      instead of always making new. Every fact in it still needs the owner's confirmation (Gate 1, check 9).
+
+---
+
+## 2026-12-17 16:06 UTC (2026-12-18 00:06 SGT) · Daily batch (automatic; first day of the new format: 4 own words + 4 topic angles)
+**Own-words slots (auto-transcripts of his own videos on Rosetta, quoted; caption errors possible):** "How I Gained
+7.8 Million Followers In 40 Months (6 Key Lessons)"; "How I built a 1.2M follower audience in 6 months" (27 May 2022);
+"Watch This To Generate 1000s of Leads (In Any Niche)" (8 Nov 2025); "I Gained 5,000,000+ Followers with this Secret
+Method". **Topic slots (organic growth):** volume and "volume negates luck"; guesting on other people's shows
+(borrowed audiences); comment-a-keyword calls to action; views vs revenue (Ep 1005). **Dry:** why people share
+(no Hormozi source found; only Jonah Berger's STEPPS, which is not his); Ep 888 on creator burnout overlapped the
+content accordion and "key man" entries already logged. The full "volume negates luck" episode (Ep 592) is behind a
+login; only the idea is confirmed, via his own 1.2M video below.
+
+1. **Volume raises the growth rate, and pre-work is what makes volume possible** *(confirmed: his own words, two
+   videos)*
+   "We went from posting seven times a week to 80 times a week across all platforms" (1.2M video, 00:07:33). "We didn't
+   get a 10x increase in quantity we got a 10x increase in growth rate" (00:08:11). He tested ideas as text first
+   ("i could use twitter as my brain dump"; "tweets turn into videos the threads turn into long videos the short
+   tweets turn into shorts") and made each post "contextual to the platform" rather than reposting identical files.
+   In the 7.8M video: "An ounce of pre-work is worth a pound of post" (00:22:54); more time planning before filming
+   cut editing time and gave "four times the videos". Also: "anything works better than nothing", and "nothing works
+   forever".
+   - Sources: [Rosetta: How I built a 1.2M follower audience in 6 months](https://rosetta.to/u/alexhormozi/how-i-built-a-1-2m-follower-audience-in-6-months),
+     [Rosetta: How I Gained 7.8 Million Followers In 40 Months](https://rosetta.to/u/alexhormozi/how-i-gained-7-8-million-followers-in-40-months-6-key-lessons),
+     supporting (reported): [TubeGraph summary of his videos](https://tubegraph.vercel.app/alexhormozi/role_of_highvolume_content_production_in_marketing)
+   - **Maxsen:** the growth plan's 1-a-day target is only reachable through pre-work, not more editing. Each Monday,
+     write the week's 7 first lines and shot lists before anything is filmed (Gate 1 scores the line, not the edit);
+     test the first lines as Instagram Story text first, and film the ones people reply to. When a reel goes to
+     TikTok / YouTube Shorts, change the cover text and caption for that platform instead of reposting the same file.
+
+2. **Ask clearly and often; rotate the asks; test the wrapping more than the contents** *(confirmed: his own words,
+   two videos)*
+   On calls to action: "you want it to be clear, not clever", "you want to ask as many times as you can", "the sales
+   people who ask the most times get the most deals" (1000s of Leads, ~00:27:54). In the 1.2M video he put short asks
+   at the beginning, middle and end, and rotated versions so viewers don't tune them out: "rather than just doing one
+   do like five for each one of them"; his podcast grew by asking listeners to "leave a review and share". On lead
+   magnets: "you can change how many people want your lead magnet by 2, three, 10x simply changing the headline";
+   "I'm actually so adamant about testing the wrapping or the packaging of a lead magnet even more than the stuff
+   inside of it" (00:05:10); "you're actually not going to get more traffic. You're just going to convert a higher
+   percentage of it" (00:03:24). A follower can be a lead only once you can get their contact and act on it.
+   - Sources: [Rosetta: Watch This To Generate 1000s of Leads](https://rosetta.to/u/alexhormozi/watch-this-to-generate-1000s-of-leads-in-any-niche),
+     [Rosetta: 1.2M follower audience](https://rosetta.to/u/alexhormozi/how-i-built-a-1-2m-follower-audience-in-6-months)
+   - **Maxsen:** this updates the earlier "ask rarely" rule for *follow* and *send* asks (booking asks stay rare, give
+     until they ask). Write five versions of the short ask ("Follow for part 2", "Send this to whoever's choosing the
+     switches", "Comment KEYS for the checklist", etc.) and rotate them so no two reels in a row use the same one.
+     For the BTO checklist (if the owner approves it), test two or three names on Stories before posting it; the
+     contents stay the same. Turning a follower into a lead means getting them to WhatsApp +65 8761 6101.
+
+3. **All views are not created equal: narrow beats wide** *(confirmed: his own words; the Ep 1005 detail is reported)*
+   7.8M video: "the point of education is to get someone to change what they do"; "All Views are not created equal";
+   he moved "from vague to clear" packaging and narrowed his topics to business, because relationship, food and
+   lifestyle content drew people who didn't match his customers. He switched his main measure from views to revenue,
+   "a leading performance indicator". Ep 1005 (Oct 2026, Shortform summary): his six most-viewed videos of a quarter
+   (350k–1.2M views each) made no sales; "The algorithm will tell you what the most people like, not the most
+   valuable people like"; track each video's leads with its own link; study your best 20% of customers and make
+   content for people like them; small numbers can mean a well-targeted audience.
+   - Sources: [Rosetta: 7.8 Million Followers](https://rosetta.to/u/alexhormozi/how-i-gained-7-8-million-followers-in-40-months-6-key-lessons),
+     [Shortform: Ep 1005](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-10-06-episode-summary-how-to-make-money-with-social-media-my-exact-playbook-ep-1005)
+   - **Maxsen:** this is the honest tension in the 100k goal: broad, trend-chasing reels may add followers who will
+     never buy a premium switch in Singapore. Keep every reel about homes, switches, lighting and the people who
+     choose them (broad enough to travel, narrow enough to buy). Track two numbers per reel, not one: follows and
+     WhatsApp enquiries it led to (ask "which video did you see?" on WhatsApp). The owner decides if 100k stays the
+     only target or sits beside an enquiries target.
+
+4. **Get help in phases: commit to a cadence, learn the platform from people who know it, then bring it in-house**
+   *(confirmed: his own words; the prices are his figures for US agencies, not advice for Maxsen)*
+   "Secret method" video: the first agency "just got me to commit to doing three videos a week"; the editing was
+   basic ("they just trimmed it ... put an intro and a thumbnail"); then a better agency on "how do the top creators
+   create on this platform"; then he trained his own team to match and dropped to a consulting arrangement. He
+   repurposed long videos into shorts ("I can repurpose it and make shorts out of it") and "massively" scaled short
+   output "within six or so months". Without money: "you got to learn it and it's going to take time".
+   - Source: [Rosetta: I Gained 5,000,000+ Followers with this Secret Method](https://rosetta.to/u/alexhormozi/i-gained-5-000-000-followers-with-this-secret-method)
+   - **Maxsen:** the first step is the commitment, not the polish: a fixed, kept cadence (the plan's 5 filmed + 2
+     library reels a week) with simple trims. Claude plays the "learn the platform" role (the "7 by 7" format study)
+     and the edit; whether to hire a freelance editor later, and who on the team learns to film, is the owner's call.
+     One longer piece (the China "making of Lusano") becomes several reels.
+
+5. **Borrow audiences: guest on other people's shows, steadily** *(reported: Rephonic's analysis of his guest
+   appearances)*
+   About 95 guest appearances on 70 podcasts since 2017; at least one a month since May 2022; heavy guesting around
+   each book launch; hosts then post clips of his appearance on their own feeds, so one appearance travels twice.
+   - Source: [Rephonic: Alex Hormozi's podcast guesting strategy](https://rephonic.com/blog/alex-hormozi-podcast-guest)
+   - **Maxsen:** this supports lever 4 of the growth plan (collabs). The Singapore version: Instagram collab posts and
+     guest spots with interior designers, home-tour creators and renovation podcasts / channels, at least one a month,
+     each built as a story (their client, the moment, the change). Which partners, and any terms, are the owner's
+     decision; never pay for a fake "review".
+
+6. **Comment-a-keyword to start the conversation** *(reported: a 2026 summary of his own Instagram post; no
+   conversion numbers found)*
+   His Instagram CTA: comment "MAP" to get a free personalised roadmap; his team or an automation sends it by DM and
+   the conversation starts there. Third-party guides add: a short, specific keyword naming the deliverable beats
+   "comment for more info"; automation can only reply privately to people who commented.
+   - Sources: [Swipefile: Alex Hormozi $100M roadmap](https://swipefile.com/alex-hormozi-100m-roadmap),
+     [Lilach Bullock: comment-to-DM automation](https://www.lilachbullock.com/comment-to-dm-automation/)
+   - **Maxsen:** matches the "Comment KEYS" idea already in the playbook (now backed by Hormozi doing it). Only once
+     the BTO checklist exists and the owner approves it; the DM reply points to WhatsApp +65 8761 6101. Only promise
+     what is actually sent.

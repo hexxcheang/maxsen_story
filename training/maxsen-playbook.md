@@ -110,6 +110,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Winback: re-contact past leads and customers with one short line | [AH] 🟡 | WhatsApp past showroom visitors / enquiries who never booked: "Are you still planning the switches for your new home?" Most valuable first, personally | to try |
 | Small regular local events, not just booths | [AH] 🟡 | Showroom evening for new BTO owners: bring your floor plan, leave with a rough switch plan. With ID firms / home fairs, ask for a talk or joint session, not only a booth. Dates and capacity: owner | needs owner |
 | Free events teach, not pitch; one clear next step at the end | [JY] 🟡 | Showroom evening (if held): teach the switch plan; the only ask is one booking line at the end | needs owner |
+| Borrow audiences: guest on other people's shows steadily (his ~95 guest spots, 1+ a month); hosts repost the clips | [AH] 🟡 | Collab posts / guest spots with interior designers, home-tour creators, renovation podcasts: 1+ a month, each a real story. Partners and terms: owner | needs owner |
 | Know what a client is worth before paying for leads: lifetime gross profit vs cost to get a client (3:1 is his floor only for software-like businesses; more people in delivery means a higher ratio); aim to get the cost back fast | [AH] 🟡 | Before any paid-ads push: the owner works out gross profit per typical client and what one booked showroom visit costs from ads. Internal only, never posted. Gate 3 tracker supplies the cost side | needs owner |
 
 **ACA WhatsApp template (interior designer you've worked with):**
@@ -122,7 +123,9 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 |---|---|---|---|
 | Creator Vision: What (message + pillars) and Who (audience); you are the niche | [JY] 🟡 | What: "a beautiful home deserves beautiful intelligence", pillars = story bank banks. Who: BTO couples, condo, landed, IDs. | to try |
 | Attract → Nurture → (Position) → Convert | [JY] ✅ (3-1-2-1 split 🟡) | 3 Attract, 1 Nurture, 2 Position, 1 Convert a week (or the same ratio over two weeks) | to try |
-| Give until they ask; ask rarely | [AH] ✅ | Only 1 in 7 posts asks for a booking | to try |
+| Give until they ask; ask rarely | [AH] ✅ | Only 1 in 7 posts asks for a booking (this is about *booking* asks; follow / send / comment asks go on every reel, see below) | to try |
+| Ask clearly and often; rotate the asks so they don't go stale ("do like five"); test the name / wrapping more than the contents | [AH] ✅ | Five short follow / send / comment asks, rotated so two reels in a row never use the same one. Test 2–3 names for any freebie on Stories before posting. A follower becomes a lead only on WhatsApp +65 8761 6101 | to try |
+| All views are not equal: narrow beats wide; judge content by the buyers it brings, not views ("the algorithm will tell you what the most people like, not the most valuable people like") | [AH] ✅ (Ep 1005 detail 🟡) | Every reel stays about homes, switches, lighting and the people who choose them. Track follows *and* WhatsApp enquiries per reel (ask "which video did you see?"). Whether 100k sits beside an enquiries target: owner | needs owner |
 | 100 video rule: 20 posts → keep top 20% → repeat 5× | [JY] ✅ | First 20 silent reels from the story bank → top 4 → 5 variations each | to try |
 | Content accordion: expand to find winners, contract to the best | [AH] ✅ (details 🟡) | Post widely from the story bank, then narrow to the formats that worked (merges with the 100 video rule) | to try |
 | Test small, expand winners; CTAs on Convert posts, not every reel | [AH] 🟡 | Test hooks in Instagram Stories first; replies decide what becomes a reel | to try |
@@ -138,7 +141,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Silent film reels for reach | [JY] 🟡 | "Three years" reel; no face needed | to try |
 | Signature series | [JY] ✅ | "Laminate of the day" (100+ episodes); "Visit 1 of 5" | to try |
 | "Save and fill in" formula captions | [JY] ✅ | Caption planner: "Living room: ___ scene. Bedroom: ___. Entrance: ___ keys." Save it → BTO plan | to try |
-| Comment-to-commit CTA | [JY] ✅ | "Collecting BTO keys this year? Comment 'KEYS' for the plan-before-carpentry checklist" (only promise what you'll send) | to try |
+| Comment-to-commit CTA (Hormozi uses it too: comment "MAP") | [JY] ✅ [AH] 🟡 | "Collecting BTO keys this year? Comment 'KEYS' for the plan-before-carpentry checklist" (only promise what you'll send) | to try |
 | Launch: "live now" + limited early-bird reward | [JY] ✅ | Laminate launch: reward for the first [number] showroom bookings | needs owner |
 | Create for one real person, not for followers | [JY] ✅ | Each post written for e.g. a couple collecting BTO keys, or an ID choosing finishes | to try |
 | Brand vs direct response: judge brand content over months | [AH] ✅ (details 🟡) | Story posts are judged over months, not by bookings per post; repeat the same brand words everywhere | to try |
@@ -195,6 +198,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | "7 by 7": every two weeks, study the top formats of seven creators; 80% proven formats, 20% experiments | [JY] 🟡 | Every other Friday, add the best format from seven home / interior / lighting accounts to a "formats to steal" list. Of every five reels, four reuse a winning format, one experiments | to try |
 | "If leads doubled tomorrow, could you deliver?" Fix the constraint first | [AH] 🟡 | Answer before any paid-ads push; ties to the capacity decision. Weekly "stop doing" list | needs owner |
 | Year-end review: incremental gains on what works; one new initiative a year; clear beats clever | [AH] 🟡 | The 2026 recap ends on one true line about what worked and one new thing for 2027 (owner chooses) | needs owner |
+| Volume raises the growth rate (7 → 80 posts a week gave him "a 10x increase in growth rate"); "an ounce of pre-work is worth a pound of post" | [AH] ✅ | Monday: write the week's 7 first lines and shot lists before filming; test first lines as Story text; film what gets replies. Change cover text per platform instead of reposting the same file | to try |
+| Get help in phases: commit to a cadence first, learn the platform from people who know it, then train your own team | [AH] ✅ | Kept cadence before polish (5 filmed + 2 library reels a week, simple trims). Claude does the format study and edit; any freelance editor or team filmer later is the owner's call | to try |
 | Keep a buffer: his editors work to an output target and "a 2 video buffer" | [AH] 🟡 | At least two finished, scored reels scheduled before the China trip so posting doesn't stop; keep a two-reel buffer after | to try |
 | Your worst performer is your real standard; an empty seat beats a bad fit; automate only what brings or keeps customers | [AH] 🟡 | Customers judge Maxsen by its weakest install (Visit 4 holds the standard). Hire for fit, not to fill a seat. AI tools stay only where they lead to bookings; Gate 3 decides channel effort | to try |
 | Train with the 3Ds: Document (a checklist a newcomer can follow), Demonstrate (2–3 times), Duplicate (they do it while you watch, 3+ times at your minimum standard) | [AH] 🟡 | One-page checklist per visit, Visit 4 first; test it by having a team member run a visit from it alone. Shot list + Gate 1 scorecard are the checklist for whoever films or edits while the owner is away. Who and when: owner | to try |
@@ -237,3 +242,5 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 21. **One crowd for 2027:** which group leads reels and ads next year (new BTO owners, condo, landed)? (Hormozi: market > offer > persuasion.)
 22. **What a client is worth:** gross profit on a typical job and what one booked showroom visit costs from ads (internal only, before any paid push).
 23. **Tradeable terms:** if a client pushes on price, which terms may the team trade instead (install date, payment schedule, scope)?
+24. **Two targets, not one?** Should Maxsen track WhatsApp enquiries per reel beside the 100k follower goal (Hormozi: views and followers that can't buy don't count the same)?
+25. **Collab partners:** which interior designers, home creators or past clients would you ask first for a collab post, and is anything offered in return (disclosed)?
