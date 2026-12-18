@@ -896,3 +896,107 @@ login; only the idea is confirmed, via his own 1.2M video below.
    - **Maxsen:** matches the "Comment KEYS" idea already in the playbook (now backed by Hormozi doing it). Only once
      the BTO checklist exists and the owner approves it; the DM reply points to WhatsApp +65 8761 6101. Only promise
      what is actually sent.
+
+---
+
+## 2026-12-18 16:05 UTC (2026-12-19 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (auto-generated captions on Rosetta and Sozai, quoted; caption errors possible):** "How to Grow an
+Audience if You Have 0 Followers" (30 Aug 2022); "How to Grow Your Business SO Fast in 2026 It Feels ILLEGAL"
+(2 Jan 2025); "More Followers Won't Make You Rich, But This Will" (20 Aug 2024); "How To Build A Cult" (live Q&A, date
+not shown on the page). **Topic slots (reported):** his last 300 Instagram posts (Virlo, Oct 2026); SPCL and "live
+interactive" (Ep 979 summary, with his own words from "My Actual Social Media Strategy For 2026", 18 Oct 2025);
+"every piece is watched by a stranger" (Postiz). **Dry:** turning followers into an owned list (his email episode
+Ep 784 has only a description online; no principles found) and replying to comments (no Hormozi source; only
+Mosseri and general guides). A Hormozi tip on local-market "green screen" videos turned out to be the article
+author's idea, not his. "Fixing 6 Service Businesses" (Mar 2026) repeated logged points (attribution, avoid the middle).
+
+1. **Make the action the goal, not the number** *(confirmed: his own words, "0 Followers" video)*
+   "Make the action the goal if the action is did I make the post did I make the reach outs every day" (00:01:52);
+   "the goal of the winner is to commit to the activities the goal of the loser is to commit to the goal" (00:04:23);
+   "you need to be able to do the doing without seeing the result of your doing". His example: a friend who "posted
+   every day for 6 months and then one video took off". And: "you're finding your voice for the first year".
+   - Source: [Rosetta: How to Grow an Audience if You Have 0 Followers](https://rosetta.to/u/alexhormozi/how-to-grow-an-audience-if-you-have-0-followers)
+   - **Maxsen:** 100k by 31 Mar is the outcome; the daily scorecard should be the actions we control: 1 reel out a day,
+     5 clips filmed a week, every comment answered, 1 collab ask a month. The nightly report counts these beside the
+     follower number, so a flat follower day with all actions done is still a good day.
+
+2. **Cut to the real hook: the first frame decides; "the hook is greater than everything"** *(confirmed: his own words,
+   "SO Fast in 2026" video; figures are his)*
+   "so the hook is greater than everything"; "our hook formula is proof promise plan"; the best teams are "obsessive
+   ... on the first frame the first impression". His team took a video with about 40,000 views, "just chopped out the
+   first three seconds" so it started at the real hook, and it became "a 780,000 video" (his figure, ~19x). Proof →
+   Promise → Plan was logged on 29 Nov as reported; it is now confirmed as his own hook formula.
+   - Source: [Rosetta: How to Grow Your Business SO Fast in 2026 It Feels ILLEGAL](https://rosetta.to/u/alexhormozi/how-to-grow-your-business-so-fast-in-2026-it-feels-illegal)
+   - **Maxsen:** our reels lose 62–100% of viewers in the first 3 seconds (13 Dec reel: 73.8%). Before any reel goes
+     out, trim it so frame 1 is already the moment (the press, the question, the crystal catching light), never a
+     lead-in, logo or slow pan. Old reels with a slow start can be re-cut this way and tested as Trial Reels
+     (as a re-cut, not a near-copy posted the same day).
+
+3. **The profile says in one line who you are and why listen; show what no one else can show** *(confirmed: his own
+   words, "More Followers Won't Make You Rich")*
+   "the profile tell me in one snippet who this person is and why I should listen to them"; "State the facts and tell
+   the truth say what no one else can say show what no one else can show" (00:09:43); "The action creates the proof"
+   (00:14:47). On asks: "I think you can absolutely have ctas in content"; his top YouTube video "has a 14-minute CTA
+   at the end"; and "comment the word deals under this post and I'm going to DM you a link".
+   - Source: [Rosetta: More Followers Won't Make You Rich, But This Will](https://rosetta.to/u/alexhormozi/more-followers-won-t-make-you-rich-but-this-will)
+   - **Maxsen:** a new viewer who taps through from a reel decides in the bio whether to follow. Rewrite the @maxsen.sg
+     bio as one plain line (who it's for and why follow), with WhatsApp +65 8761 6101 · maxsen.sg, and pin the three
+     best story reels (when made: the China series ep 1, the landed home Q&A, the best install). Only facts the owner
+     confirms. "Show what no one else can show" is the China factory and real sites, which the growth plan already
+     ranks first.
+
+4. **Loyal audiences: origin story, what you stand against, your flaws, shared words, long form** *(confirmed: his own
+   words, "How To Build A Cult" live Q&A; the page's summary is not used)*
+   "the goal of all media longterm for personal brand should be transparency"; "if you can't say what you're against
+   then you're not for anything"; "Superman without Kryptonite would not be a character"; "shame only exists in
+   darkness as soon as you put in the light it disappears"; "giving your audience some of these words that they can
+   use amongst themselves ... so that your audience can call it something"; "long form content in general tend to
+   build much deeper audiences than lots of short form content"; "people get the lesson without the scar".
+   - Source: [Sozai: How To Build A Cult | Alex Hormozi LIVE Q&A](https://sozai.app/transcript/how-to-build-a-cult-alex-hormozi-live-qa/)
+   - **Maxsen:** (a) what Maxsen is against, said without naming anyone: e.g. the switch nobody chose, choosing
+     switches after carpentry; the owner picks the words. (b) A true flaw or mistake told openly (the "what went wrong"
+     in the three years of Lusano, if the owner shares it). (c) Give followers a name for an idea they can repeat,
+     e.g. the "one press" home or "plan before carpentry"; use the same words in every reel. Origin story: only the
+     Lusano / NUS-engineering story; the dad / family-name story stays out.
+
+5. **His Instagram in numbers (2026): tutorial promises and other people beat questions and studio talking heads**
+   *(reported: Virlo's analysis of his last 300 posts, pulled Oct 2026; correlation only, small groups)*
+   Median 450,522 views over 169 videos. Hooks: a tutorial promise had the highest median (787K, 1.75x), then a bold
+   claim (586K) and opening on a number (555K); a question, his most-used hook (43 videos), had the lowest (352K,
+   0.78x). Settings: live on stage (765K, 1.7x), interviews (717K) and outdoors (726K) beat the indoor studio (418K);
+   videos filmed by someone else did better (577K) than tripod (413K). "Four of his top nine videos open on a
+   business owner, not on Hormozi." Funny videos (5) had 1.03M median; educational 371K.
+   - Source: [Virlo: Alex Hormozi Instagram strategy](https://virlo.ai/resources/alex-hormozi-instagram-strategy) (Virlo
+     sells the tool; groups of 5–12 videos are tests, not rules)
+   - **Maxsen:** a test signal, not a rule: on location (site, factory) and filmed by someone else beat a fixed tripod
+     shot; opening on the other person (the homeowner, the electrician, the factory worker, with permission) is worth
+     testing against opening on the owner. Test a "how to" promise first line ("How to plan switches before carpentry")
+     against a question first line in Trial Reels. The landed home Q&A keeps its real question on screen, but the
+     voice line can lead with the promise.
+
+6. **SPCL and "live interactive": influence builds through status, kept promises, outside proof and being real**
+   *(SPCL reported: Shortform summary of Ep 979, 17 Dec 2025; the quotes below are confirmed from his own video)*
+   Status (control of something people want), Power ("say-do correspondence": you said it, then it happened),
+   Credibility (third-party proof, his example the Guinness judges), Likeness (the real person, not a performance).
+   In "My Actual Social Media Strategy For 2026": "How many reinforcing cycles do you think you can have in 30 seconds
+   compared to 2 hours?"; "I'm focusing on two words ... live interactive" (00:12:44); "The content is the targeting";
+   "If you make content and you judge it by views, I think that's dumb"; "create accurate expectations of the size of
+   the market that you're going after"; "You absolutely can make plenty of money with a very small following".
+   - Sources: [Shortform: Ep 979](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-12-17-episode-summary-the-system-i-use-to-make-people-actually-listen-ep-979),
+     [Rosetta: My Actual Social Media Strategy For 2026](https://rosetta.to/u/alexhormozi/my-actual-social-media-strategy-for-2026)
+   - **Maxsen:** Power is the easiest for us: say it, then show it happened ("We said the wiring would land here. Did
+     it?" is exactly the landed home Q&A shape). Credibility: the Swarovski certificate and real reviews (count to be
+     confirmed). Live: one Instagram Live from the factory, only with the supplier's written OK (already an open
+     question). "Accurate expectations of the size of the market" supports the honest note in the growth plan: a
+     premium Singapore home brand can win with a smaller following that buys.
+
+7. **Every piece will be watched by a stranger; shorts viewers want more shorts** *(reported: Postiz blog, 19 Apr 2026,
+   summarising his 2026 audience material; the video isn't named)*
+   "treat every piece of content as if it will be watched by a stranger": say who you are and why to listen in each
+   video, define references; "Shorts viewers want more shorts", so don't expect shorts viewers to move to long videos
+   by default; repost strong older pieces because the audience has turned over.
+   - Source: [Postiz: The Hormozi 2026 Playbook](https://postiz.com/blog/hormozi-2026-audience-growth-playbook)
+   - **Maxsen:** a series reel (e.g. Making Lusano ep 3) must still work for someone who never saw ep 1: one line of
+     who (Maxsen, Singapore switches and lighting) and what's happening, in the first seconds or on screen. Don't
+     count on reel viewers watching the long "making of" video; give the long one its own job (website, YouTube,
+     WhatsApp follow-up to people already interested).

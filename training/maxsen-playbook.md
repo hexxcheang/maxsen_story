@@ -41,6 +41,9 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | One idea, 7–12 s, fully watched | [AH] 🟡 | Aesthetic reels short enough to finish and rewatch | to try |
 | Q&A reels: the real question on screen in frame 1, answer at once (no "a lot of people ask") | [AH] 🟡 | Wiring-check Q&A: the customer's question as text (with permission or anonymised), then the answer on site | to try |
 | Name the offer or freebie well: naming drives engagement most | [AH] 🟡 | See MAGIC naming (section 3) | to try |
+| "The hook is greater than everything": cut to the real hook; his team chopped the first 3 seconds off a ~40k-view video and it reached ~780k (his figures). Hook formula: proof → promise → plan | [AH] ✅ | Our skip rate is 62–100% in 3 s. Trim every reel so frame 1 is already the moment (the press, the question, the crystal in light); re-cut slow-start old reels and test as Trial Reels | to try |
+| His 2026 Instagram data: tutorial-promise hooks did best, questions worst; on location / filmed by someone else / opening on another person beat studio tripod | [AH] 🟡 (Virlo, small groups) | Trial-test "How to plan switches before carpentry" vs a question line; open on the homeowner, electrician or factory worker (with permission) vs the owner | to try |
+| Every piece is watched by a stranger: say who you are and why listen each time | [AH] 🟡 | Series reels (Making Lusano ep 2, 3…) still say in the first seconds or on screen who Maxsen is and what is happening | to try |
 
 ## 2. Story structure
 | Skill | Source | Maxsen version | Status |
@@ -51,6 +54,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | The stories you're most afraid to share connect the deepest | [JY] ✅ | Tell the three years of laminate development honestly, including what went wrong | to try |
 | Three depths: safe → real → raw | [JY] 🟡 | "We launched 100+ laminates" → "It took 3 years" → [the moment it nearly failed] | to try |
 | One concrete object carries the story | [JY] ✅ | [The first failed laminate sample] | needs owner |
+| Loyal audiences: say what you stand against; show the flaw ("Superman without Kryptonite would not be a character"); give followers words to repeat; long form builds deeper audiences | [AH] ✅ | Against (no names): the switch nobody chose, choosing switches after carpentry. Flaw: [what went wrong in the three years], if the owner shares it. Shared words: "plan before carpentry", "one press", used in every reel. Origin story = Lusano / NUS engineering only, never the family-name story | needs owner |
 | A "why" built on visible impact | [JY] 🟡 | NUS engineering → building something you can see in real homes. Payoff shot: press, room changes. | to try |
 | Find stories with the LIFE wheel; capture weekly | [JY] 🟡 | Story bank + Friday story capture (`story-bank.md`, Bank F) | in use |
 
@@ -149,6 +153,9 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Turn the questions you answer every week into posts, most common first | [AH] 🟡 | Tally WhatsApp / showroom / site questions; the top of the tally is the order of the next Q&A reels | to try |
 | Top three objections: the belief, why it's wrong, the right view, layered proof | [AH] 🟡 | "No neutral, no smart switches", "Wi-Fi can't get through concrete", [third from the tally]; proof from real installs only | to try |
 | Long-form converts, shorts reach: his 2026 advice is to expect sales from longer videos, use shorts for awareness, use clear descriptive titles, and republish what already worked | [AH] 🟡 | The China trip gives one longer "making of Lusano" video (YouTube / website) as the piece that converts, with the reels as reach. Repost the best past reel rather than always making new | to try |
+| Make the action the goal ("the goal of the winner is to commit to the activities"); one friend posted daily 6 months before one video took off | [AH] ✅ | Daily scorecard in the nightly report: reel out (y/n), clips filmed this week (of 5), comments answered, collab asks this month, beside the follower count | to try |
+| "The content is the targeting"; "live interactive"; set accurate expectations of the market size; SPCL (status, power = say then show it happened, credibility, likeness) | [AH] ✅ (SPCL 🟡) | Power reels: "we said the wiring would land here; did it?" (landed home Q&A). One factory Live only with the supplier's written OK. Keep reels about homes and switches so the right people get them | to try / needs owner |
+| Shorts viewers want more shorts | [AH] 🟡 | The long "making of Lusano" gets its own job (website, YouTube, WhatsApp follow-up), not a hope that reel viewers will watch it | to try |
 
 ## 6. Sales conversations (showroom, calls)
 | Skill | Source | Maxsen version | Status |
@@ -215,6 +222,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Reality is the moat: as AI content spreads, real proof matters more | [AH] 🟡 | Every AI reel labelled and paired with real proof (install clip, real hand at a switch); cut "not X, it's Y" caption lines | to try |
 | Quality and kept promises are the brand; without a brand, copies undercut on price | [AH] 🟡 | Show Maxsen's own part truthfully: the owner checking the batch at the source. Never imply Maxsen owns the factory; never name or attack lookalikes | to try |
 | Talk to the audience; turn repeated questions into content | [JY] ✅ | Reply to every comment and DM; repeated questions → myth-busting posts | to try |
+| The profile says in one line who you are and why listen; "show what no one else can show"; "the action creates the proof" | [AH] ✅ | Rewrite the @maxsen.sg bio as one plain line + WhatsApp +65 8761 6101 · maxsen.sg; pin the 3 best story reels once made. Facts only as the owner confirms | needs owner |
 
 ---
 
@@ -244,3 +252,5 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 23. **Tradeable terms:** if a client pushes on price, which terms may the team trade instead (install date, payment schedule, scope)?
 24. **Two targets, not one?** Should Maxsen track WhatsApp enquiries per reel beside the 100k follower goal (Hormozi: views and followers that can't buy don't count the same)?
 25. **Collab partners:** which interior designers, home creators or past clients would you ask first for a collab post, and is anything offered in return (disclosed)?
+26. **Bio and pinned reels:** may we rewrite the Instagram bio as one plain line (who it is for, why follow) and pin the three best story reels? What one line would you use?
+27. **What Maxsen stands against, and one honest flaw:** which words (no names), and is there a real mistake from the three years of Lusano you would tell on camera?
