@@ -1000,3 +1000,99 @@ author's idea, not his. "Fixing 6 Service Businesses" (Mar 2026) repeated logged
      who (Maxsen, Singapore switches and lighting) and what's happening, in the first seconds or on screen. Don't
      count on reel viewers watching the long "making of" video; give the long one its own job (website, YouTube,
      WhatsApp follow-up to people already interested).
+
+---
+
+## 2026-12-19 16:07 UTC (2026-12-20 00:07 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (auto-generated captions on Rosetta and Sozai, quoted; caption errors possible):** "How I Put Out So
+Much Content Despite Being Part-Time" (20 Dec 2021); "1.2M Followers in 6 Months… My Content Marketing Strategy
+REVEALED" (2 Aug 2022); "My Actual Social Media Strategy For 2027 - The Algorithm" (date not shown on the page);
+"Alex Hormozi's 27 Minutes of Life-Changing Advice" (compilation, date not shown). **Topic slots (reported):** finding
+the one constraint (Ep 1022, 17 Dec 2026); the "bouquet" theory of a brand (Ep 974, 28 May 2026). **Dry:** getting
+back to posting after a gap (no Hormozi source; only general "never miss twice" articles by others) and turning
+followers into leads through Stories and DMs (no Hormozi source; only DM-tool vendors' guides). Ep 955 "Consistency Is
+The Key" (Oct 2025, Shortform preview) repeated logged points (volume, live, SPCL, small audiences can earn well).
+Ep 868/900 "Sales Slump" transcript would not load; the summaries were about sales calls, not posting.
+
+1. **Catch it while it's fresh, make several at once, and only talk about what you care about** *(confirmed: his own
+   words, "Part-Time" video)*
+   "You just got to like catch it when you get it. You got to go like make like six videos" (00:02:47); "do it when
+   it's fresh and do it when you feel emotions"; "Don't talk about anything you don't want to talk about" (00:03:37);
+   "If the source of your content is other people's content, don't make it" (00:08:08); "doing the content is a long
+   play. It's a super super long play."
+   - Source: [Rosetta: How I Put Out So Much Content Despite Being Part-Time](https://rosetta.to/u/alexhormozi/how-i-put-out-so-much-content-despite-being-part-time)
+   - **Maxsen:** for a busy owner, the trick isn't a fixed hour; it's filming the moment it happens and filming more
+     than one take of it. In China: when something surprises or annoys you on the line, film 3–6 short takes right
+     then (say it to camera, then the close-up, then the hands), not later from memory. Skip topics the owner doesn't
+     care about, even if they trend; the raw material is Maxsen's own work, never re-reacting to other brands' posts.
+
+2. **The five phases of content, and how long it really takes** *(confirmed: his own words, "1.2M Followers in 6
+   Months"; figures are his)*
+   "phase one is you make something and you post it"; "Number two is that you post something consistently"; phase 3
+   "You post reliably, and you do it on all platforms"; phase 4 raises each platform to its most a day ("The short
+   form platforms can take sometimes five, 10 posts a day"); phase 5 "you go from creating for all of those to
+   capturing and creating". "The difference between phase 1 and two and phase three four five is the objective":
+   1–2 are for nurture and testing, 3–5 for new customers. Reaching phase 4 "takes probably six months"; it was
+   "about 18 months before we really started seeing any kind of deal flow or growth across the platforms".
+   - Source: [Rosetta: 1.2M Followers in 6 Months… My Content Marketing Strategy REVEALED](https://rosetta.to/u/alexhormozi/1-2m-followers-in-6-months-my-content-marketing-strategy-revealed)
+   - **Maxsen:** an honest map of where we are: Maxsen is between phase 1 and 2 (2 reels in 11 days, then a 6-day
+     gap). The growth plan's "1 reel a day" is phase 2–3. Phase 2 has to hold first: a fixed weekly filming slot and
+     posting day that survive travel. Phase 5 is the China trip done right: capture once, cut many reels. His timing
+     figures also support the honest note in the growth plan that 100k by 31 Mar is a stretch.
+
+3. **Run content through "the algorithm": question, delete, simplify, accelerate, then automate; "the truth converts"**
+   *(confirmed: his own words, "Social Media Strategy For 2027 - The Algorithm")*
+   Elon Musk's five steps applied to making content: "the first step is question the requirements" ("How do you know
+   that? So what?"); "we should delete so much that we have to add stuff back later"; "Three is simplify ... What do we
+   get the most for the least?"; accelerate by increasing "communication cycles" (check-ins at the end of the day, not
+   the week); "the only thing that is more efficient than automation is elimination." His aim: "qualium, which is how
+   do we create quality volume". And: "This is the year of the trust economy"; "we're in the show-me times, not the
+   tell-me times"; "The truth sells the most. The truth converts." On AI: "Though I am using AI, are we getting more
+   views?"
+   - Source: [Sozai: My Actual Social Media Strategy For 2027 - The Algorithm](https://sozai.app/transcript/social-media-strategy-2027-algorithm/)
+   - **Maxsen:** apply it to our reel process before adding anything: question every step that stops a reel going
+     out (does the owner need to approve each caption word? does every reel need music, a logo end card, a perfect
+     grade?), delete what doesn't change sends or follows, and shorten the loop: Claude cuts the same day, owner says
+     yes/no the same evening (daily, not weekly). "Show-me times" backs real footage over AI: an AI clip stays
+     labelled and must earn its place in views or enquiries, or it goes.
+
+4. **Discipline is not waiting to feel like it; the urge to quit is the broken streak** *(confirmed: his own words,
+   "27 Minutes of Life-Changing Advice")*
+   "you can do the thing even though you don't feel good about it" (~05:02); discipline "is when you don't even
+   consider how you feel" (~05:14); "if there's one muscle that you can flex, it's learning to do the same thing over
+   and over again" (~12:16); "do the boring work ... Because boring is what makes you rich" (~12:22); "It's rarely the
+   information or the intensity that makes things hard. It's the sticking with it that makes it hard. And so the
+   desire that we have to quit is simply breaking the consistency" (~22:27); "the life that I'm living today is a
+   result of the work that I did 6 and 12 months ago" (~25:50); "waiting to begin, never got anyone anywhere" (~27:35).
+   - Source: [Sozai: Alex Hormozi's 27 Minutes of Life-Changing Advice](https://sozai.app/transcript/alex-hormozis-27-minutes-of-life-changing-advice-transcript/)
+   - **Maxsen:** the 6-day gap isn't a content problem, it's a broken streak, and the fix is to restart small, not
+     to plan a big comeback: post one already-passed reel tomorrow ("This switch took three years", 19/20), then
+     one a day from the buffer. Don't try to "make up" for missed days with several posts at once (the plan already
+     bans near-duplicates the same day). Results in March come from the work done now.
+
+5. **Find the one constraint before changing anything; switching strategies resets what you've learned**
+   *(reported: Shortform preview of Ep 1022, "Growing a Business Isn't Hard, It's Just Misunderstood", 17 Dec 2026)*
+   His "Mosi-6" areas (the preview names metrics, market, model, money and manpower; the sixth is cut off). He says
+   66% of owners work on the wrong problem; the real constraint is often two or three layers under the symptom; fix
+   one thing and measure it, not several at once; each change costs about 20% productivity, so it "must be worth the
+   squeeze"; "switching strategies resets expertise, while repeating proven activities compounds results"; if
+   leads are many but few close, it's a sales problem, not the market.
+   - Source: [Shortform: Ep 1022](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-12-17-episode-summary-growing-a-business-isn-t-hard-it-s-just-misunderstood-ep-1022)
+   - **Maxsen:** today's constraint for the 100k goal is plain from the numbers: reels going out (0 in 6 days). Better
+     hooks, a new bio or collabs can't help a reel that isn't posted. So for the next two weeks the plan changes one
+     thing only: one reel out a day. Keep the format and series we have (Making Lusano, site Q&A) rather than
+     switching approach again; judge them after 14 posts, not after 2.
+
+6. **A brand is a bouquet: pair the same few qualities every time; one bad flower spoils it** *(reported: Shortform
+   preview of Ep 974, "The Bouquet Theory of Building a Brand From Zero", 28 May 2026)*
+   Each product, value or experience is a flower; the brand is the arrangement made by pairing them again and again
+   with what your ideal customer wants. Random pairings make a brand hard to read; start narrow, then widen into
+   neighbouring topics. Measure reach (how many know you), influence (does it change what they do) and direction
+   (toward what you want). One bad experience can outweigh many good ones; the fix is many new good pairings, not
+   erasing it. Premium prices hold only when the product keeps the promise; growth brings some pushback from old
+   fans ("red bucket") that should be outnumbered by new ones ("green bucket").
+   - Source: [Shortform: Ep 974](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-05-28-episode-summary-the-bouquet-theory-of-building-a-brand-from-zero-ep-974)
+   - **Maxsen:** the guard against chasing 100k with off-brand trends. Every reel pairs Maxsen with the same few
+     flowers (crafted switches, real Singapore homes, "one press", "plan before carpentry"); a trend is used only if it
+     carries one of them. Before posting, ask: would a viewer who only saw this reel know what Maxsen is? Every install
+     is a flower too, which is why Visit 4 and the handover matter as much as the reels.

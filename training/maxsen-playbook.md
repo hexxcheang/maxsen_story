@@ -156,6 +156,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Make the action the goal ("the goal of the winner is to commit to the activities"); one friend posted daily 6 months before one video took off | [AH] ✅ | Daily scorecard in the nightly report: reel out (y/n), clips filmed this week (of 5), comments answered, collab asks this month, beside the follower count | to try |
 | "The content is the targeting"; "live interactive"; set accurate expectations of the market size; SPCL (status, power = say then show it happened, credibility, likeness) | [AH] ✅ (SPCL 🟡) | Power reels: "we said the wiring would land here; did it?" (landed home Q&A). One factory Live only with the supplier's written OK. Keep reels about homes and switches so the right people get them | to try / needs owner |
 | Shorts viewers want more shorts | [AH] 🟡 | The long "making of Lusano" gets its own job (website, YouTube, WhatsApp follow-up), not a hope that reel viewers will watch it | to try |
+| Five phases of content: post once → post consistently → reliably on all platforms → as much as each platform takes → capture and create. Phases 1–2 are for nurture and testing; ~6 months to phase 4, ~18 months before deal flow (his figures) | [AH] ✅ | Maxsen is between phase 1 and 2. Phase 2 first: a fixed weekly filming slot and posting day that survive travel. The China trip is phase 5 done right: capture once, cut many reels | to try |
+| A brand is a bouquet: pair the same few qualities every time; random pairings blur it; one bad flower spoils it; measure reach, influence and direction | [AH] 🟡 (Ep 974) | Every reel carries one of the same flowers (crafted switches, real Singapore homes, "one press", "plan before carpentry"); a trend only if it carries one. Test: would someone who saw only this reel know what Maxsen is? | to try |
 
 ## 6. Sales conversations (showroom, calls)
 | Skill | Source | Maxsen version | Status |
@@ -193,6 +195,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Consistency beats perfection; he started not well-spoken on a broken phone | [JY] ✅ | Practice ladder in `storytelling-plan.md`; one take a day | to try |
 | Rule of 100: high daily volume for ~100 days builds the skill | [AH] ✅ (details 🟡) | Daily minutes on content + replying to everyone who engaged [amount: owner's choice], for 100 days | needs owner |
 | Never miss a day (5 years straight) | [JY] ✅ | Realistic version: never miss a scheduled post day | to try |
+| Discipline is doing it without checking how you feel; "the desire that we have to quit is simply breaking the consistency"; "waiting to begin, never got anyone anywhere" | [AH] ✅ | After a gap, restart small the next day with one already-passed reel, then one a day from the buffer. No comeback post, no catching up with several reels at once | to try |
+| "Catch it when you get it ... make like six videos"; film when it's fresh and you feel it; don't talk about what you don't care about; never make content from other people's content | [AH] ✅ | On site or in China: when something surprises or annoys you, film 3–6 short takes right then (to camera, close-up, hands). Skip topics the owner doesn't care about even if they trend | to try |
 
 ## 8. Systems and production
 | Skill | Source | Maxsen version | Status |
@@ -210,6 +214,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Keep a buffer: his editors work to an output target and "a 2 video buffer" | [AH] 🟡 | At least two finished, scored reels scheduled before the China trip so posting doesn't stop; keep a two-reel buffer after | to try |
 | Your worst performer is your real standard; an empty seat beats a bad fit; automate only what brings or keeps customers | [AH] 🟡 | Customers judge Maxsen by its weakest install (Visit 4 holds the standard). Hire for fit, not to fill a seat. AI tools stay only where they lead to bookings; Gate 3 decides channel effort | to try |
 | Train with the 3Ds: Document (a checklist a newcomer can follow), Demonstrate (2–3 times), Duplicate (they do it while you watch, 3+ times at your minimum standard) | [AH] 🟡 | One-page checklist per visit, Visit 4 first; test it by having a team member run a visit from it alone. Shot list + Gate 1 scorecard are the checklist for whoever films or edits while the owner is away. Who and when: owner | to try |
+| Run the reel process through "the algorithm": question each step, delete, simplify, speed up the check-ins, automate last ("the only thing more efficient than automation is elimination"); "the truth converts" | [AH] ✅ | List every step between filming and posting; drop what doesn't change sends or follows (logo end card, extra grading, word-by-word caption approval if the owner agrees). Same-day cut, same-evening yes/no. AI clips stay labelled and must earn their place | to try / needs owner |
+| Find the one constraint before changing anything; 66% of owners fix the wrong problem; change one thing and measure; switching strategies resets what you've learned | [AH] 🟡 (Ep 1022) | The constraint now is reels going out (0 in 6 days). For two weeks change one thing only: one reel out a day, in the series we already have; judge after 14 posts, not 2 | to try |
 
 ## 9. Proof and trust
 | Skill | Source | Maxsen version | Status |
@@ -254,3 +260,4 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 25. **Collab partners:** which interior designers, home creators or past clients would you ask first for a collab post, and is anything offered in return (disclosed)?
 26. **Bio and pinned reels:** may we rewrite the Instagram bio as one plain line (who it is for, why follow) and pin the three best story reels? What one line would you use?
 27. **What Maxsen stands against, and one honest flaw:** which words (no names), and is there a real mistake from the three years of Lusano you would tell on camera?
+28. **A lighter approval step:** may Claude post a reel that has passed Gate 1 after a same-evening yes/no on the cut, without word-by-word caption approval? And which fixed weekly slot is for filming, even while travelling?
