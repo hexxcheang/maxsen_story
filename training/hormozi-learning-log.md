@@ -1096,3 +1096,112 @@ Ep 868/900 "Sales Slump" transcript would not load; the summaries were about sal
      flowers (crafted switches, real Singapore homes, "one press", "plan before carpentry"); a trend is used only if it
      carries one of them. Before posting, ask: would a viewer who only saw this reel know what Maxsen is? Every install
      is a flower too, which is why Visit 4 and the handover matter as much as the reels.
+
+## 2026-12-20 16:10 UTC (2026-12-21 00:10 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (auto-generated captions on Rosetta and Sozai, quoted; caption errors possible):** "If I Wanted To
+Grow An Audience In 2026, I'd Do This" (14 Mar 2026, full transcript this time; the Summify summary was logged 17 Dec);
+"Watch This To Get Ahead In 2026" (30 Nov 2025); "Why People Don't Listen To You" (4 Mar 2026) with "My Actual Personal
+Brand Strategy In 2027" (date not shown); "If I Started A Personal Brand In 2026, I'd Do This" (Dolly Parton video,
+date not shown). **Topic slots (reported):** Ep 885 "Why My Books Go Viral" (14 May 2025); Ep 958 "Your Best Leverage
+Is Knowing Your Customer" (15 Oct 2025); Ep 747/728 "Got Business Problems? Just Talk to Your Customers" (9 Aug 2024).
+**Dry:** owning the audience through an email / broadcast list (Ep 784 still has no transcript online; podscripts
+returned 503); editing pace for retention (no Hormozi source, only editing-tool vendors, and they contradict his own
+"language over production" finding below); small niche accounts that earn (Ep 702 transcript would not load; the
+"small following can earn" point is already logged, 18 Dec). Read but not logged as new: "4 Ways To Know Who To Trust"
+(10 Jun 2026: trust = "I make myself punishable by them"; useful background, no new Maxsen action beyond rules we keep),
+"The Power of Branding" (11 Mar 2026, a short clip; repeats branding vs direct response), "We Only Get Customers Half
+Of The Year" (5 Mar 2026; its advice is paid ads and one constraint, both covered or out of scope), Ep 964 (local
+dominance, already logged 29 Nov), Ep 958 "How to Grow Your Brand" (Apr 2026; the bouquet again), Ep 993 and Ep 1013
+(no content or audience material).
+
+1. **Language beats production: the message carries the reel, not the effects** *(confirmed: his own words, "Grow An
+   Audience In 2026")*
+   From his team's 30-day short-form review: "nine out of 12, 75% of the best videos we had emphasized language,
+   emphasized the actual message more than the production"; the weakest leaned on effects. Instead of decoration, show
+   the thing: "So instead of having flames behind me, it's what does this look like on a chart?" On series openings:
+   "For those of you who don't know the Simpsons, every one of the introductions actually changes" (a familiar opening
+   with one new detail each time). On reposting last year's best: "Just post it again and then let me know how it does."
+   - Source: [Rosetta: If I Wanted To Grow An Audience In 2026, I'd Do This](https://rosetta.to/u/alexhormozi/if-i-wanted-to-grow-an-audience-in-2026-i-d-do-this)
+   - **Maxsen:** spend the edit time on the words, not on grading, transitions or music swaps: one clear spoken or
+     on-screen line per beat, said plainly. Replace decoration with the real thing that explains it (the switch box
+     opened, the laminate sample held next to the cabinet, the wiring plan on paper against the finished wall). For
+     Making Lusano, keep the same first-second opening each episode (same frame, same words) and change one detail, so
+     followers spot it and strangers still know where they are. Reposting a past reel is now confirmed in his words; we
+     still never post a near-copy the same day.
+
+2. **Give away all the information, sell the implementation; 99% will judge you by the free content** *(confirmed: his
+   own words, "Watch This To Get Ahead In 2026")*
+   "Give away all the information and then sell the implementation" (00:26:48); "99% of people are never going to buy
+   from you, but they will judge you based on the quality of your free content"; "Declarative knowledge is knowledge
+   about something. This is what you use to sell. ... Procedural knowledge is about how to do something. This is what
+   you sell." On timing: "the right offer at the wrong time is still the wrong offer"; "sell at the point of greatest
+   deprivation, not the point of greatest value" (00:24:33). On brand: "branding is building a history of positive
+   reinforcement with a large audience".
+   - Source: [Rosetta: Watch This To Get Ahead In 2026](https://rosetta.to/u/alexhormozi/watch-this-to-get-ahead-in-2026)
+   - **Maxsen:** teach the planning in full on Instagram (where switches go before carpentry, what a no-neutral box
+     means, why scenes are planned room by room); people still hire Maxsen to do it, because the doing (electricians,
+     five visits, the install) is what's sold. Free reels are how the 99% who never buy decide whether to send Maxsen to
+     the 1% who will. Timing: the moment of greatest need for a BTO owner is just before carpentry starts, so the
+     "plan before carpentry" reels and any WhatsApp ask aim at key collection, not after the home is finished.
+
+3. **Do epic stuff first, then talk about it; production isn't proof** *(confirmed: his own words, "Why People Don't
+   Listen To You" and "Personal Brand Strategy In 2027")*
+   "The most important part of a message is the messenger themselves"; "I'm a big advocate of do epic stuff first"
+   (00:00:06); people listened to his webcam videos because "I just so happened to have sold a company" (00:00:28);
+   creators "just forget the one most important thing, which is why should I listen to you?" (00:00:32). And: "no one
+   cares about your opinion until they know it's worth something" (00:55); "Show the work. Show the work." (02:26);
+   "people will pay with their attention for things that save the time they don't have to spend" (01:47).
+   - Sources: [Rosetta: Why People Don't Listen To You](https://rosetta.to/u/alexhormozi/why-people-don-t-listen-to-you),
+     [Sozai: My Actual Personal Brand Strategy In 2027](https://sozai.app/transcript/personal-brand-strategy-2027/)
+   - **Maxsen:** the China trip is the "epic stuff": the reel opens on the doing (the owner checking a batch on the
+     line, where the supplier allows filming), and the opinion comes after, if at all. No opinion reels about the smart
+     home industry before the work has been shown. Each reel saves the viewer time ("what took us three years, in 30
+     seconds"), only with facts the owner confirms.
+
+4. **Break the pattern; lean into what makes you different, but still be good at the core** *(confirmed: his own words,
+   "If I Started A Personal Brand In 2026")*
+   "There's a message and then there's the messenger" (00:15); most people "take the default option" (05:08); "you will
+   fit in, but you will never be exceptional" (05:28); "You have to break the pattern" (07:01); "the degree to which you
+   break the pattern, you'll garner general attention" (07:43); "you need to learn to fully lean into and embrace the
+   parts of you that make you different" (07:55); but "I don't want to end this with a be yourself takeaway" (10:57):
+   "It's about having the full package" (11:31).
+   - Source: [Sozai: If I Started A Personal Brand In 2026, I'd Do This](https://sozai.app/transcript/start-personal-brand-2026-dolly-parton/)
+   - **Maxsen:** the default for a premium switch brand is a polished, silent product shot, which is what our 34 reels
+     mostly were (62–100% skipped). The pattern break is the opposite: an NUS-trained engineer on a factory floor or
+     inside a switch box at 11pm, explaining in plain words. The owner picks which real traits to lean into; the core
+     (switches that look and work right) still has to be shown in every reel. Never a stunt that doesn't carry one of
+     Maxsen's brand "flowers".
+
+5. **Make content that keeps working: evergreen, useful, packaged plainly; ask when they already like it**
+   *(reported: Shortform summary of Ep 885, "Why My Books Go Viral", 14 May 2025)*
+   He treats books as "long-term assets", judged by whether they still sell after about two years; spread comes from
+   "word-of-mouth impact" through quality, not marketing; frameworks people can use at once; he avoids time-bound
+   references so the work stays relevant; "how to" titles keep doing well; title and cover must match the content; he
+   puts the review request in the middle of the book, where readers who got that far already like it.
+   - Source: [Shortform: Ep 885](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-05-14-episode-summary-why-my-books-go-viral-david-perrell-interview-ep-885)
+   - **Maxsen:** keep most reels evergreen (no "this week", "2026 sale" or festive lines in the reel itself; put dated
+     details in the caption) so the best ones can be reposted next year. Ask for the send at the payoff, right after
+     the press or the reveal, when the viewer already likes it, not at the very end after they've scrolled.
+
+6. **For a physical trade, script with the real objects; repeat the topics that already work; CTAs on every long
+   piece** *(reported: Shortform summary of Ep 958 (2025), "Your Best Leverage Is Knowing Your Customer", 15 Oct 2025)*
+   For a caller in a "very physical profession", he suggested props (tools, machines, models) to tell the story
+   visually; better thumbnails and headlines to lift average views; leaning into topics that already performed to
+   attract higher-paying clients; the caller's added fifth CTA reportedly raised lead generation 20–25% (the caller's
+   figure, in the summary).
+   - Source: [Shortform: Ep 958 (2025)](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-10-15-episode-summary-your-best-leverage-is-knowing-your-customer-ep-958)
+   - **Maxsen:** wiring and switches are a physical trade: script each explainer around an object in hand (an opened
+     switch box, a no-neutral back box, a laminate sample, a wiring plan), never a talking head alone. The 20–25% figure
+     is the caller's, not Maxsen's; for us, test one extra plain WhatsApp line in the caption of the long "making of"
+     video, and count enquiries.
+
+7. **One conversation can turn a customer into a super fan; super fans tell you what to make** *(reported: summaries
+   of Ep 747/728, "Got Business Problems? Just Talk to Your Customers", 9 Aug 2024)*
+   He backs Paul Graham's point that most business problems are answered by talking to customers; he doesn't
+   understand founders' reluctance, since those people already paid; a single call can move a customer from neutral to
+   super fan; super fans are the best source of ideas and the right group for product decisions.
+   - Sources: [Podscripts: Ep 728 (listing)](https://podscripts.co/podcasts/the-game-with-alex-hormozi/got-business-problems-just-talk-to-your-customers-ep-728),
+     [Global Player: Ep 747](https://globalplayer.com/podcasts/episodes/7DroGVE)
+   - **Maxsen:** a short call to three happy past clients (the owner chooses who): what they'd tell a friend, what
+     surprised them, may we film one press in their home. Their exact words become hooks; a yes becomes a collab post
+     (the growth plan's lever 4). Nothing they say is used without their OK.
