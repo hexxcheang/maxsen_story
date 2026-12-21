@@ -1205,3 +1205,117 @@ dominance, already logged 29 Nov), Ep 958 "How to Grow Your Brand" (Apr 2026; th
    - **Maxsen:** a short call to three happy past clients (the owner chooses who): what they'd tell a friend, what
      surprised them, may we film one press in their home. Their exact words become hooks; a yes becomes a collab post
      (the growth plan's lever 4). Nothing they say is used without their OK.
+
+## 2026-12-21 16:08 UTC (2026-12-22 00:08 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (auto-generated captions on Rosetta and Sozai, and a published interview transcript; quoted, caption
+errors possible):** "Giving Away Free Stuff Will Make You Rich" (19 Jul 2023, a chapter preview of $100M Leads);
+The Diary of a CEO interview (20 Jul 2026, Singju Post transcript); "14 Years of Marketing Advice in 35 Minutes" (date
+not shown); "$100M Worth of Marketing Knowledge in 32 Minutes | Scale or Fail" (date not shown). **Topic slots:** hooks
+matched to awareness level (Ep 812 summary, reported); lead magnet next steps and who gets free high-touch help (Ep 919
+summary, reported); working with creators and influencers, for the collab lever ("How to 10x Your Business Overnight
+with Influencers", 1 May 2024, his own words, so confirmed). **Dry:** long-form YouTube for a local service business
+(only repeats of "long-form converts", logged 16 Dec); "How to Make Content People Can Understand" (Recapio closed on
+1 Dec 2026 and the archive copy has no transcript); podscripts returned 503 for Ep 983, Ep 881 and Ep 669/688 (Matt
+Gray). Read but not logged as new: "Watch This If You Have a Service Business" (local dominance and trust, logged
+29 Nov; one new line kept in finding 4's note), "Reacting to My First Videos 10 Years Later" (raw old clips, no
+lessons), "What I Would Do To Go From $0 To $1M In 2026" (fragmentary; "one channel, one offer, one avatar" repeats
+the one-constraint entry), Ep 957 (mostly paywalled; "10 free customers" is an owner pricing call, not a content one).
+
+1. **The free thing must be better than other people's paid thing, and good enough to be passed on** *(confirmed: his
+   own words, "Giving Away Free Stuff Will Make You Rich")*
+   "The reason people buy is based on a prediction of future value" (00:00:22); "A lead magnet is a complete solution
+   to a narrowly defined problem" (00:01:27); "Your free stuff should be better than their paid stuff" (00:07:09); "If
+   a lead magnet is not good enough that people then tell other people about it, in my opinion you have failed"
+   (00:10:55); "make it easy for them to take the next step"; "if you know who you're trying to solve it for you will
+   name it differently".
+   - Source: [Rosetta: Giving Away Free Stuff Will Make You Rich](https://rosetta.to/u/alexhormozi/giving-away-free-stuff-will-make-you-rich)
+   - **Maxsen:** the test for the "plan before carpentry" reels and any switch-plan freebie is simple: would a BTO
+     owner forward it to their partner or their ID as it is? If not, it isn't finished. Every free piece shows what
+     working with Maxsen would feel like (that is the "prediction of future value"), and ends with one easy next step:
+     the WhatsApp line +65 8761 6101. No price or result claims unless the owner confirms them.
+
+2. **Channel attention, don't try to create it; clip the real moment; reality is the moat** *(confirmed: his own words,
+   The Diary of a CEO, 20 Jul 2026)*
+   "We don't want to create demand. We want to channel it"; "We're going to channel it and we're going to make our
+   option the nicest, most convenient option compared to alternatives." For people without results yet: "document the
+   proof of effort"; "that's real life with real stakes — clip the moment"; his example opening: "I took 22 calls today.
+   Let me tell you the best moment." On AI: "Reality is the moat"; "when reality is the moat, it means that your brand
+   is the moat"; "I'm focused on only doing things that only I can do." On patience: "you need to be consistent in
+   order to witness consistency." (The reality-is-the-moat point was logged as reported on 8 Dec; it's now confirmed.)
+   - Source: [Singju Post: Alex Hormozi on The Diary of a CEO, 20 Jul 2026](https://singjupost.com/transcript-of-alex-hormozi-interview-the-diary-of-a-ceo-jul-20-2026/)
+   - **Maxsen:** people in Singapore are already looking at switches, renovation and BTO keys; the reel doesn't have to
+     make them care about smart homes, only to make Maxsen the easiest good answer. For the China trip: film the whole
+     day where the supplier allows, then cut one clip a day that opens on the best real moment ("Day 2 at the factory.
+     The best moment was..."), told by the owner in one plain sentence. Only real moments; nothing staged as if it
+     happened.
+
+3. **Copy rules: call out who it's for, be specific, give a reason, admit the flaw** *(confirmed: his own words, "14
+   Years of Marketing Advice in 35 Minutes")*
+   "Look at the first three seconds, visually and verbally, what are they saying and what's happening in the
+   background" (03:05); "Proof will always outdo promise" (05:05); "competitors can copy your offer, but they cannot
+   copy your proof" (06:02); "Now, if you're the only triple black belt in your local area, say so" (05:40); "always
+   call out who you're looking for" (07:10), and saying who it's not for works even better; "you never advertise to
+   the masses. You advertise to one person" (08:54); "When you are specific, that is what creates compelling copy"
+   (10:46); "No one remembers the vague words" (11:45); "the word because is one of the most influential words in the
+   English language" (13:45); "every line of copy sells reading the next line of copy" (14:04); "a confused mind does
+   not buy" (14:34); damaging admissions "are so powerful because they're actually just rooted in truth" (16:13);
+   "fancy equals friction. Simple equals sales" (37:25).
+   - Source: [Sozai: 14 Years of Marketing Advice in 35 Minutes](https://sozai.app/transcript/14-years-of-marketing-advice-in-35-minutes-transcript/)
+   - **Maxsen:** first line of every reel and caption names one person ("Just collected your BTO keys?", "Choosing
+     switches before carpentry?"), never "homeowners" in general. One "because" in each ask ("Send this to your
+     partner, because the switch plan has to be fixed before carpentry starts"). Each line earns the next. One honest
+     admission per series, chosen by the owner (open question 27). An "only Maxsen" claim is used only if the owner
+     confirms it is true and checkable; we don't write one ourselves.
+
+4. **Make word of mouth easy: give clients a reason to tell a friend that makes them look good, and ask "who do you
+   want to bring?"** *(confirmed: his own words, "$100M Worth of Marketing Knowledge in 32 Minutes | Scale or Fail")*
+   Coaching a clinic that already had word of mouth: "what are you doing in order to lubricate or facilitate it?"
+   (04:27); "you want every referral to have a great reason to tell a friend" (04:55); "make it so that it's social
+   capital positive rather than neutral" (05:08); "at every touch point, we can ask them about it" (06:28); "whenever
+   they book it, ask what friend they want to bring" (06:56); "We're just saying who do you want to bring?" (11:09);
+   "So to me this looks like a warm process, not a cold process" (13:36). (In "Watch This If You Have a Service
+   Business" he adds that a local thought leader's "radius actually continues to expand", "because people will just be
+   more willing to travel to you".)
+   - Source: [Sozai: $100M Worth of Marketing Knowledge in 32 Minutes](https://sozai.app/transcript/100m-marketing-knowledge-32-minutes-scale-fail/),
+     [Sozai: Watch This If You Have a Service Business](https://sozai.app/transcript/watch-if-have-service-business/)
+   - **Maxsen:** when someone books a showroom visit on WhatsApp, the reply asks "Who would you like to bring? Your
+     partner, your ID, a friend who's also renovating?" (owner to approve the wording). It also helps with the
+     spouse objection (logged 11 Dec). For reels: the send line should make the sender look good ("Send this to the
+     friend who's collecting keys this year, before they fix their switches"), not feel like an ad. Any referral reward
+     is still the owner's decision (open decision 3).
+
+5. **Match the hook to how much the viewer already knows; make content wide and deep** *(reported: Shortform summary of
+   Ep 812, "Focus On Increasing Traffic", 25 Dec 2024; preview only)*
+   Unaware viewers respond to curiosity hooks; problem- or solution-aware viewers to the specific problem and its fix;
+   product-aware viewers to comparisons. Headlines must be accurate, never deceive. Narrow, provable superlatives build
+   authority; "wide" content for beginners and "deep" content for experts, compressing the best material to save time.
+   - Source: [Shortform: Ep 812](https://shortform.com/podcast/episode/the-game-w-alex-hormozi-2024-12-25-episode-summary-focus-on-increasing-traffic-ep-812)
+   - **Maxsen:** three hook types for three viewers. Unaware (most strangers): the crystal catching light, a curiosity
+     line. Problem-aware (BTO owners before carpentry): "Your switch box may not take a smart switch. Here's how to
+     check." Product-aware (comparing smart switches): side by side with a plain switch, never naming or knocking a
+     competitor. Each reel is tagged with which viewer it is for, so the weekly mix covers all three.
+
+6. **After the free thing, say what's next; keep free high-touch help for people ready to buy** *(reported: Shortform
+   summary of Ep 919, "This Lead Magnet Strategy Will Increase Your Sales Conversions", 7 Jul 2025; preview only)*
+   Three types (reveal a problem, a limited trial, one step of many: logged 29 Nov). New here: give clear next steps
+   ("If you liked the free thing, you will love this paid thing", the summary's wording); free audits only for likely
+   buyers with authority and an immediate need; split-test names and images.
+   - Source: [Shortform: Ep 919](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-07-07-episode-summary-this-lead-magnet-strategy-will-increase-your-sales-conversions-ep-919)
+   - **Maxsen:** the free teaching on Instagram is for everyone; a free switch-box or wiring check at home (if the owner
+     ever offers one) is only for people who have their keys and a renovation date, both decision-makers present.
+     Every free reel ends with the one next step (WhatsApp), not three.
+
+7. **Creators: pick by who buys from them, offer the better side of the deal, put their name first** *(confirmed: his
+   own words, "How to 10x Your Business Overnight with Influencers", 1 May 2024)*
+   "first you have to know who buys the sort of stuff you sell"; "You don't need a 100 influencers you just need one
+   super influencer" (00:27:44); "if you want to go after a middle-sized influencer they may want growth more than they
+   want money"; "it's more about the thought and the effort that someone can see"; "don't put your logo on it put
+   theirs on it"; "over preparation equals profit"; "if you have the product that you think that they should sell
+   bring it and show it to them"; "make your side look better than theirs so that they look like they're getting the
+   best side of the deal"; "share the super influencer stories and posts you will gain more Affinity from them".
+   - Source: [Rosetta: How to 10x Your Business Overnight with Influencers](https://rosetta.to/u/alexhormozi/how-to-10x-your-business-overnight-with-influencers)
+   - **Maxsen:** for the two collab posts a month, start with mid-sized Singapore home and interior creators whose
+     followers are renovating (owner chooses who). Bring a Lusano sample to them; pitch a collab where they look good
+     (their home, their story, their name first; Maxsen's part shown truthfully). Reshare their posts when they mention
+     Maxsen. Anything given in return is the owner's decision and is disclosed. His 1% click figure and "100 messages a
+     day" are his numbers, not ours.
