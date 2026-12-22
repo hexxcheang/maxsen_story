@@ -99,7 +99,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Type | Maxsen lead magnet | Leads to |
 |---|---|---|
 | Reveal a problem | "Is your switch box ready for smart switches?" (a quick checklist on neutral wires) | Visit 2 / Ark switches |
-| Sample / trial | See and touch 100+ laminates and 1,800 K light at the Tampines showroom | Lusano + Light Alchemist |
+| Sample / trial | See and touch 100+ laminates and 1,800 K light at our showroom | Lusano + Light Alchemist |
 | One step of many | "Your BTO switch and lighting plan, before carpentry" | The five visits |
 
 ## 4. Getting leads (channels)
