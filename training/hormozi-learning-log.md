@@ -1319,3 +1319,101 @@ the one-constraint entry), Ep 957 (mostly paywalled; "10 free customers" is an o
      (their home, their story, their name first; Maxsen's part shown truthfully). Reshare their posts when they mention
      Maxsen. Anything given in return is the owner's decision and is disclosed. His 1% click figure and "100 messages a
      day" are his numbers, not ours.
+
+## 2026-12-22 16:11 UTC (2026-12-23 00:11 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (auto-generated captions on Rosetta; quoted, caption errors possible):** "Building a brand, but it's
+on easy mode instead" (29 Jul 2024); "She Turned 5800 Followers Into $1 Million Per Year" (29 May 2024); "13 Years of
+Marketing Advice in 85 Mins" (31 May 2024); "This Idea Will Make Your Business Unstoppable" (24 May 2024). **Topic
+slots:** owning the audience (his own "Learn Email Marketing in 39 Minutes", 6 Nov 2024, so confirmed; this slot was
+dry on 18 and 20 Dec); giveaways as an attraction offer ($100M Money Models Part 3, Ep 940, third-party summary, so
+reported); which repeatable formats win on his channel (OutlierKit channel analysis, reported). **Dry:** the Mint Mobile
+breakdown (Ep 844): only summaries, and they are about paid ads, not organic followers; podscripts returned 503 again
+(Ep 844 and Money Models Part 4). Instagram Stories: no Hormozi source found, only general advice. Read but not new:
+"I Posted ONLY Business Content for 30 Days" (repeats "narrow beats wide" and "shorts viewers want more shorts", logged
+18 Dec); "How The Top 1% Actually Think About Trust" (about personal relationships, not customers).
+
+1. **A brand is an association, built by pairing the same things again and again** *(confirmed: his own words,
+   "Building a brand, but it's on easy mode instead", 29 Jul 2024)*
+   "A brand is an association between two things like that's what a brand is" (00:09:06); "if I wear a hat in every
+   video then people start to associate the hat with me"; "if I provide value eventually you can take the hat off and
+   people still associate the value with the hat"; "if you're trying to make content about a certain topic they will
+   associate you with that topic"; "Brands change Behavior at scale that's why they're so valuable" (00:10:56). Who you
+   stand beside rubs off too: "the audience will associate me with the other speakers and I often don't want to be
+   associated with the other speakers"; "I would not want to associate with a lot of different controversies so I don't
+   talk about them".
+   - Source: [Rosetta: Building a brand, but it's on easy mode instead](https://rosetta.to/u/alexhormozi/building-a-brand-but-it-s-on-easy-mode-instead)
+   - **Maxsen:** pick one "hat" and wear it in every reel: the same opening frame or sound with the crystal switch
+     catching light, so the useful part (switch planning, one-press scenes) gets tied to that look. Choose collab
+     partners and trends by what Maxsen would be associated with (premium Singapore homes, real craft), and skip the
+     rest. This is the "how" behind the bouquet entry (Ep 974, logged 19 Dec).
+
+2. **A small, specific audience can be a real business; answer their questions every day** *(confirmed: his own words,
+   "She Turned 5800 Followers Into $1 Million Per Year", 29 May 2024)*
+   About a dietitian with about 5,800 Instagram followers: "100% of her acquisition came from her organic Instagram with
+   just under 6,000 followers" (00:02:52). Her routine, as he tells it, is one post and one story a day answering
+   followers' questions: "they all have questions and so I just I just make my posts answering their questions". His
+   points: "there's a real person on the other side of this that is watching your clip that has five views" (00:04:33);
+   "very low views doesn't mean low Revenue"; "a specific problem being solved for a specific person is how you make big
+   money"; "the people who like you a lot are the ones who buy from you".
+   - Source: [Rosetta: She Turned 5800 Followers Into $1 Million Per Year](https://rosetta.to/u/alexhormozi/she-turned-5800-followers-into-1-million-per-year)
+   - **Maxsen:** a daily habit that needs no shoot: one Story a day answering one real question from WhatsApp or the
+     showroom (with the asker's name left out). It keeps today's 2,500 followers warm while the reels chase reach. Her
+     numbers are hers, not ours. This is also the case for decision 24: count enquiries beside followers.
+
+3. **Track the results first, so every claim can be a fact; report the weak results too** *(confirmed: his own words,
+   "13 Years of Marketing Advice in 85 Mins", 31 May 2024, Advice 7 "State Facts & Tell Truth")*
+   "most businesses don't track results and it's because if you don't track you don't care"; "once you start tracking it
+   you can start doing things to actually improve it"; tracking lets you "go from unsubstantiated claims to
+   substantiated claims"; he quotes the bottom 20% of his gyms as well as the average; "the fewer conditions you have
+   the more compelling it is". Same video, Advice 3: "after you've ridden [written] your headline you spent 80 cents of
+   your advertising dollar"; "I do 10 times the effort on the first 5 Seconds".
+   - Source: [Rosetta: 13 Years of Marketing Advice in 85 Mins](https://rosetta.to/u/alexhormozi/13-years-of-marketing-advice-in-85-mins)
+   - **Maxsen:** start a simple tally the owner keeps (homes finished per month, how many were "plan before carpentry"
+     jobs, enquiries per reel). After a few months these become true lines a reel can use, with no rounding up and no
+     claims until the owner confirms them. Nothing is posted from the tally without the owner's OK.
+
+4. **To impress wealthy clients, outwork them and let them see the preparation** *(confirmed: his own words, "This Idea
+   Will Make Your Business Unstoppable", 24 May 2024)*
+   "to impress poor people you outspend them to impress wealthy people you outwork them that's the difference"; "much
+   more difficult to impress a wealthy person because they know how the game works"; "the best bait for getting the
+   right people is the effort that they know you put in when they weren't looking"; "I'm not going to walk into a meeting
+   not knowing who I'm talking to"; "the idea that someone knows that you prepare literally separates you from so many
+   other people who just show up"; "You are not nervous you're underprepared" (00:23:29).
+   - Source: [Rosetta: This Idea Will Make Your Business Unstoppable](https://rosetta.to/u/alexhormozi/this-idea-will-make-your-business-unstoppable)
+   - **Maxsen:** for landed and condo clients, show the preparation before the visit: a short WhatsApp note or video
+     with their floor plan already marked up ("we looked at your plan before coming"), if the owner agrees. On
+     Instagram, the "effort when they weren't looking" is the China trip: the checking, not the finished product.
+
+5. **Own the audience: a list you can reach directly, sent to on a steady rhythm** *(confirmed: his own words, "Learn
+   Email Marketing in 39 Minutes", 6 Nov 2024)*
+   "when you make a post the algorithm decides who gets to see it"; with a list "you actually have the list and you send
+   it directly to them"; "if you haven't started yet start with once a month"; "the perfect Cadence seems to be around
+   three times a week"; "I don't really have promotional emails per se I'd rather just have every email be valuable";
+   "if you make it hard they might not unsubscribe but then they go dormant which is actually worse for you"; "how
+   amazing would it be if your email list itself brought other people in". He gives an email ROI range from outside
+   sources; that is his figure, not ours.
+   - Source: [Rosetta: Learn Email Marketing in 39 Minutes!](https://rosetta.to/u/alexhormozi/learn-email-marketing-in-39-minutes)
+   - **Maxsen:** followers are rented; the owned list for Maxsen is the people who have already WhatsApped
+     +65 8761 6101 or visited the showroom. If the owner agrees, a monthly broadcast to those who opted in: one useful
+     thing (a real home, one planning tip), easy to leave, and easy to forward to a friend who's renovating. Only people
+     who agreed to hear from Maxsen (Singapore's PDPA applies; the owner decides).
+
+6. **Giveaways as an attraction offer: one winner, a real offer for everyone else** *(reported: third-party summary of
+   $100M Money Models audiobook Part 3, Ep 940)*
+   As summarised: people enter for a chance at a grand prize, and entering is what makes them a lead; non-winners are
+   then offered real savings, so the giveaway still makes customers. The same episode covers "win your money back".
+   - Source: [Podcast Insider: Part 3, Attraction Offers, Ep 940](https://podcast-insider.on-forge.com/blog/the-game-with-alex-hormozi/part-3-attraction-offers-100m-money-models-audiobook-ep-940)
+   - **Maxsen:** only if the owner wants one and sets the prize, rules and the non-winner offer. The entry should be
+     something a real buyer does (send your floor plan on WhatsApp), not "follow and tag three friends", so it brings
+     renovating homeowners rather than prize hunters. Never paid or fake entries. Instagram's promotion rules and the
+     owner's terms would need to be on maxsen.sg first.
+
+7. **Repeatable formats: the "if I started over" videos win most; a deadline rescue works now and then** *(reported:
+   OutlierKit channel analysis, Dec 2026)*
+   The analysis finds his strongest breakouts are identity-based "if I started over" videos, not guest case studies;
+   "Building a Business for a Stranger / Scale or Fail" is a 12-video cluster, with one rescue-style breakout ("failing
+   theme park" in "90 days"). It warns these rescue formats need real resources and vetting.
+   - Source: [OutlierKit: Alex Hormozi channel](https://outlierkit.com/channel/alexhormozi)
+   - **Maxsen:** a repeatable first-person format the owner can do from experience: "If I were planning my own BTO's
+     switches again, here's what I'd do", one room per episode, same opening line each time. True only from the
+     owner's own experience, in their words.

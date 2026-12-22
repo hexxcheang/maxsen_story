@@ -126,6 +126,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | After the free thing, one clear next step; free high-touch help only for likely buyers with authority and a real need | [AH] 🟡 (Ep 919) | Instagram teaching is for everyone; any free home check (if the owner offers one) only for people with keys, a renovation date and both decision-makers | needs owner |
 | Make word of mouth easy: "social capital positive rather than neutral"; at booking, ask "who do you want to bring?" | [AH] ✅ | Showroom booking reply: "Who would you like to bring? Your partner, your ID, a friend who's also renovating?" (owner approves wording; decision 31). Send lines make the sender look good | needs owner |
 | Creators: pick by who buys from them; mid-sized creators "may want growth more than they want money"; "don't put your logo on it put theirs on it"; bring the product; give them the better side; reshare their posts | [AH] ✅ (own video, May 2024) | Collab lever: mid-sized Singapore home and interior creators whose followers are renovating (owner chooses). Bring a Lusano sample; their home and name first; anything given is the owner's call and disclosed | needs owner |
+| Own the audience: "when you make a post the algorithm decides who gets to see it"; a list you reach directly, "start with once a month", every send useful, easy to leave | [AH] ✅ (Learn Email Marketing, Nov 2024) | Monthly WhatsApp broadcast to people who opted in (past enquiries, showroom visitors): one real home or one planning tip, easy to leave, easy to forward to a friend renovating. PDPA applies (decision 33) | needs owner |
+| Giveaways: entering makes the lead; one winner, a real offer for everyone else | [AH] 🟡 (Money Models Ep 940 summary) | Only if the owner sets prize, rules and the non-winner offer; entry is a buyer's action (send your floor plan), not "follow and tag"; terms on maxsen.sg first; never paid or fake entries (decision 34) | needs owner |
 
 **ACA WhatsApp template (interior designer you've worked with):**
 > Hi [name], hope [the project / your week] is going well. *(Acknowledge)*
@@ -173,6 +175,9 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Evergreen beats dated: judge content by whether it still works in two years; "how to" packaging; ask at the moment they already like it | [AH] 🟡 (Ep 885) | No dated lines inside reels (dates go in the caption) so winners can be reposted. Put the send line at the payoff, straight after the press or reveal | to try |
 | Channel attention, don't create it; clip the real moment ("I took 22 calls today. Let me tell you the best moment."); "you need to be consistent in order to witness consistency" | [AH] ✅ (DOAC, 20 Jul 2026) | China trip: film the whole day where the supplier allows, then one clip a day that opens on the best real moment, told by the owner in one sentence. Reels make Maxsen the easiest good answer for people already looking at switches | to try |
 | Tag each reel by viewer: unaware → curiosity; problem-aware → the problem and its fix; product-aware → comparison. Wide content for beginners, deep for experts | [AH] 🟡 (Ep 812) | Crystal-in-light reels for strangers; "check your switch box before carpentry" for BTO owners; side by side with a plain switch (no competitor named) for people comparing. The weekly mix covers all three | to try |
+| A brand is an association: "if I wear a hat in every video then people start to associate the hat with me"; you're associated with who you stand beside | [AH] ✅ (29 Jul 2024) | One fixed "hat" in every reel (same opening frame or sound, e.g. the switch catching light), so the useful part gets tied to that look; pick collabs and trends by what Maxsen would be associated with | to try |
+| A small, specific audience can buy: "very low views doesn't mean low Revenue"; one post and one story a day answering followers' questions (his 5,800-follower example) | [AH] ✅ (29 May 2024) | One Story a day answering one real WhatsApp or showroom question (asker not named). Her numbers are hers, not Maxsen's | to try |
+| Repeatable first-person format: his "if I started over" videos win most; deadline rescues only now and then | [AH] 🟡 (OutlierKit) | "If I were planning my own BTO's switches again...", one room per episode, same opening line; only from the owner's real experience | to try |
 
 ## 6. Sales conversations (showroom, calls)
 | Skill | Source | Maxsen version | Status |
@@ -190,6 +195,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Educate while the quote is prepared | [AH] 🟡 | While a showroom quote is written up, the visitor watches a 1–2 min reel of real installs and the five visits | to try |
 | Offer add-ons when enthusiasm peaks | [AH] 🟡 | Mention add-on rooms when the client first sees their scenes come on, not after handover | to try |
 | Mistakes: own it at once, be more upset than they are; a refund is only an apology, so go past neutral; frontline staff get pre-approved ways to make it right; prevent a repeat | [AH] 🟡 | Same-day call from the owner or lead electrician, "that's on us", fix it, plus one thing they didn't ask for (what, and who may offer it on site: owner). Each case goes on the Visit 4 checklist. With the client's OK, a true "what went wrong and how we fixed it" post | needs owner |
+| "To impress wealthy people you outwork them"; "the idea that someone knows that you prepare literally separates you" | [AH] ✅ (24 May 2024) | Before a landed or condo visit, a short WhatsApp note or video showing their floor plan already marked up (decision 35) | needs owner |
 
 **Showroom conversation guide (CLOSER):**
 | Step | What to do at Maxsen |
@@ -246,6 +252,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Talk to the audience; turn repeated questions into content | [JY] ✅ | Reply to every comment and DM; repeated questions → myth-busting posts | to try |
 | The profile says in one line who you are and why listen; "show what no one else can show"; "the action creates the proof" | [AH] ✅ | Rewrite the @maxsen.sg bio as one plain line + WhatsApp +65 8761 6101 · maxsen.sg; pin the 3 best story reels once made. Facts only as the owner confirms | needs owner |
 | Damaging admissions build trust "because they're actually just rooted in truth"; "competitors can copy your offer, but they cannot copy your proof"; if you're the only one locally, say so | [AH] ✅ | One honest admission per series, chosen by the owner (decision 27). An "only Maxsen" line only if the owner confirms it is true and checkable (decision 30) | needs owner |
+| Track first, so claims become facts: "go from unsubstantiated claims to substantiated claims"; show the weak results too; "the fewer conditions you have the more compelling it is" | [AH] ✅ (13 Years of Marketing Advice, May 2024) | Owner keeps a simple monthly tally (homes finished, plan-before-carpentry jobs, enquiries per reel); nothing from it is posted without the owner's OK (decision 32) | needs owner |
 
 ---
 
@@ -281,3 +288,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 29. **Three past clients to call:** which three happy past clients may the owner call (what they'd tell a friend, what surprised them, may we film one press for a collab post)? (Hormozi: one conversation can turn a customer into a super fan.)
 30. **An "only Maxsen" claim:** is there one true, checkable thing only Maxsen can say in Singapore (Hormozi: "if you're the only triple black belt in your local area, say so")? We won't write one without your OK.
 31. **"Who would you like to bring?":** may the team add this line to every showroom booking reply on WhatsApp (partner, ID, a friend who's also renovating)?
+32. **A monthly tally:** may the team keep a simple count (homes finished per month, plan-before-carpentry jobs, enquiries per reel) so future reels can use true numbers you approve? (Hormozi: track first, then the claims are facts.)
+33. **An owned list:** may Maxsen send a monthly WhatsApp broadcast to people who opted in (past enquiries, showroom visitors)? Who is on it, and what may it say?
+34. **A giveaway?** Would you ever run one (prize, rules, an offer for non-winners, terms on maxsen.sg)? Entry would be a buyer's action, such as sending a floor plan.
+35. **Showing the preparation:** before landed or condo visits, may the team send a short note or video with the client's floor plan already marked up?
