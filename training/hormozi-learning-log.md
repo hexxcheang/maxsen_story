@@ -1417,3 +1417,83 @@ breakdown (Ep 844): only summaries, and they are about paid ads, not organic fol
    - **Maxsen:** a repeatable first-person format the owner can do from experience: "If I were planning my own BTO's
      switches again, here's what I'd do", one room per episode, same opening line each time. True only from the
      owner's own experience, in their words.
+
+## 2026-12-23 16:09 UTC (2026-12-24 00:09 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (auto-generated captions on Rosetta; quoted, caption errors possible):** "Alex Hormozi Answers Your
+Questions" (14 Mar 2026); "The Money Formula I Used To Actually Get Rich" (23 Feb 2026); "Fixing 6 Service Businesses
+in 45 Minutes (Live Q&A)" (20 Mar 2026); "4 Steps to Unf*** Your Business" (30 Jul 2024). **Topic slots:** the three
+levels of a personal brand (Ep 984, Shortform summary, so reported). **Dry:** premium promotions ($100M Lost Chapters
+ch. 4: Shortform returned 410; the free Podcast Insider part only repeats "sell to the rich", logged below in his own
+words); carousels vs reels (no Hormozi source, only platform studies, already in the playbook); "crowdsparking" (Pat
+Flynn's account of Hormozi using posts to test ideas: already logged 30 Nov and 18 Dec); referrals from wealthy clients
+(only summaries of $100M Leads Part 8 and the events episode, both logged). Read but not new: "I Helped 6 Business
+Owners Make More Money" (Sep 2023): "document you making it show people how much work you're putting into it" repeats
+"the effort they know you put in when they weren't looking" (logged 22 Dec); Ep 957 and Ep 982 (summaries only, about
+memberships and paid ads).
+
+1. **Demonstration is underused: "do it and record it and then post it"; don't sell the tool, sell the outcome**
+   *(confirmed: his own words, "Alex Hormozi Answers Your Questions", 14 Mar 2026; no timestamps on the page)*
+   "I think what is slept on so much in marketing is demonstration." To a caller with a security background who checks
+   homes for weaknesses: "Do it and record it and then post it" (post the assessments; the work itself is the
+   marketing). On a meat-box caller's ads: "we are not the cheapest meat. In fact, we're the most expensive you can
+   find, but that's because we're the best" (he is voicing the ad copy). On a service that leads with AI: saying that it's
+   AI "anchors your pricing lower"; clients buy the outcome. His team cuts long videos into several clip versions that
+   "run as trial reels or on YouTube shorts" before the best go wider.
+   - Source: [Rosetta: Alex Hormozi Answers Your Questions](https://rosetta.to/u/alexhormozi/alex-hormozi-answers-your-questions)
+   - **Maxsen:** the home-security caller is the closest thing to Maxsen in any logged video: a real wiring or switch-box
+     check, filmed and posted, is the marketing (the wiring-check Q&A, and tips 1 and 5 of "Steal these 5 smart home
+     tips"). The AI point backs our rule: real footage leads every product reel ("A jewel on your wall" is cut from our
+     own photos); any AI clip stays labelled and is never the selling shot. A "most expensive because we're the best"
+     line is his client's copy, not ours: Maxsen doesn't claim either without facts the owner confirms.
+
+2. **Sell where the money is; rich buyers want it fast, easy and guaranteed; say the price is high before you say it**
+   *(confirmed: his own words, "The Money Formula I Used To Actually Get Rich", 23 Feb 2026)*
+   "you're selling to people who don't have the money to give you"; "Sell to the rich, they pay better. It's not some
+   piffy statement. It's reality." (00:03:05); "If you want to make money, go where the money is." (00:03:44); "the rich
+   person wants three things they want it to be fast they want it to be easy and they want it to be guaranteed"; rich
+   buyers weigh price against return, poorer buyers against cost (00:29:47); "Hey, before I tell you the price, it's
+   super expensive." (00:31:09); "for every new tier is that you want to 5 to 10x your price and expect 20% of people to
+   take it" (00:08:56).
+   - Source: [Rosetta: The Money Formula I Used To Actually Get Rich](https://rosetta.to/u/alexhormozi/the-money-formula-i-used-to-actually-get-rich)
+   - **Maxsen:** for landed and condo reels and showroom talk, lead with "easy" and "done for you" (the five visits,
+     in-house electricians) rather than features; "fast" and "guaranteed" only if the owner confirms a real lead time or
+     guarantee (decisions 1 and 10). In the showroom, warning that Lusano costs more before saying the price is
+     the owner's call, in the owner's own words. His tier figures are his, not ours; no new
+     tier or price is suggested.
+
+3. **Local means trust is already there: dominate the market you're in, and a good name makes every channel work
+   harder** *(confirmed: his own words, "Fixing 6 Service Businesses in 45 Minutes (Live Q&A)", 20 Mar 2026; chapter
+   00:00–15:00)*
+   "For local, the good news is that it's easy to do because there's already so much trust locally"; "You can pretty
+   much just like one call close, two two conversation close anybody. Even at very high ticket numbers, which is one of
+   the benefits of local."; "The downside of local is that you've got a market that's this big."; "if you don't want to
+   expand markets, then you need to dominate the market you're in"; "if you have a good reputation, and good brand, then
+   the ads will actually help you more"; for the local chiropractor, "we're just going to increase the cadence on the
+   content that demonstrates thought leadership". (The "travel to you" line from a similar video was logged 21 Dec.)
+   - Source: [Rosetta: Fixing 6 Service Businesses in 45 Minutes (Live Q&A)](https://rosetta.to/u/alexhormozi/fixing-6-service-businesses-in-45-minutes-live-q-a)
+   - **Maxsen:** Singapore is a small market, so the follower goal is about depth in it: every reel is plainly for
+     people renovating here (BTO, condo, landed), with local cues (HDB switch boxes, concrete walls). The showroom visit
+     and one or two WhatsApp conversations are where premium sales close; reels only need to earn that visit.
+
+4. **"They find something that works and they stop doing it": keep doing what worked before adding new things**
+   *(confirmed: his own words, "4 Steps to Unf*** Your Business", 30 Jul 2024)*
+   His four levers are traffic, conversion, price and churn: "if it doesn't lad up to one of these four things why are
+   you doing it"; "why can we not just do more of what we're currently doing"; "they find something that works and they
+   stop doing it and then they get distracted by six other new things"; "The hardest part I found when improving
+   anything is to figure out what's actually wrong with it." (00:10:22).
+   - Source: [Rosetta: 4 Steps to Unf*** Your Business](https://rosetta.to/u/alexhormozi/4-steps-to-unf-your-business)
+   - **Maxsen:** the best reel of the last fortnight is still "POV: you're on vacation" (13 Dec: reach 101, 120 views,
+     7.7 s average watch, 67% skip) against "One plan, every room" (reach 48, 56 views, 4.5 s, 71.4% skip). Make the next
+     library reel another first-person POV moment before trying a new format, and read each reel's skip rate first to
+     find "what's actually wrong" (the opening, not the topic, so far).
+
+5. **Three levels of a personal brand: earned credibility, the right associations, then public goals and "belt
+   moments"** *(reported: Shortform summary of Ep 984, "3 Levels of Building a Personal Brand", 2 Jul 2026)*
+   As summarised: level 1 is real work first, posted as "Condensed Wisdom for Complex Experiences" (document the work,
+   then condense it); level 2 is pairing yourself with what the audience already likes (the association idea, logged
+   22 Dec); level 3 is defending a lead with public goals, visible deadlines, launches and progress updates ("belt
+   moments"). Repetition and a consistent visual style make the associations stick.
+   - Source: [Shortform: Ep 984](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-07-02-episode-summary-3-levels-of-building-a-personal-brand-ep-984)
+   - **Maxsen:** "Steal these 5 smart home tips" is level 1 done right: one afternoon of real checks condensed into 40
+     seconds. For level 3, the owner could name one public goal for 2027 (open question 17, the one new thing) and post
+     the progress, such as each step of the China trip, but only goals the owner sets and only true progress.
