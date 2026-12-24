@@ -1497,3 +1497,105 @@ memberships and paid ads).
    - **Maxsen:** "Steal these 5 smart home tips" is level 1 done right: one afternoon of real checks condensed into 40
      seconds. For level 3, the owner could name one public goal for 2027 (open question 17, the one new thing) and post
      the progress, such as each step of the China trip, but only goals the owner sets and only true progress.
+
+## 2026-12-24 16:08 UTC (2026-12-25 00:08 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (auto-generated captions on Rosetta; quoted, caption errors possible; Rosetta caps quotes, so some
+context is the page's paraphrase):** "Watch This If You Have An E-Commerce Business" (27 Mar 2026); "Building a
+$2,500,000 Business for a Stranger in 36 Minutes" (8 May 2026, an HVAC cleaning company); "Helping Strangers Build A
+$1,000,000+ Business [LIVE]" (19 Mar 2026, the solar and battery installer caller); "What Makes The Perfect Business
+(5 Things)" (2 May 2026). **Topic slots:** the year-end lessons episode (his own words in "26 Harsh Lessons I Learned in
+2025", 31 Dec 2025, so confirmed; the Shortform summary was logged 15 Dec); comments versus posts (Ep 764 Skool Q&A,
+third-party transcript, so reported). **Dry:** luxury / Veblen pricing (no Hormozi source; only general explainers. His
+one line on it, from the HVAC video, is logged below in his own words); before-and-after proof (only an "inspired by"
+WisdomAI article about dental clinics; "before-and-after at every job" is already in the playbook, section 9). Read but
+not new: "Should I Focus Or Try Something New?" (3 Mar 2026: a life question, regret minimisation, no Maxsen action);
+"I Need More Leads" (11 Mar 2026: billing by outcome for a B2B firm, five free calls; not for a follower plan); "If I
+Wanted to Make My First $100K in 2026" (4 Mar 2026: "if nobody knows about your stuff, they can't give you money",
+nothing beyond what's logged).
+
+1. **When the product can be copied, the brand is the difference; brands are built with "big aspirational moments",
+   and with partners who believe in it** *(confirmed: his own words, "Watch This If You Have An E-Commerce Business",
+   27 Mar 2026)*
+   "The skill set that you guys are deficient in is going to be brand and that's what you have to learn how to do"
+   (00:16:14); "and the brand is also completed with the product"; "if you don't have a defensible product, the only
+   thing that you have is the brand to differentiate you"; "This is not direct response ads. This is like kind of the
+   big aspirational moments, these brand moments"; "Why would Red Bull have a guy jump from out of space down?"; on
+   partners: "When I say affiliates, I mean influencers, not traditional direct response", not "affiliates that are just
+   mercenaries, but like people actually believe in it"; "build a brand that has a product that you really believe in".
+   He also warns that "one of the big mistakes that people who have organic audiences make" "is that you grow an
+   audience and then you sell a product."
+   - Source: [Rosetta: Watch This If You Have An E-Commerce Business](https://rosetta.to/u/alexhormozi/watch-this-if-you-have-an-e-commerce-business)
+   - **Maxsen:** switches look alike in a catalogue; what can't be copied is how Maxsen's look and its five visits come
+     together. Plan one "brand moment" reel a quarter that's made to be admired, not to sell: the crystal faceplates
+     catching evening light across a finished home, or the making of Lusano, with no price and no ask. For collabs, only
+     creators who genuinely like the product (they've seen and touched it), never paid-per-post mercenaries. Red Bull's
+     budget is his example, not a suggestion: a Maxsen brand moment is a real home and good light.
+
+2. **Repeating the same content "just looks cheap"; partners need a concrete thing to sell, because "Referrals everyone
+   promises, no one delivers"; nobody brags about money spent on what's hidden** *(confirmed: his own words, "Building a
+   $2,500,000 Business for a Stranger in 36 Minutes", 8 May 2026)*
+   "the same content over and over again, like, it just looks cheap" (on running near-identical ads); "Like, basically
+   just lead with the offer"; "The cheapest ways of testing new ads um is just like post them as organic and then see
+   how they do"; "Referrals everyone promises, no one delivers" (so give a partner a specific, lower-ticket item its own
+   customers can buy). On why raising the HVAC price won't make it more wanted: "No one's like bragging at their Rotary
+   Club about how much they spent on their H vac." Also: "Whenever I hear 80% or over 80% close rates, I usually know
+   that there's room in sale."
+   - Source: [Rosetta: Building a $2,500,000 Business for a Stranger in 36 Minutes](https://rosetta.to/u/alexhormozi/building-a-2-500-000-business-for-a-stranger-in-36-minutes)
+   - **Maxsen:** keep the "hat" (same opening frame, same send line) but never reuse the same footage and words twice in
+     a row; each reel needs a new home, room or moment. A switch, unlike HVAC, is on the wall where every guest sees
+     it, so film it where guests see it (entrance, living room) rather than as a bare product shot. For IDs and partners,
+     a referral ask needs one concrete thing they can offer their client (for example a showroom session for their
+     project), and any reward is the owner's call. His close-rate rule is his, not a Maxsen price suggestion.
+
+3. **Against a big competitor, a local installer wins on founder access and real speed: "You can have my cell phone.
+   I'm the founder."** *(confirmed: his own words, "Helping Strangers Build A $1,000,000+ Business [LIVE]", 19 Mar
+   2026)*
+   To a caller who sells and installs solar and battery storage: compete on personal attention, because a big
+   competitor's customers get a rotating account rep, not the owner: "You can have my cell phone. I'm the founder."
+   Speed as a second difference: "We can install anyone with under 60 days" (his example line for that caller). To a
+   new business with no track record: "And so proof above everything"; "Like I need testimonials, dude. I need proof."
+   To an agency: "They just don't believe you. It's too cheap."
+   - Source: [Rosetta: Helping Strangers Build A $1,000,000+ Business [LIVE]](https://rosetta.to/u/alexhormozi/helping-strangers-build-a-1-000-000-business-live)
+   - **Maxsen:** the solar installer is the closest caller to Maxsen yet (local, installed in the home, high ticket).
+     If it's true and the owner wants it, the owner can say on camera that clients deal with the same team from Visit 1
+     to handover (in-house electricians are already on maxsen.sg). A "you'll have my number" line only if the owner
+     says so. A lead-time line only with a real time the owner confirms (decision 4). His 60 days is his caller's, not
+     ours.
+
+4. **A brand makes a commodity unique, and "that premium converts a higher percentage of people at a higher price";
+   the best moat is "the things that you know how to do, but no one else can do"** *(confirmed: his own words, "What
+   Makes The Perfect Business (5 Things)", 2 May 2026)*
+   His five traits: sticky, expensive, expansion, low operational complexity, unique. "one of my favorite ways of
+   creating a moat is creating a brand"; "You can make anything that's a commodity unique by adding a brand to it";
+   Revlon versus a store's own label, possibly off "the exact same manufacturing belt": "that premium converts a higher
+   percentage of people at a higher price, and increases the stickiness"; "But, the best kind of moats are the things
+   that you know how to do, but no one else can do"; "If you didn't have the capital, then it would be recipes,
+   processes, patents."
+   - Source: [Rosetta: What Makes The Perfect Business (5 Things)](https://rosetta.to/u/alexhormozi/what-makes-the-perfect-business-5-things)
+   - **Maxsen:** the know-how is the moat to show: how the five visits are run (planning with the ID, the wiring check,
+     scenes tuned at handover). Reels that show that process build the brand that the price rests on. Never say Lusano
+     is the same as anything else, and never claim a patent or "only us" without the owner's confirmed facts
+     (decision 30).
+
+5. **His yearly lessons episode is his most-listened every year; "Clear beats clever"; "most buyers are single issue
+   buyers"** *(confirmed: his own words, "26 Harsh Lessons I Learned in 2025", 31 Dec 2025)*
+   "every year, I make one video like this"; "every year, it is my most listened to podcast that I have"; "Clear beats
+   clever in all things, right? You will need to repeat yourself until you die. No one cares. No one is listening."
+   (00:59:48); "I made 5,000 ads that pretty much said the same thing"; "The offer still matters more than everything";
+   "most buyers are single issue buyers"; "the highest risk adjusted move that you can make is that you do more of the
+   thing that already works"; "people will take you as serious as you take yourself". (The repeat-yourself line is
+   about the message; item 2 above is about reusing the same footage and wording.)
+   - Source: [Rosetta: 26 Harsh Lessons I Learned in 2025](https://rosetta.to/u/alexhormozi/26-harsh-lessons-i-learned-in-2025)
+   - **Maxsen:** the year-end recap reel (`scripts/2026-business-owner-recap.md`) is the one format he finds always
+     wins: post it in the last week of December, in the owner's true words, one lesson per beat. "Single issue buyers":
+     each reel answers one worry (no neutral wire, Wi-Fi through concrete, how it looks), not three.
+
+6. **A post depends on the algorithm; "comments oftentimes just go to the top of the feed"** *(reported: third-party
+   transcript of Ep 764, "Get 36X More Results", Skool Q&A, Oct 2024; said about posting inside a community, so it may
+   not carry over to Instagram)*
+   As transcribed: "If you create a post, it relies on the algorithm, which means your posts have to be great. Whereas
+   comments oftentimes just go to the top of the feed."
+   - Source: [Podscripts: Ep 764](https://podscripts.co/podcasts/the-game-with-alex-hormozi/get-36x-more-results-skool-qa-ep-764)
+   - **Maxsen:** a no-shoot habit for the days with no reel: the owner or team leaves a few genuinely useful comments
+     (a real switch-planning tip, never a pitch or a link) on Singapore renovation and interior posts, as @maxsen.sg.
+     Never bought engagement, never copy-paste comments.
