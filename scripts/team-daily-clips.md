@@ -63,9 +63,25 @@ phone. Client homes shouldn't stay on personal phones.
   who hasn't agreed to be filmed.
 - **Workers on camera:** only workers who are happy to appear. Anyone can say no.
 
-## How to send
-At the end of each day, send all the clips and the time-lapse to the team's filming folder or WhatsApp group (owner to confirm which), named
-`date_site-first-name_shot-number`, e.g. `0106_lim_4`. Use the client's first name or a nickname only, never the address.
+## How to send: Google Drive (owner, 25 Dec 2026)
+Upload to the shared **Maxsen Footage** folder in Google Drive, with the Google Drive app on the phone, on Wi-Fi at
+the end of the day.
+
+**Folders (classified by day, then site, then worker):**
+```
+Maxsen Footage/
+  2027-01/
+    2027-01-06/
+      lim-bto/            ← the site's nickname (never the address)
+        ahmad/            ← the worker's first name
+          0106_lim_ahmad_04.mp4
+          0106_lim_ahmad_08.mp4
+          0106_lim_ahmad_timelapse.mp4
+```
+**File names:** `date_site_worker_shot-number`. The shot number comes from the shot list above (04 = a key task,
+08 = the first press), so every clip is classified by its name. Add `_star` if it's a great moment.
+
+Once the files show as uploaded in Drive, delete them from the phone.
 
 ## What happens next
 Claude goes through the clips every evening and picks the best moments for:
