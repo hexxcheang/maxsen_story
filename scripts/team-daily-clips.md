@@ -19,6 +19,22 @@ checking today" in one sentence to camera.
 - **Steady light:** don't face a bright window.
 - **Landscape is wrong for reels**: always vertical.
 
+## Kit (owner, 25 Dec 2026)
+| Who | Kit |
+|---|---|
+| **Every worker** | Their own phone · a **clamp or flexible-leg phone stand** (grips a ladder, shelf or door frame; sites have few flat surfaces) · a **small power bank** with a short cable · a lens cloth |
+| **Project manager** | The same, plus a **wireless clip-on mic** (for the one-line "what I'm checking today" clips and client Q&As) |
+| **Filmer** | Phone gimbal, wireless mic, tripod (see `filmer-day-brief.md`) |
+
+**Phone settings for team clips:** vertical, **1080p at 30 fps** (not 4K). It is plenty for reels and uses much less
+battery, storage and data. Battery saver is fine; turn the screen brightness down while recording.
+
+**Battery:** 3 clips is only about a minute of recording a day, which uses little battery. What drains phones is
+uploading big files over mobile data, so **upload on Wi-Fi** (the showroom or at home) at the end of the day.
+
+**Personal phones and client footage:** after the clips are uploaded and confirmed received, delete them from the
+phone. Client homes shouldn't stay on personal phones.
+
 ## Safety and permission (always)
 - **Work comes first.** If filming gets in the way of doing the job safely, don't film. Never film in a way that
   distracts from live electrical work.
