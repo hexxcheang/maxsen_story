@@ -13,8 +13,8 @@ people across Singapore who are planning a home (BTO, resale HDB, condo, landed)
 
 | Day | Who | What |
 |---|---|---|
-| **Filming day A** (e.g. Tue) | Owner (plus whoever films) | Showroom: 4–6 reels in one session, from the ready scripts below. Each one 3 takes, 3 hooks |
-| **Filming day B** (e.g. Fri) | Owner | Sites and real moments (site visits, deliveries, factory clips): film the checks as they happen |
+| **Filming day A**, 9–5 | Our part-time filmer, with the owner for the parts the owner presents | Showroom: 6–8 reels from the ready scripts, each with 3 takes and 3 hooks, plus b-roll |
+| **Filming day B**, 9–5 | Our part-time filmer, at the owner's site visits | Sites and real moments: film the checks as they happen (with the client's OK), plus walk-throughs |
 | **Same evening** | Claude | Cut, caption, score, 3 hook versions of each, a Trial Reel plan |
 | **Every day** | Owner | One tap to approve, then post; reply to comments in the first hour; one Story |
 | **Every night** | Claude | Numbers from Metricool, what worked, the next day's reel |
@@ -68,7 +68,9 @@ followers. This is how one filming day can produce up to 3× the tests.
 
 ## What I need from you before 2 Jan
 1. **Which two days a week** are filming days, and roughly what times?
-2. **Who films?** Just you on a tripod, a team member, or a videographer?
+2. **Our filmer** (part-time, 2 days a week, 9–5; a Shopee and TikTok live streamer): his first name, his start
+   date, whether he appears on camera as a second presenter, and whether he may post to TikTok. His day plan and
+   brand rules are in `scripts/filmer-day-brief.md`.
 3. **A faster yes:** may I schedule a reel in Metricool once it scores 16+, and you reply "no" within 2 hours if you
    don't want it? (Today every reel waits for your yes.)
 4. **Do TikTok and YouTube followers count** toward the 100k, or only Instagram?
