@@ -42,6 +42,11 @@ Instagram counts toward the 100k unless the owner says the total across platform
 4. **2026 recap**: the founder's year, late December.
 5. **You asked**: one customer question per reel, made from comments.
 
+## January 2027: filming is the only focus (owner, 25 Dec 2026)
+The owner's plan for after New Year: film many videos as the sole focus, to reach the whole of Singapore. The working
+plan (2 batch filming days a week, a reel a day from 2 Jan, 3 hooks per reel) is in
+`scripts/january-2027-filming-plan.md`.
+
 ## Who does what
 | Owner | Claude |
 |---|---|
