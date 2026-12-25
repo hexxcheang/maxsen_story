@@ -1599,3 +1599,101 @@ nothing beyond what's logged).
    - **Maxsen:** a no-shoot habit for the days with no reel: the owner or team leaves a few genuinely useful comments
      (a real switch-planning tip, never a pitch or a link) on Singapore renovation and interior posts, as @maxsen.sg.
      Never bought engagement, never copy-paste comments.
+
+## 2026-12-25 16:05 UTC (2026-12-26 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (full transcripts on Podscripts, read directly; auto-transcribed, so small errors are possible):**
+$100M Leads audiobook Part 4, "Post Free Content" (19 Aug 2023, read by him); "Every Business Owner Should Watch This",
+Ep 1006 (8 Oct 2026, a dental practice); "How I Would Build a $10M Service Business", Ep 1004 (1 Oct 2026, a premium
+roofer); $100M Leads Part 8, "Customer Referrals". Parts 4 and 8 were first logged on 29 Nov from summaries; the
+points below are new to this log. **Topic slots:** launches (also his own words, $100M Leads Part 10); seasonal
+campaigns and residents' events (Ep 971, Shortform summary, reported); proof beside the ask, and capacity (Ep 1008,
+Shortform preview, reported). **Dry:** handling haters and negative comments (Ep 717 and Ep 371: only show notes were
+readable, no transcript); customer-made content and carousels were tried in the same slot and gave no Hormozi source.
+**Upgrade:** "Branding vs Direct Response", Ep 505, was logged on 30 Nov with details reported; now read in full, so
+confirmed: branding is "reinforcing stories versus asking for actions"; "give people the words to describe your brand
+that are true"; aim for "the one or two words that someone will associate with your brand". Read but not new: Ep 993
+"3 Stages of Building a Personal Brand" (the Podscripts page under that title is about choosing one yearly priority;
+close to "one new initiative a year", logged 14 Dec). Seen but nothing for Maxsen: Ep 1012 (partner equity, salon
+memberships) and Ep 1016 (choosing a business type), Shortform previews; Ep 1023 (24 Dec 2026, elite teams) repeats
+"your worst performer is your real standard".
+
+1. **Headlines borrow from the news: use at least two of seven parts; "How I", not "How to"; be king of a puddle; one
+   ask at a time** *(confirmed: his own words, $100M Leads Part 4)*
+   Seven parts: recency, relevancy, celebrity, proximity, conflict, unusual, ongoing. "Try and include at least two in
+   your headline"; proximity: "Make it as close to home as possible"; ongoing: "Stories still in progress are dynamic".
+   (13:00–15:01) "switch how to to how I"; "When you talk about experience, no one can question you" (36:16). For a small
+   local business, "narrow your topics to what you do and the place you do it ... you can become king of that puddle"
+   (37:29). "Only one call to action at a time ... instead of doing them all, they'll do none" (34:05). "We need to be
+   reminded more than we need to be taught" (36:59). "Avoid prescheduling posts": his manually posted ones do better,
+   and he believes "in someone pressing the submit button" (his theory). Measure audience size and growth rate monthly.
+   - Source: [Podscripts: Part 4, Post Free Content](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-4-post-free-content-100m-leads-book)
+   - **Maxsen:** each first line carries two parts, usually proximity plus one more: "Resale HDB, no neutral wire"
+     (close to home + relevant), "Before your walls close, part 2" (relevant + ongoing). The owner speaks as "How I plan
+     switches before carpentry", from real experience. The last three reel captions each carry three contacts (maxsen.sg,
+     WhatsApp and email): try one ask on the next reel.
+
+2. **Engineer the reveal into the job, then post it three ways** *(confirmed: his own words, Ep 1006, about 21:30–22:58)*
+   To the dental practice: "reengineer the process. I'm sure there's these reaction moments"; "you want to basically
+   capture the reveal moment"; the before shot "needs to get integrated in the process". "Every single before and after
+   that you have at your clinic should get posted, but you can have multiple versions": a story version, a carousel
+   version, and a case study where the expert reviews the case ("this was an interesting case for X, Y, and Z"), then
+   turns to viewers with the same problem. He also says to edify whoever takes over: the lead is "the architect or the
+   artist", and introduces the next person by video.
+   - Source: [Podscripts: Ep 1006](https://podscripts.co/podcasts/the-game-with-alex-hormozi/every-business-owner-should-watch-this-ep-1006)
+   - **Maxsen:** make the first press at Visit 5 a planned moment: room dark, camera already running from the same angle as
+     the "before", client presses "Evening" (only with their OK). One job then gives a story reel, a before-and-after
+     carousel and a case study ("why this room needed..."). This matches shots 2, 8, 9 and the star shot in
+     `scripts/team-daily-clips.md`. The owner can introduce the electrician on camera the same way.
+
+3. **Proof from people like them, nearby; then old way against new way** *(confirmed: his own words, Ep 1004, 1 Oct 2026,
+   a "premium and luxury" roofing contractor)*
+   For the video shown before the sale: "let me just give you some proof of" customers who "are all around this area, have
+   houses as big or bigger than yours, so you can feel like I work with people of your caliber". Then "Old Way New Way",
+   then each common objection: what they think, what's right, "and here's proof". He calls it "a belief breaking
+   mechanism over and over again". Also: at the end of a job, "you're going to get your review and you're going to get
+   your reel". (05:55–07:14, 09:50)
+   - Source: [Podscripts: Ep 1004](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-i-would-build-a-10m-service-business-if-i-had-to-start-over-ep-1004)
+   - **Maxsen:** say what kind of home it is in the first line (landed, condo, resale HDB), so owners of the same kind see
+     themselves; never the address or a name without permission. A "how it's usually done / how we do it" reel works on
+     switch planning (after carpentry against before it), naming no competitor. Handover asks for two things: a review,
+     and one clip if the client agrees. His paid-review discount in the same episode isn't for us.
+
+4. **The first 48 hours set the impression; updates are wins; promise a little less and beat it** *(confirmed: his own
+   words, $100M Leads Part 8)*
+   "Customers form their lasting impression of a business within 48 hours after they buy"; "Updates are wins"; "regular
+   updates, progress or not, is better than leaving your customers hanging"; "you can deliver early, but never late", so
+   he adds 50% to his timeline. "The best advertising is a happy customer." His test question: "why are my customers too
+   embarrassed to tell everyone they know about my product?" Ask "Not if, but who." (12:54–21:33, 28:14)
+   - Source: [Podscripts: Part 8, Customer Referrals](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-8-customer-referrals-100m-leads-book)
+   - **Maxsen:** after a client confirms, send a WhatsApp within two days: what happens at each of the five visits, and the
+     next date. Then one photo or short clip from the team's daily clips after each visit. The client gets something nice
+     to forward to family, without being asked. Who sends it, and any timeline promise, is the owner's call.
+
+5. **Launch anything in three steps: whisper, tease, shout** *(topic slot, but confirmed: his own words, $100M Leads
+   Part 10)*
+   "This is how you launch anything, not just affiliates." Whisper: curiosity and behind the scenes, and "the longer
+   something appears to take, the more an audience will value it ... So, show your work." Tease: reveal it, give the date,
+   show the value. Shout: from three days out, clear calls to action. "Good launches have the work done ahead of time."
+   - Source: [Podscripts: Part 10, Affiliates and Partners](https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-10-affiliates-and-partners-100m-leads-book)
+   - **Maxsen:** the three years behind Lusano are a true whisper story. For the next real launch (the owner's choice and
+     date): making-of clips first, then the reveal with a date, then three days of clear reminders. January itself can be
+     whispered now: a Story saying daily reels start in the new year, once the owner confirms the start.
+
+6. **Small seasonal campaigns, and events where the residents already are** *(reported: Shortform summary of Ep 971,
+   "Watch This If You Own a Service Business", 19 May 2026, an HVAC business)*
+   As summarised: three to six mini-campaigns a year, each on one timely customer problem with a case study, instead of one
+   yearly message; events run by homeowners' associations brought 55+ inspections from one event.
+   - Source: [Shortform: Ep 971](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-05-19-episode-summary-watch-this-if-you-own-a-service-business-ep-971)
+   - **Maxsen:** plan four themes for 2027 around real moments in a Singapore renovation (for example the new year,
+     key collection, the festive evenings when guests come), one week of reels each. The local match for those events is a
+     condo or new-estate residents' event: a short "check your switch plan" table, only if the owner wants it and the
+     organiser agrees.
+
+7. **Put the answer to the biggest worry right beside the ask; more leads don't help if nobody can answer them**
+   *(reported: Shortform preview of Ep 1008, 15 Oct 2026, a failing adventure park)*
+   As summarised: safety proof sat next to the sign-up button; the giveaway brought 3,700 leads, but the small sales team
+   couldn't contact them all, so answering became the limit. (Giveaways themselves were logged 22 Dec.)
+   - Source: [Shortform: Ep 1008](https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2026-10-15-episode-summary-can-i-save-this-failing-pack-in-90-days-ep-1008)
+   - **Maxsen:** end a reel with the worry answered just before the ask, such as "No neutral wire? Ark works with or
+     without. WhatsApp us your switch box." Before daily posting starts, decide who answers WhatsApp and Instagram
+     messages, so a reel that takes off isn't wasted.
