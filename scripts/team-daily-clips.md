@@ -64,8 +64,10 @@ phone. Client homes shouldn't stay on personal phones.
 - **Workers on camera:** only workers who are happy to appear. Anyone can say no.
 
 ## How to send: Google Drive (owner, 25 Dec 2026)
-Upload to the shared **Maxsen Footage** folder in Google Drive, with the Google Drive app on the phone, on Wi-Fi at
-the end of the day.
+Upload in the **Maxsen planner app**, on today's job: tap *Upload clips*, choose the shot type for each clip, done.
+The planner sends them to the shared **Maxsen Footage** Google Drive, filed and tagged with that day's job (spec:
+`planner-footage-spec.md`). Upload on Wi-Fi at the end of the day. Until the planner does this, upload with the
+Google Drive app into the same folders.
 
 **Folders (classified by day, then site, then worker):**
 ```
