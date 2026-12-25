@@ -19,8 +19,8 @@ people across Singapore who are planning a home (BTO, resale HDB, condo, landed)
 | **Every day** | Owner | One tap to approve, then post; reply to comments in the first hour; one Story |
 | **Every night** | Claude | Numbers from Metricool, what worked, the next day's reel |
 
-**Every working day: the team films too** (owner, 25 Dec). Every worker brings a phone stand and films 3 short clips
-of their day (arriving, the key moment, done). How, plus the safety and permission rules, is in
+**Every working day: the team films too** (owner, 25 Dec). Every worker brings a phone stand and films their whole day
+(10 or more short clips plus an all-day time-lapse). How, plus the safety and permission rules, is in
 `scripts/team-daily-clips.md`.
 
 **Why batches:** one filming day makes about a week of reels, so a busy day never breaks the streak again.

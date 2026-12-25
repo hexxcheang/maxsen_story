@@ -4,14 +4,32 @@ Every worker on a job brings a phone stand and films themselves working, every d
 idea: film the real day, then post its best few seconds. Real hands doing real work is the content only Maxsen can
 make, and it shows the team, not just the owner.
 
-## Each day, 3 clips (about 1 minute of filming in all)
-1. **Arriving:** the empty room or the open wall, before anything is done. 10 s, phone still.
-2. **The key moment:** the one thing that matters today (marking switch points, fitting a panel, testing a dimmer,
-   pressing the first switch). 20–30 s, close enough to see the hands.
-3. **Done:** the finished result, ideally a press and the light coming on. 10 s. Hold still for 3 s at the end.
+## Each day: the full shot list (about 10–15 minutes of footage per worker, owner, 25 Dec 2026)
+The owner wants much more than 3 clips. Each worker films the whole day as a set of short, steady clips, plus one
+time-lapse running in the background.
 
-Bonus, if there's a moment: a client's first reaction (only if they say yes to being filmed), or a quick "what I'm
-checking today" in one sentence to camera.
+**All day, in the background**
+- **One time-lapse of the whole job** from a corner, on the stand (the room filling up, walls closing, lights going
+  in). Start it on arrival and stop it at packing up. It turns hours into 10 seconds and is one of our best "change"
+  shots.
+
+**Clips, 10–60 s each (aim for 10 or more a day)**
+| # | What | Length | Why |
+|---|---|---|---|
+| 1 | **Arriving:** walk in, the room as it is (before) | 15 s | The "before" |
+| 2 | **Each room before work starts**, one still shot per room | 10 s each | Before-and-afters |
+| 3 | **What I'm doing today**, one sentence to camera ("Today we're marking every switch point.") | 10 s | A person and a moment |
+| 4 | **Every key task, real time:** marking points, running cable, fitting boxes, mounting panels, testing | 30–60 s each | The "how it's done" reels |
+| 5 | **Close-ups of the hands** at each task (switch faces, wires, labels, tools) | 10 s each | B-roll for every reel |
+| 6 | **Any problem found and how it was fixed** (a missing neutral, a box in the wrong place) | 30–60 s | The strongest story we have: problem → fix |
+| 7 | **Checks:** the tester, labels, a switch tested before closing up | 20 s | "Before your walls close" |
+| 8 | **The first press:** the light comes on, dims, changes warmth | 15 s | The payoff |
+| 9 | **Each room after**, the same angle as shot 2 | 10 s each | Before-and-afters |
+| 10 | **Leaving it clean:** the swept floor, the tools packed | 10 s | Shows care |
+| ★ | **The client's reaction** (only if they say yes) | any | The best shot of all |
+
+**Rule of thumb:** every time you start something new, press record. Every time you finish something, film it working.
+Same angle before and after.
 
 ## How to set up
 - **Phone on the stand, vertical**, at chest height, about 1–2 m away. Hands and the work in frame.
@@ -22,15 +40,16 @@ checking today" in one sentence to camera.
 ## Kit (owner, 25 Dec 2026)
 | Who | Kit |
 |---|---|
-| **Every worker** | Their own phone · a **clamp or flexible-leg phone stand** (grips a ladder, shelf or door frame; sites have few flat surfaces) · a **small power bank** with a short cable · a lens cloth |
+| **Every worker** | Their own phone for the clips · a **spare or old phone as the site camera** for the all-day time-lapse (so their own phone's battery is kept free) · **2 clamp or flexible-leg phone stands** (they grip a ladder, shelf or door frame; sites have few flat surfaces) · a **power bank** big enough to charge a phone at least once, with a short cable · a lens cloth · enough free storage (clear the phone after each upload) |
 | **Project manager** | The same, plus a **wireless clip-on mic** (for the one-line "what I'm checking today" clips and client Q&As) |
 | **Filmer** | Phone gimbal, wireless mic, tripod (see `filmer-day-brief.md`) |
 
 **Phone settings for team clips:** vertical, **1080p at 30 fps** (not 4K). It is plenty for reels and uses much less
 battery, storage and data. Battery saver is fine; turn the screen brightness down while recording.
 
-**Battery:** 3 clips is only about a minute of recording a day, which uses little battery. What drains phones is
-uploading big files over mobile data, so **upload on Wi-Fi** (the showroom or at home) at the end of the day.
+**Battery:** with 10–15 minutes of clips a day, keep the power bank plugged in during lunch. The time-lapse runs on
+the spare phone, plugged into a power bank or a site socket (only where the electrician says it's safe to use). Don't
+upload big files over mobile data: **upload on Wi-Fi** (the showroom or at home) at the end of the day.
 
 **Personal phones and client footage:** after the clips are uploaded and confirmed received, delete them from the
 phone. Client homes shouldn't stay on personal phones.
@@ -45,8 +64,8 @@ phone. Client homes shouldn't stay on personal phones.
 - **Workers on camera:** only workers who are happy to appear. Anyone can say no.
 
 ## How to send
-At the end of each day, send the 3 clips to the team's filming folder or WhatsApp group (owner to confirm which), named
-`date_site-first-name_1/2/3`, e.g. `0106_lim_2`. Use the client's first name or a nickname only, never the address.
+At the end of each day, send all the clips and the time-lapse to the team's filming folder or WhatsApp group (owner to confirm which), named
+`date_site-first-name_shot-number`, e.g. `0106_lim_4`. Use the client's first name or a nickname only, never the address.
 
 ## What happens next
 Claude goes through the clips every evening and picks the best moments for:
