@@ -3,6 +3,20 @@
 **What the owner wants:** every day, workers upload their clips in the Maxsen planner app. The planner sends them to
 Google Drive automatically, filed and tagged with that day's job, so every clip is clearly labelled.
 
+> **Status, 25 Dec 2026: built, not live yet.** It's on a branch of the planner (`claude/zealous-wright-0zzi8w`),
+> added to the **Site media** screen, which already sent uploads straight to Google Drive. Where the build differs
+> from the plan below, this box is right:
+> - **Folders:** `Maxsen site media / <project, or job title> / <date> /` (project first, as the app already did).
+>   Folders use the project's or job's title, so keep addresses out of titles.
+> - **File names:** `0902 Ali - 04 Key task - STAR - IMG_1234.mov`. There is no `manifest.json`: the day, person, shot
+>   and star are read from the folder and file name.
+> - **Drive tags:** only the note, the job and the filming answer, in the file's description. Home type and visit
+>   number aren't recorded.
+> - **Client said no:** videos are blocked for that job. Photos still go up, as a record of the work.
+> - **Wi-Fi:** the screen reminds people; a web app can't force Wi-Fi only.
+> - **Counting:** at least 10 s and upright; photos don't count. The owner sees everyone under *Today's clips*.
+> - **Not built:** the 60-day clean-up list.
+
 ## The flow
 1. The worker opens **today's job** in the planner and taps **Upload clips**.
 2. They pick clips from the camera roll and tap the shot type for each (from the shot list in

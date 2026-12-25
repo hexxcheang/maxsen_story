@@ -63,27 +63,17 @@ phone. Client homes shouldn't stay on personal phones.
   who hasn't agreed to be filmed.
 - **Workers on camera:** only workers who are happy to appear. Anyone can say no.
 
-## How to send: Google Drive (owner, 25 Dec 2026)
-Upload in the **Maxsen planner app**, on today's job: tap *Upload clips*, choose the shot type for each clip, done.
-The planner sends them to the shared **Maxsen Footage** Google Drive, filed and tagged with that day's job (spec:
-`planner-footage-spec.md`). Upload on Wi-Fi at the end of the day. Until the planner does this, upload with the
-Google Drive app into the same folders.
+## How to send: the planner app, into Google Drive (owner, 25 Dec 2026)
+At the end of the day, on Wi-Fi, open **Site media** in the Maxsen planner:
+1. Your job today is already chosen. Check it's the right one.
+2. First time at this home: choose what the client said about filming (*Yes*, *Hands and work only*, *No filming*).
+3. **Choose from the phone**, pick the day's clips, and choose the shot for each. Press **Great** on the best ones.
+4. Press **Upload** and keep the page open until each says *In Google Drive*. Then delete it from the phone.
 
-**Folders (classified by day, then site, then worker):**
-```
-Maxsen Footage/
-  2027-01/
-    2027-01-06/
-      lim-bto/            ← the site's nickname (never the address)
-        ahmad/            ← the worker's first name
-          0106_lim_ahmad_04.mp4
-          0106_lim_ahmad_08.mp4
-          0106_lim_ahmad_timelapse.mp4
-```
-**File names:** `date_site_worker_shot-number`. The shot number comes from the shot list above (04 = a key task,
-08 = the first press), so every clip is classified by its name. Add `_star` if it's a great moment.
+The planner names and files every clip, and *Today's clips* shows how many of your 10 are in, plus the time-lapse.
+Clips under 10 seconds or filmed sideways don't count.
 
-Once the files show as uploaded in Drive, delete them from the phone.
+Until this version is live, use the Site media screen as it is now: choose the project and write the shot in the note.
 
 ## What happens next
 Claude goes through the clips every evening and picks the best moments for:
