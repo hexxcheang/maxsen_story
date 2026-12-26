@@ -1697,3 +1697,96 @@ memberships) and Ep 1016 (choosing a business type), Shortform previews; Ep 1023
    - **Maxsen:** end a reel with the worry answered just before the ask, such as "No neutral wire? Ark works with or
      without. WhatsApp us your switch box." Before daily posting starts, decide who answers WhatsApp and Instagram
      messages, so a reel that takes off isn't wasted.
+
+## 2026-12-26 16:05 UTC (2026-12-27 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (full transcripts on Podscripts, read directly; auto-transcribed, so small errors are possible):**
+"The Two Changes That Grew This Business 44% in One Year", Ep 966 (30 Apr 2026, a railing company selling to homeowners,
+contractors and designers); "How To Sell Services To The Ultra Wealthy", Ep 957 (31 Mar 2026, an interior designer);
+"How to Learn Anything Fast", Ep 1011 (29 Oct 2026); "Embrace the Cringe", Ep 961 (14 Apr 2026). **Topic slots:** seasons
+and slow months (Ep 952, 12 Mar 2026, and Ep 971, 19 May 2026); growing by word of mouth without marketing (Ep 58, 30 May
+2018). Both were read in his own words, so they're confirmed. **Dry (2 slots):** how he uses Instagram Stories (only
+third-party trackers, nothing on Stories); replying to comments, including in the first hour (no source describes him
+doing it; the "reply in the first hour" rule in our growth plan is ours, not his).
+**Upgrades, reported to confirmed (now read in full):** Ep 957 (first logged 12 Dec, item 2 below); Ep 971's small seasonal
+campaigns and residents' events (logged 25 Dec): "It's almost like six mini campaigns", and "the last event we did, we
+booked 55 inspections" is the client's own figure; the brand "bouquet" (Ep 974, logged 19 Dec), read in Ep 958, "How to
+Grow Your Brand in 2026" (2 Apr 2026): "good branding is a deliberate pairing of our business with good outcomes for our
+ideal customers", "distant and random pairings hurt a brand". One new line there, for yesterday's dry slot on negative
+comments: "don't let the five mean comments stop you from gaining the 500 new people who like the new thing". Read but
+not new: Ep 972 (live and raw formats, "The content is the targeting"); Ep 978 (stick with what works).
+
+1. **Home-improvement content: before and after, "cool", and the questions of people who didn't buy; show three or four
+   looks people love; nobody wants the neighbour's version** *(confirmed: his own words, Ep 966, about 09:51-21:14)*
+   For the railing company's 10,000-person email list, twice a week: "one is a before and after", the other is "cool"
+   work, and a third to rotate is an FAQ: "what are the most common questions that people ask that don't buy?" The first
+   two "are like bait", and the FAQ is "overcoming the concern that you immediately have". "Just take all 20 questions and
+   just rotate them." On the pre-call video: if you have a modern house, this might be your look; then "four different wild
+   ideas"; "there's like three or four that like a lot of people just think [are] really sick ... just show those ones". On
+   custom work: "you don't want to have the same railings as your neighbor down the street". For a business bought once,
+   he doesn't force repeat sales; steady contact means that "the next time they do an expansion" you're the first they look
+   for. A year later the owner reported revenue up 44% ($2.5M to $3.6M), and credited custom orders (their figures).
+   - Source: [Podscripts: Ep 966](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-two-changes-that-grew-this-business-44-in-one-year-ep-966)
+   - **Maxsen:** the closest product yet: fixed to the home, seen by guests, partly custom. Rotate three reel types: a real
+     before and after, one beautiful look, one question from someone who didn't book. One reel or carousel can show three or
+     four real switch-and-laminate looks by home style, ending "Which one is your home?". His line that railings are
+     "basically free" because of resale value isn't for us: we have no such proof.
+
+2. **For wealthy clients: flexibility and speed, one clear offer, a small yearly visit that keeps the door open; "the small
+   jobs get the big jobs"** *(confirmed: his own words, Ep 957, about 12:40-19:33; upgrades the 12 Dec entry)*
+   To an interior designer with three price tiers: a tier only 20% dearer is "too undifferentiated"; "the richest people in
+   the world want flexibility. We want options and we want speed ... when I pay you, I don't have to redo it." The yearly
+   plan should be tiny next to the project (his home-services example: $500 a year on a $100,000 job), "positioned as
+   insurance": "I'll come by once a year just to make sure everything's working", then ask what else is coming up. When the
+   designer didn't want small jobs: "the small jobs get the big jobs"; "you're still top of mind". A price per square foot
+   "means nothing to me"; looking "more buttoned up, more professional, better finishes" wins. (The 12 Dec summary said he
+   built yearly consultations into the price; in his own words it's a small separate or included yearly retainer.)
+   - Source: [Podscripts: Ep 957](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-sell-services-to-the-ultra-wealthy-ep-957)
+   - **Maxsen:** a small job for a landed or condo client (one room, one faulty switch) deserves the full Visit 4 standard,
+     and a photo if they agree. A yearly scene check would keep the door open and could give new footage of homes lived in
+     for a year; offering it is still the owner's call (decision 6). His $500 is an example, not a Maxsen price.
+
+3. **Get better fast: put your top 10% beside the rest and write down only what you can see; speed of iteration wins**
+   *(confirmed: his own words, Ep 1011, about 14:26-23:40)*
+   "Learning is same condition, new behavior." Look first at the top 1-10% of people and copy "what do they do, not what
+   they say". Then do volume, take your own top 10% and ask "what made these different from all these?"; you may find only
+   one or two differences, so use them in the next set and repeat "like coats of paint". Don't explain why, just describe
+   ("ignore the black box"). "If you don't track, you don't care." "On a long enough time horizon, the speed of iteration is
+   the only thing that matters."
+   - Source: [Podscripts: Ep 1011](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-learn-anything-fast-ep-1011)
+   - **Maxsen:** a 15-minute Friday habit: play the first three seconds of the best reel (10 Dec, lowest skip rate) beside
+     two weak ones, write what is visibly different (person or no person, movement, words, light), and put one difference
+     into every reel the next week. Three hooks per reel in January gives the same idea a daily test.
+
+4. **Film the struggle now, because it's the start of the story later; looking awkward is part of getting good**
+   *(confirmed: his own words, Ep 961)*
+   "I don't have many regrets in life, but one of them is that I didn't document the struggle ... because I was ashamed of
+   it" (03:10-03:33); if you believe you'll win, "this will be part of the story you tell". "The only way to get good is to be
+   willing to be bad for a very long time." "You can make anything cringe by just caring about it." He then plays his own
+   first ad, first post and first video.
+   - Source: [Podscripts: Ep 961](https://podscripts.co/podcasts/the-game-with-alex-hormozi/embrace-the-cringe-ep-961)
+   - **Maxsen:** keep the clips that feel too rough: the first practice takes in January, a laminate sample that failed, a
+     tricky switch box (with permission). Put them in one "keep" folder, never deleted. In a year they become a "first video
+     against now" reel. It also helps anyone on the team who is shy of the camera.
+
+5. **A season you can predict isn't a risk: talk to people before, during and after one or two yearly moments**
+   *(topic slot, confirmed: his own words, Ep 952 and Ep 971, about 18:52-19:59)*
+   To an events caterer: seasons are "volatile but not risky"; "If we can predict it, we can plan for it"; keep doing more of
+   what works instead of starting a second business. To the HVAC owner: "we only need like one or two kind of seasonal pain
+   points to go pre during post twice", so messages run all year; his gym version was New Year and summer.
+   - Sources: [Podscripts: Ep 952](https://podscripts.co/podcasts/the-game-with-alex-hormozi/seasonality-isnt-a-problem-its-a-profit-opportunity-ep-952),
+     [Podscripts: Ep 971](https://podscripts.co/podcasts/the-game-with-alex-hormozi/watch-this-if-you-own-a-service-business-ep-971)
+   - **Maxsen:** this sharpens the four theme weeks logged yesterday. The first moment is near: Chinese New Year is 6 Feb
+     2027. Before: "guests are coming, look at your entrance". During: one press for the whole living room. After: "what did
+     your guests notice?". Dates go in the caption, not the reel, so a winner can be reused. No promise of installs before
+     the festive days unless the owner confirms capacity.
+
+6. **Word of mouth stalls when service per person drops; people stay for what they didn't ask for** *(topic slot, confirmed:
+   his own words, Ep 58, 30 May 2018, about gyms)*
+   Organic growth usually stops because "your ability to give service to every single person ... goes down as it grows".
+   What people pay for is "what they come for. But what they stay for is everything else that you're able to give them that
+   they didn't ask for". "how can I get this person to bring one more" customer. Don't announce the extras beforehand: "it's better to
+   under promise and over deliver".
+   - Source: [Podscripts: Ep 58](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-grow-your-gym-without-advertising-and-how-learning-how-to-market-can-make-up-for-the-fact-that-your-gym-isnt-as-good-as-youd-like-it-to-be-ep-58)
+   - **Maxsen:** pick one small unasked extra at handover that also travels online: a clean 15-second clip of the client's own
+     home lighting up, sent to them on WhatsApp to share (or not). It costs one shot the team is already filming, and gives
+     them something to show friends. The owner decides whether it becomes a habit; it's never promised in advance.
