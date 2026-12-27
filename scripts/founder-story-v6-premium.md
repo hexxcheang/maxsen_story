@@ -69,7 +69,7 @@ Slow macro shots, one idea per shot. Let each one breathe.
 - **Colour grade:** warm blacks, soft highlights, gentle contrast. No saturated colours.
 - **Pacing:** shots of 2–4 seconds, no jump cuts, no zooms, no trending sounds, no emoji on screen.
 - **Text:** at most 3 on-screen text moments, in a thin serif or light sans-serif that matches the website.
-- **Locations:** the Tampines showroom for the product macros, and one real finished client home (with permission) for IV–VI.
+- **Locations:** the showroom for the product macros, and one real finished client home (with permission) for IV–VI.
 - **1,800 K shot:** use a Light Alchemist fitting. Standard Maxsen downlights stop at 2,700 K.
 - **Dad:** film him before he knows what to expect, with the camera already rolling. If he isn't comfortable on camera, section I can be his hands only and section VI can be just his hand on the switch.
 

@@ -50,7 +50,7 @@ followers. This is how one filming day can produce up to 3× the tests.
 | Reel | Score | Needs |
 |---|---|---|
 | "Steal these 5 smart home tips" (`five-smart-home-tips-reel.md`) | 19/20 | Showroom version, or the homeowner's OK for the 11 Dec site clips |
-| "A jewel on your wall" (P2, cut from real photos) | 18/20 | Your yes, then post |
+| "A jewel on your wall" (P2, cut from real photos) | 18/20, but check 5 is 1, so it fails the 8 Dec rule | Add a real hand-press clip and re-score first |
 | Wiring-check Q&A part 1 (11 Dec landed home) | 17/20 | The homeowner's OK |
 | "One press" (`one-press-reel.md`) | 20/20 | Film in a real install, with the client's OK |
 | Making Lusano, ep 5 "I flew to China to check one thing" (`making-lusano-series.md`) | 18/20 | Your China clips, where the supplier allowed filming |

@@ -44,7 +44,7 @@ Anything in **[brackets]** still needs a real answer from the owner.
 - 🎙️ "The name was my dad's. Making it beautiful *and* smart is mine."
 - 📝 On screen: **"Maxsen. A beautiful home deserves beautiful intelligence."**
 
-**Caption:** "Be honest: what do the switches in your home look like? 👇 Come try them at our Tampines showroom."
+**Caption:** "Be honest: what do the switches in your home look like? 👇 Come try them at our showroom."
 
 ---
 

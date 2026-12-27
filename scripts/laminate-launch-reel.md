@@ -3,7 +3,7 @@
 **Format:** silent film reel, 9:16, about 30 seconds. No face, no voice. On-screen text, B-roll and music.
 **Mission:** Convert post of the launch week (3-1-2-1), and it works as an Attract post too.
 **Facts used:** Formica laminate switches, 3 years of preparation, 100+ laminates, genuine Swarovski crystals, certified
-Swarovski Branding Partner, Tampines showroom. **[Brackets]** = needs the owner's real detail before filming.
+Swarovski Branding Partner, our showroom. **[Brackets]** = needs the owner's real detail before filming.
 
 ---
 
@@ -22,7 +22,7 @@ Swarovski Branding Partner, Tampines showroom. **[Brackets]** = needs the owner'
 | 9 | 20–23s | **"Edged with genuine Swarovski crystals."** | Macro: a moving light catches the crystal edge and scatters | Payoff |
 | 10 | 23–25s | *"Certified Swarovski Branding Partner."* | Close-up of the certificate | Proof, the kind hard to fake [AH] |
 | 11 | 25–28s | **"A switch that belongs."** | The Lusano installed in a beautiful room. A finger presses it, and the room settles into warm light. | Visible impact: the payoff shot [JY] |
-| 12 | 28–32s | *"Touch all 100+ at our Tampines showroom."* / *"Book a visit · link in bio"* | The swatch wall at the showroom, slow pull back | Convert + sample lead magnet + revenue, not just reach [AH] [JY] |
+| 12 | 28–32s | *"Touch all 100+ at our showroom."* / *"Book a visit · link in bio"* | The swatch wall at the showroom, slow pull back | Convert + sample lead magnet + revenue, not just reach [AH] [JY] |
 
 **Music:** soft piano with no beat for shots 1–6. A clear lift on shot 7 (the re-hook). A gentle rhythmic pulse through
 shots 8–11, cut on the beat. Fade on shot 12.
@@ -37,9 +37,9 @@ longer.
 >
 > We spent three years developing switches in Formica laminate. Now Lusano comes in 100+ laminates, edged with genuine Swarovski crystals.
 >
-> Come and touch every one of them at our Tampines showroom. Open daily 10am–8pm, by appointment.
+> Come and touch every one of them at our showroom. Open daily 10am–8pm, by appointment.
 >
-> 📍 9004 Tampines Street 93 · WhatsApp +65 8761 6101
+> WhatsApp +65 8761 6101 · maxsen.sg
 >
 > Which laminate would you pick for your home? 👇
 

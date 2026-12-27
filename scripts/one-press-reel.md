@@ -25,7 +25,7 @@ send it.
 > Which one would you come home to? Before or after? 👇
 >
 > One press on a Maxsen switch sets the whole room: brightness, warmth, cove light, everything.
-> See it in person at our Tampines showroom (daily 10am–8pm, by appointment).
+> See it in person at our showroom (daily 10am–8pm, by appointment).
 
 ## Three hook variants to test (Trial Reels)
 | | Shot 1 text |
