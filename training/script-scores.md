@@ -51,3 +51,8 @@ Pass mark: **16/20**. Checks: 1 first 2 seconds · 2 works muted · 3 one strong
 Y2 was a tier ladder and a gift catalogue, and I gave it 1 on check 5 instead of 0 and passed it. The owner caught it.
 From now on: **if check 5 is 0 or 1, the script fails, whatever the total.** An offer is the turning point of a story,
 never the story itself.
+
+## Correction needed (nightly report, 27 Dec 2026)
+Under the owner's 8 Dec rule above (check 5 must be 2), five rows still marked "Pass" don't pass: **"One press" Version B,
+P2 "A jewel on your wall", P3, P4 and the laminate launch reel** (each has 1 on check 5). Their totals are unchanged.
+Don't post them until each has a person, a moment and a change and is re-scored, or the owner makes an exception.

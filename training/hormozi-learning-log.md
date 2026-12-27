@@ -1790,3 +1790,107 @@ not new: Ep 972 (live and raw formats, "The content is the targeting"); Ep 978 (
    - **Maxsen:** pick one small unasked extra at handover that also travels online: a clean 15-second clip of the client's own
      home lighting up, sent to them on WhatsApp to share (or not). It costs one shot the team is already filming, and gives
      them something to show friends. The owner decides whether it becomes a habit; it's never promised in advance.
+
+## 2026-12-27 16:05 UTC (2026-12-28 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (transcripts on Podscripts, read directly; auto-transcribed, so small errors are possible):**
+"3 Levels of Building a Personal Brand", Ep 984; "You Don't Have a Lead Problem, You Have a Traffic Problem", Ep 954 (first
+caller, a medical practice, in full; most of the second); "Scaling a $300K Moving Company in 60 Minutes" (14 Jul 2026); "How to
+Build a Brand in the Age of AI", Ep 976. **Topic slots:** who your content is for (Ep 1005); customers who film themselves
+("How I'd Scale This Business From $1M to $3M", a sticker-making teacher); events ("How I'd Turn One Event Into $2.5
+Million", Ep 1000). These were also read in his own words, so they're confirmed. **Empty (1 slot):** why people share or send
+a post (only the $100M Leads lines we already have); Instagram collab posts and staff filming were tried in the same slot
+and gave no Hormozi source.
+**Upgrades, reported to confirmed:** Ep 984 (24 Dec), the moving company (29 Nov), Ep 976 (9 Dec), Ep 1000 (12 Dec) and Ep 1005
+(18 Dec). Ep 983, listed since 30 Nov, is nearly the same recording as Ep 1005. Read but not used: Ep 989 (scale and
+vertical integration; its brand part repeats "keep their promises and make associations"); parts of Ep 969 and Ep 949
+(guarantees and close rates, which are pricing, not follower growth). Recapio, used as a source before, closed on 1 Dec 2026.
+
+1. **AI "has a brand" of its own, and it can rub off; people pay attention to work they don't have to do; put a date on it**
+   *(confirmed: his own words, Ep 984, about 01:02-02:55, 07:17-08:40, 13:06-15:28)*
+   On Coca-Cola's Christmas advert: "it wasn't even that the ad was made with AI. It was that AI itself has a brand ... And
+   the pairing of Coca-Cola with it was not good"; for a chip or software maker the same advert would have fitted. On
+   content: people want "a bargain for their time"; "People will happily not want to do work, watch you do work, and then
+   get the lessons from it"; "you have to still write the book to get the Cliff Notes". On goals: "it has to be public";
+   "you have to have stakes ... Otherwise, it's not interesting".
+   - Source: [Podscripts: Ep 984](https://podscripts.co/podcasts/the-game-with-alex-hormozi/3-levels-of-building-a-personal-brand-ep-984)
+   - **Maxsen:** for a brand about real, crafted homes, don't open a reel on AI, even to say "no AI". Open on the home. The
+     25 Dec reel's caption starts with AI; its skip rate is the highest of the four recent reels (73.9%), but it's two days
+     old with 24 people reached, so that's a thing to test, not proof. For "work condensed": one reel from one real filming
+     day, "Everything we checked in this home before the walls closed, in 30 seconds".
+
+2. **For buyers, look for "saveworthy rather than shareworthy"; ask customers which content brought them**
+   *(confirmed: his own words, Ep 954, about 04:34-08:23)*
+   Posts that are "lists of processes and steps, stuff where you really teach ... are typically going to be the ones that
+   have the highest purchase intent". Find them by "the highest saves to likes percentage" over the last year. And: email
+   existing customers to ask "what piece of content you come in on", with four or five kinds to choose from, and ask the same
+   on the sales call. Videos that brought his $4M-average owners "do less views than me talking about general mindset stuff".
+   (He then runs the winners as ads; we don't.)
+   - Source: [Podscripts: Ep 954](https://podscripts.co/podcasts/the-game-with-alex-hormozi/you-dont-have-a-lead-problem-you-have-a-traffic-problem-ep-954)
+   - **Maxsen:** two scores, two jobs: sends ÷ reach finds the reels that bring new people (and followers); saves ÷ likes finds
+     the ones people planning a home keep. Plan one "save this" reel a week (switch plan by room, what to check before
+     carpentry) beside the ones made to be sent. The 10 Dec reel is the only recent one with either (2 shares, 2 saves), too
+     few to read much into. Ask each new enquiry: "Which video did you see: a home, a tip, a site check or the switch itself?"
+
+3. **Give a partner's client an upgrade, not the partner a cash cut; go for the firm, not one agent; a local following is
+   something partners want** *(confirmed: his own words, moving company, about 06:21-07:07, 19:29-20:07, 21:24-25:00, 29:06)*
+   For property agents who refer movers: "I'll give everybody who you send a VIP service for the price of standard"; "Their
+   customer has to see them better because they have the hookup". Then "go to the head of the brokerage", in person, to
+   offer it for every agent's clients. Post the partnership: "It's free promotion for them"; and "when you have 100,000
+   followers that are local makes a bigger difference than we have one".
+   - Source: [Podscripts: Scaling a $300K Moving Company](https://podscripts.co/podcasts/the-game-with-alex-hormozi/scaling-a-300k-moving-company-in-60-minutes)
+   - **Maxsen:** when an interior design firm refers a client, the client gets something extra and the designer gets the
+     credit (what it is: the owner's call). Offer it to the firm, not one designer, with a collab post of a finished home both
+     worked on. That's also a true reason to give designers for the follower goal: more Singapore followers means more eyes
+     on their work.
+
+4. **Before and after, then the client's review, in one clip, over and over; the person on site asks for the review**
+   *(confirmed: his own words, same episode, about 26:12-28:55)*
+   "Before and after review, before and after review ... Over and over and over again": "this is what it was. This is what we
+   did ... And they said it was awesome." People check your socials after search: "I'll bet you you're losing to people who
+   have better socials than you are." The foreman first asks "was this a good experience?", then says a review means a lot to
+   the crew, because the owner pays a small bonus for five-star ones.
+   - Source: same episode as item 3
+   - **Maxsen:** a standing format that needs no script from the owner: old wall, new wall, first press, the client's real
+     review line on screen (with their OK). The lead electrician asks every client, happy or not, in the same words. We don't
+     ask for "five stars", and a crew bonus is only an idea for the owner.
+
+5. **The higher the stakes for the viewer, the more proof they need; build the proof into the job** *(confirmed: his own
+   words, Ep 976, about 00:49-06:19, 07:35-12:06)*
+   AI hits low-risk content first (jokes, beauty tips); where bad advice costs more, people want someone who has done it.
+   "Demonstrating in real time is something that is incredibly difficult to fake." So "document while I deliver so that it's no
+   extra added time"; "I'm usually not making content. We're just capturing it." If you must sit down to record every piece,
+   "that's going to be really miserable for you". For products: "literally use the product".
+   - Source: [Podscripts: Ep 976](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-build-a-brand-in-the-age-of-ai-ep-976)
+   - **Maxsen:** wiring inside a wall is a high-stakes choice, so uncut proof counts: one continuous take of a hand pressing
+     the switch and the room changing. It supports January's plan of filming the job as it happens. If filming slows an
+     installer down, cut the shot list, not the work.
+
+6. **Make some posts useful to every level of buyer; choose topics from your best 20% of customers** *(topic slot,
+   confirmed: his own words, Ep 1005, about 07:24-10:00; adds to "narrow beats wide", 18 Dec)*
+   When he goes broad he still wants "vertical value": "I want the starter and the $100 million guy to both be able to get value
+   from this video." To find topics: "look at the people who spent the most money, look at the top 20%", their common
+   factors and problems, and make videos about those. "Be prepared to see your view accounts go down."
+   - Source: [Podscripts: Ep 1005](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-make-money-with-social-media-my-exact-playbook-ep-1005)
+   - **Maxsen:** this helps with "BTO, condo or landed?" for 2027. Topics that serve all three ("decide your switches before
+     carpentry", "how your home looks at 9pm") are the broad reels; one reel a week can speak to landed homes only. The owner
+     lists the best five clients of 2026 (kept private) and what worried each one: five topics.
+
+7. **Customers film themselves when it unlocks something in the first week; make each winner again in four settings; "100
+   ponds and no oceans"** *(topic slot, confirmed: his own words, sticker business, about 08:20-10:40, 22:28-22:50; said about
+   ads)*
+   A "super secret" set that members unlock "if they show themselves making a sticker", within seven days: "it's a quick win,
+   but then every single customer makes you an ad". Take the best 20 and "do one of each of them in four different settings,
+   different t-shirt, different background". "The game is now a game of 100 ponds and no oceans."
+   - Source: [Podscripts: How I'd Scale This Business From $1M to $3M](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-id-scale-this-business-from-1m-to-3m)
+   - **Maxsen:** two uses. When a reel wins, film the same words in a new place (showroom, HDB, landed site, close-up), which
+     makes the "5 variations" quick. And in the first week after handover, invite the client to send their own ten-second
+     "first evening at home" clip; any thank-you is the owner's call, disclosed, and never tied to what they say.
+
+8. **At an event, bring one thing people queue to try, and show the story while they wait; keep only the events that work**
+   *(topic slot, confirmed: his own words, Ep 1000, about 13:26-16:30, 21:13; upgrades the 12 Dec entry)*
+   To a clinic: bring the big scanner, "You're going to have a line. That's what I want", and play the explaining video during the
+   scan. Try events, and "every third becomes a humdinger", which goes "permanently in the calendar" every year. (His sales
+   figures there are guesses for a clinic, not for us.)
+   - Source: [Podscripts: Ep 1000](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-id-turn-one-event-into-25-million-ep-1000)
+   - **Maxsen:** if the owner says yes to a residents' event or ID evening: one working switch that changes a whole small lit
+     scene, pressed by each visitor. It's the demo and the reel (faces only with permission), with a follow prompt beside it.
