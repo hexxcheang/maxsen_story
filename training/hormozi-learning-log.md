@@ -1894,3 +1894,97 @@ vertical integration; its brand part repeats "keep their promises and make assoc
    - Source: [Podscripts: Ep 1000](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-id-turn-one-event-into-25-million-ep-1000)
    - **Maxsen:** if the owner says yes to a residents' event or ID evening: one working switch that changes a whole small lit
      scene, pressed by each visitor. It's the demo and the reel (faces only with permission), with a follow prompt beside it.
+
+## 2026-12-28 16:05 UTC (2026-12-29 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (transcripts on Podscripts, read directly; auto-transcribed, so small errors are possible):**
+"The System I Use to Make People Actually Listen", Ep 921 on Podscripts (Ep 979 in Shortform's numbering); "You Need More
+Volume. Hormozi Hotline", Ep 900 (14 Oct 2025; the Oahu luxury-homes agent and what follows, from about 16:18); $100M Lost
+Chapters, "Your First Avatar" (in full); "Your Best Leverage Is Knowing Your Customer", Ep 900 (15 Oct 2025; the first long
+call only, to about 10:19). **Topic slots:** humour for a niche ("Helping Real Business Owners Get More Customers Live",
+Ep 903, 23 Oct 2025, the first call) and reusing questions and reviews (Ep 998, about 21:27-26:26): both read in his own
+words, so confirmed. Going deep in one city (reported). **Empty (1 slot):** why people share or send, tried again, plus
+replying to comments and carousels: no source has him describing them.
+**Upgrades, reported to confirmed:** SPCL (18 Dec) and the question-on-screen format from Ep 998 (12 Dec), items 1 and 6
+below. The physical-props point and "repeat your winners" from "Your Best Leverage" (21 Dec) are now read in his words too.
+**Read but not new:** Ep 974 (the same talk as Ep 958, read 26 Dec); Ep 898 (skimmed: the same talk as Ep 921); the Dolly
+Parton episode, Ep 999 (logged 21 Dec from another transcript); Lost Chapters "Premium Promotions" and "Free Presentations"
+(pricing and long sales talks); "The Case Against AI", Ep 993.
+
+1. **Influence is SPCL, and if he could keep only one part it would be power: say it, they do it, something good happens**
+   *(confirmed: his own words, Ep 921, about 01:11-06:16, 12:01-15:49, 18:36-19:05)*
+   Status: you control something people want. Power: "if I say something and then you do it and then a good thing occurs ... you
+   are more likely to comply with a following request"; "if I had to only pick one, I would pick power". Credibility: proof from
+   someone else. Likeness: "just be you". The goal is "how to build influence rather than how to get as many views as possible",
+   and it belongs to a subject: he'd have "very low influence" on fashion. On time spent: someone would need 480 of his
+   15-second shorts to equal two hours of long video.
+   - Source: [Podscripts: Ep 921](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-system-i-use-to-make-people-actually-listen-ep-921)
+   - **Maxsen:** give viewers one small thing they can do tonight and see work, with nothing to buy: "Stand at your front door
+     after dark. Which switch do you reach for first?" or "Switch off the ceiling light and leave only one lamp on". Someone who
+     tried it and liked it has a reason to follow for the next one. Fits the 5 tips series.
+
+2. **Show the home on camera, often, then open the same walk five different ways as Trial Reels** *(confirmed: his own
+   words, Ep 900 "You Need More Volume", about 17:20-24:23)*
+   A luxury-homes agent in Hawaii says one live house tour led to $10M in sales (the agent's figure). His answer: do one a day for
+   six months, before worrying about hooks. "The houses do the work ... That is the aspiration"; "people in general, people who
+   are broke and people who were rich like looking nice houses", so expect many followers who can't buy, and sort enquiries
+   later. Then clip the tours and try "up to five a day for the same reel" as Trial Reels: "I'm going to start with the outside
+   of the house. I'm going to start with walking the front door. I'm going to start with the view"; "you take the best one you
+   posted your main page". Better comes after more: "Phase one is do it."
+   - Source: [Podscripts: Ep 900, You Need More Volume](https://podscripts.co/podcasts/the-game-with-alex-hormozi/you-need-more-volume-hormozi-hotline-ep-900)
+   - **Maxsen:** on a filming day, walk one finished home (with the client's OK) or the showroom once, slowly, from the front
+     door to the bedroom. Cut three openings from that one take: the dark entrance, the hand on the switch, the lit living
+     room. That gives January's three hooks per reel with no extra filming. Trial Reels go to non-followers first; only the best
+     goes on the main page, so followers never see near-copies.
+
+3. **Ask your best customers what they watched before they bought, then give everyone else the same** *(confirmed: his own
+   words, $100M Lost Chapters, "Your First Avatar", about 02:13-04:46, 07:47-08:36)*
+   Four steps: survey, sort by best customers, find the three to five things they share, then speak to them. Questions include
+   "Was there a trigger event that caused them to buy? Did they consume any specific piece of content? ... When did they first
+   hear about you? Versus when they bought." In his gym business "78% of our top customers ... had consumed at least two pieces
+   of long-form content before purchasing", so his team picked two or three pieces to send each lead: "not disguised sales pitches".
+   - Source: [Podscripts: Your First Avatar](https://podscripts.co/podcasts/the-game-with-alex-hormozi/2-your-first-avatar-100m-lost-chapters-audiobook)
+   - **Maxsen:** three questions for the owner's five best clients: "What made you start looking?", "What did you see from us
+     before you messaged?", "How long between the two?" The answers say which reels to make more of. Until then, each new
+     enquiry can get two of our most useful videos before the visit. The 78% is his gym-owner figure, not ours.
+
+4. **Test a new audience with an extra post, never by replacing what works** *(confirmed: his own words, Ep 900 "Your Best
+   Leverage", about 05:28-07:49, 09:55-10:13)*
+   A clinic switched its last three videos to executives and views fell from thousands to hundreds. "I never want to threaten my
+   core business"; "keep your two videos a week that are your kind of standard, wider ... and then do an additional video that's
+   going to be the new thing"; "just repeat your winners".
+   - Source: [Podscripts: Ep 900, Your Best Leverage](https://podscripts.co/podcasts/the-game-with-alex-hormozi/your-best-leverage-is-knowing-your-customer-ep-900)
+   - **Maxsen:** a rule for January's seven reels a week: six for anyone planning a home, one test slot (landed homes only, a
+     Live, humour). Judge the test after four tries, against its own size of crowd. It also takes pressure off "BTO, condo or
+     landed?": pick the test slot first.
+
+5. **Inside jokes for one group, a few a week, bring strangers in** *(topic slot, confirmed: his own words, Ep 903, about
+   07:41-08:31)*
+   To a mortgage broker who serves only pilots: "It's interest media, not social media anymore. If you want to get pilots, you
+   have to make pilot stuff"; "experiment with like pilot related humor"; "Normally I'm not like pro meme, but ... inside jokes
+   for pilots, I think would be a great content type. Not like, not every day"; "Just top of funnel awareness".
+   - Source: [Podscripts: Ep 903](https://podscripts.co/podcasts/the-game-with-alex-hormozi/helping-real-business-owners-get-more-customers-live-ep-903)
+   - **Maxsen:** the inside joke of our group is living with switches: the one behind the wardrobe, the walk back in the dark
+     because the switch is at the door, six switches and nobody knows which is which. Joke about the situation, never a client,
+     an ID or another brand, and film it as beautifully as everything else. It also needs our check 5 (person, moment, change).
+     This fits the weekly test slot, and it's an easy one to send to a partner.
+
+6. **Every answered question is a post; put unused reviews out; one place for messages** *(topic slot, confirmed: his own
+   words, Ep 998, about 21:27-23:46, 25:24-26:03; upgrades the 12 Dec entry)*
+   "even though it's the same question for you, the audience will not perceive it as the same question"; 30 to 50 answered
+   questions a week can be 30 to 50 posts "just by capturing and editing". Pull the question up behind you and answer; "don't
+   start with a lot of people have been asking me this question. That's a terrible look". The coach had 200 unposted reviews:
+   post them. From other platforms, send people to the one place you already answer.
+   - Source: [Podscripts: Ep 998](https://podscripts.co/podcasts/the-game-with-alex-hormozi/if-you-hate-selling-watch-this-ep-998)
+   - **Maxsen:** at each site visit, one worker films the client's question and the answer (with their OK); that is one of the 10
+     clips and a ready reel or Story. Our "one place" is WhatsApp +65 8761 6101, from TikTok and YouTube too, once it's settled
+     who answers. (He suggests AI replies to messages; for a premium home brand a person should answer.)
+
+7. **Go deeper in one city before going wider** *(topic slot, reported: a newsletter's summary of his call with a Winnipeg local
+   media owner, 19 Dec 2025)*
+   As summarised: one city of about a million people can carry a seven-figure business if the owner stops side projects, and a
+   one-city pitch lands better with partners. The owner's own December giveaway used only partner brands with 10,000+ followers,
+   as collab posts, on the way from 67,000 towards 80,000 followers (the owner's plan and figures, not Hormozi's advice).
+   - Source: [Local Media HQ](https://localmediahq.beehiiv.com/p/alex-hormozi-s-advice-for-local-newsletter-operators)
+   - **Maxsen:** say Singapore in the first line or on screen in every reel (HDB, BTO, condo, landed), so people here know it's for
+     them. When choosing January's collab, look at how many followers the partner has in Singapore, not only how nice the
+     project is. A giveaway stays the owner's decision (already an open question).
