@@ -1988,3 +1988,105 @@ Parton episode, Ep 999 (logged 21 Dec from another transcript); Lost Chapters "P
    - **Maxsen:** say Singapore in the first line or on screen in every reel (HDB, BTO, condo, landed), so people here know it's for
      them. When choosing January's collab, look at how many followers the partner has in Singapore, not only how nice the
      project is. A giveaway stays the owner's decision (already an open question).
+
+## 2026-12-29 16:05 UTC (2026-12-30 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (transcripts on Podscripts, read directly; auto-transcribed, so small errors are possible):**
+"Why I Still Learn New Ad Platforms The Same Way I Did At $0", Ep 922 (18 Dec 2025; to about 30:50); "How to Get More
+Organic Leads for Your Business", Ep 749 (in full); "Breaking Down Rihanna's $1B Brand: Savage X Fenty", Ep 806 (14 Jan 2025;
+to about 21:45); "Breaking Down Ryan Reynolds' ... Mint Mobile", Ep 823 (28 Feb 2025; the adverts, to about 22:55).
+**Topic slots, all read in his own words, so confirmed:** repeating one message without getting stale (Ep 922, plus Ep 859,
+about 32:00-38:00); the story behind an object, and collab posts (Ep 922); an evening for local creators (Ep 857, 15 May 2025,
+only the section from about 47:36 to 49:20); mean comments (Ep 698, 29 May 2024, in full, and most of Ep 370, 17 Feb 2022).
+**Empty:** none. **Dry slots now filled:** Mint Mobile (dry on 22 Dec: only summaries then), mean comments (dry on 25 Dec:
+only show notes then) and collab posts (dry on 27 Dec).
+**Read but not new:** Ep 777 (find more audience, not more products: about selling to an audience); Ep 972 (now read in
+full: live, raw formats, "The content is the targeting"); Ep 401 and Ep 402, his 2022 keynote (test, volume, "how I" over
+"how to", give away the secrets).
+
+1. **Keep the ask to three seconds or less, change it often, and send TikTok viewers to Instagram** *(confirmed: his own words,
+   Ep 922, about 03:51-11:34)*
+   To a caller with a million Instagram followers and a six-second ask on every post: "That's long"; "I would shoot for like
+   three seconds or less for your CTA. Because the thing is it'll kill the view through rate". Same ask every time? "why would
+   they respond? They already got it." On TikTok: "the best call to action ... is actually make the CTA, DM me on Instagram, and
+   then put the link to your Instagram". He doesn't believe in posting too much: a post reaches "one to two percent of your
+   audience" (his figure), who have "an insatiable demand for value" and "almost no appetite for fluff".
+   - Source: [Podscripts: Ep 922](https://podscripts.co/podcasts/the-game-with-alex-hormozi/why-i-still-learn-new-ad-platforms-the-same-way-i-did-at-0-ep-922)
+   - **Maxsen:** time the last line of every reel: three seconds at most, one ask, never the same one twice running. On TikTok and
+     YouTube Shorts, end on "Follow @maxsen.sg on Instagram for the next one" with the link in the profile, since only Instagram
+     counts towards the 100k so far. In Ep 749 he goes further ("The CTAs, in my opinion, in content are not very effective"; use
+     the description and bio), so contact details stay in the caption.
+
+2. **Four places to find topics, so you never run out** *(confirmed: his own words, Ep 749, about 15:26-18:03)*
+   Real time: note the idea when it happens. Recent past: "look at your calendar, look at every single meeting you had that week
+   ... and that will give you more than enough content". Far past: "what are the big lessons that have changed or shifted my
+   beliefs that are valuable to somebody else?" Manufactured: a challenge set up for the camera, which he rarely does.
+   - Source: [Podscripts: Ep 749](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-get-more-organic-leads-for-your-business-749)
+   - **Maxsen:** ten minutes every Friday with the owner's calendar: for each site visit or showroom meeting, one line on what the
+     client asked or what surprised us. No client names or addresses. Those lines become next week's reels and Stories, and need no
+     filming day to collect.
+
+3. **Give each platform its own job, and choose partners who each bring in a different crowd** *(confirmed: his own words,
+   Ep 806, about 07:24-12:13)*
+   On Rihanna's lingerie brand: Instagram is "way more aesthetic", with behind-the-scenes "on stories"; YouTube shows the product
+   being used; TikTok is "more casual". On its famous partners of different ages and looks: one of them you'll find beautiful,
+   and "that would be the brand's entry point to you". Celebrity brands fail when they're "about them rather than about the
+   customer". She makes promoting easy: "she gives the images, she gives the links".
+   - Source: [Podscripts: Ep 806](https://podscripts.co/podcasts/the-game-with-alex-hormozi/breaking-down-rihannas-1b-brand-savage-x-fenty-ep-806)
+   - **Maxsen:** beautiful finished homes and light on the Instagram page; the team's site clips in Stories; the plain, talky cut
+     on TikTok. Over the first three collabs, pick three different homes (a BTO couple, a condo, a landed family) so more people see
+     a home like theirs. Send each partner a ready folder: finished video, cover, caption, our handle. Who and terms: owner.
+
+4. **Whatever you show sticks to you, even as a joke; open on the reaction, and keep the face people know** *(confirmed: his own
+   words, Ep 823, about 10:18-13:18, 14:16-14:37)*
+   Mint Mobile's Super Bowl advert compared other phone bills to chunky milk. "You don't actually brand in the negative": almost
+   the whole advert was the disgusting thing, so "they branded themselves with Chunky Milk, and they took out their biggest
+   star". It sold less than hoped. He'd "lop off the offer and start at the reaction". The cheap follow-up with Reynolds on
+   screen and one message did better: "when you do have something that works, keep doing it".
+   - Source: [Podscripts: Ep 823](https://podscripts.co/podcasts/the-game-with-alex-hormozi/breaking-down-ryan-reynolds-billion-dollar-marketing-strategy-for-mint-mobile-ep-823)
+   - **Maxsen:** in a before-and-after, the ugly switch gets a second or two, without our name on it; the crystal or the lit room
+     gets the longest and last look. Open on a real person's face as the room changes (with their OK), then show the switch.
+     It backs the 24 and 27 Dec points about "No AI": the thing you deny is still what people remember.
+
+5. **One message for years; the people and rooms supply the variety** *(topic slot, confirmed: his own words, Ep 922, about
+   24:58-26:00, and Ep 859, about 34:01-37:29)*
+   "You need significantly less variety in your content than you think you do." Dave Ramsey has said "spend less than they make"
+   for 35 to 40 years, and people tune in to hear how it applies to someone new: "the variety will just come from the examples
+   that you use". Creators who are the only person on screen "only have topic as their variety" and run dry; guests and callers
+   give "endless variety" with almost no preparation.
+   - Sources: [Podscripts: Ep 922](https://podscripts.co/podcasts/the-game-with-alex-hormozi/why-i-still-learn-new-ad-platforms-the-same-way-i-did-at-0-ep-922),
+     [Podscripts: Ep 859](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-survive-creator-burnout-and-still-scale-karat-reshare-ep-859)
+   - **Maxsen:** the message is "plan your switches before carpentry". January's reels repeat it with a new home each time: a
+     resale kitchen, a nursery, a parent who gets up at night, a landed staircase. Real homes with an OK, or the showroom set up
+     as that room and said so. This is what keeps a reel a day possible without thirty new ideas.
+
+6. **Tell what the object means, and let other people try it on in collab posts** *(topic slot, confirmed: his own words, Ep
+   922, about 22:55-24:58)*
+   To a couple who sell stone jewellery: "I would want to do as many collab posts as I can with other influencers, with them
+   trying on different things"; "I want to tell the story behind the jewelry". Pair a plain object with a meaning. Then film
+   people choosing between pieces, and answer: "where was the stone sourced? Why did you design it that way?"; "don't be
+   afraid to repeat stuff". More people bought his hat once he'd explained why he wears it.
+   - Source: [Podscripts: Ep 922](https://podscripts.co/podcasts/the-game-with-alex-hormozi/why-i-still-learn-new-ad-platforms-the-same-way-i-did-at-0-ep-922)
+   - **Maxsen:** a "which one is yours?" collab in the showroom: a home creator or a couple holds three Lusano faceplates against
+     their own sample or a photo of their home, picks one and says why. The choosing is the story. Design reasons only from
+     the owner; the crystal facts still need the owner's OK (open question).
+
+7. **One evening for the people with the biggest local audiences, with something to film** *(topic slot, confirmed: his own
+   words, Ep 857, about 47:36-49:20)*
+   To a Thai restaurant opening a second place: "I would do an influencer night ... make it a VIP event. They can videotape it and
+   they could share it to their stories". Invite local creators, people who run local forums and nearby business owners, because
+   one normal customer tells two or three people and these "can then tell a hundred people on your behalf".
+   - Source: [Podscripts: Ep 857](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-turn-one-restaurant-into-a-national-brand-ep-857)
+   - **Maxsen:** a different guest list for the showroom evening already on the owner's list: six to eight Singapore home creators
+     and interior designers instead of buyers, the lights off when they walk in, and each presses the first switch. That's one
+     evening and several people's audiences. Only if the owner wants it; anything given in return is disclosed.
+
+8. **Mean comments: ignore, agree, or out-joke them; never fight** *(topic slot, confirmed: his own words, Ep 698, about
+   02:30-15:08, and Ep 370, about 04:49-07:01)*
+   "The only people who get no hate are people who are invisible." Three steps: ignore (his favourite), agree ("there's nothing to
+   push against"), or joke about yourself better than they did. If someone lies about you, he still ignores it and gets louder
+   about his own work: "you don't beat hate, you drown it out". On copycats: "You never acknowledge them, ever."
+   - Sources: [Podscripts: Ep 698](https://podscripts.co/podcasts/the-game-with-alex-hormozi/this-is-how-to-deal-with-haters-ep-698),
+     [Podscripts: Ep 370](https://podscripts.co/podcasts/the-game-with-alex-hormozi/how-to-deal-with-haters-ep-370)
+   - **Maxsen:** a simple rule before daily posting starts. Insult: leave it. Teasing ("just use a normal switch lah"): one warm,
+     light reply. Real doubt ("Wi-Fi won't get through concrete"): that's a question, so answer it, ideally with a clip. A real
+     client with a problem is never a hater: reply the same day and call. The last two lines are ours, not his.
