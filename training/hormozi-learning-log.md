@@ -2090,3 +2090,100 @@ full: live, raw formats, "The content is the targeting"); Ep 401 and Ep 402, his
    - **Maxsen:** a simple rule before daily posting starts. Insult: leave it. Teasing ("just use a normal switch lah"): one warm,
      light reply. Real doubt ("Wi-Fi won't get through concrete"): that's a question, so answer it, ideally with a clip. A real
      client with a problem is never a hater: reply the same day and call. The last two lines are ours, not his.
+
+## 2026-12-30 16:05 UTC (2026-12-31 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (transcripts on Podscripts, read directly; auto-transcribed, so small errors are possible):**
+"Why My Books Go Viral: David Perell Interview", Ep 856 (14 May 2025; to about 51:15); "Be Unforgettable: How to Create Content That
+Resonates", Ep 669 (22 Mar 2024; to about 23:30); "Why Branding Makes You Money", Ep 741 (9 Sep 2024; in full); "The Power of Brand", Ep
+666 (15 Mar 2024; only the part from about 15:05 to 21:00).
+**Topic slots, all read in his own words, so confirmed:** intros and covers for someone who teaches a visual craft (Ep 817,
+10 Feb 2025, in full); an offer for partners that also gives their followers something (Ep 882, 8 Jul 2025, in full); few things done better,
+and the boss going first (Ep 469, 8 Dec 2022, to about 23:50); naming a free check (Ep 924, 24 Dec 2025, in full).
+**Empty:** none.
+**Read but not new:** Ep 983 (content that leads to buyers: the same talk points as Ep 1005 and the 18 Dec entry); Ep 751 (the
+second half of the 7.8M-follower talk, logged 18 and 21 Dec); Ep 989 (brand as a moat); the first 27 minutes of Ep 820 (more,
+better, new; and his rule of thumb that changing a process costs about 20% at first, so change little, close to the 20 Dec entry).
+
+1. **"Pain happens in moments": describe the moment, not the problem** *(confirmed: his own words, Ep 856, about 31:06-33:08)*
+   He wrote his wife's weight-loss story from small scenes: the cover-up at the beach, always standing in the second row for
+   photos. "How many of these moments, right? ... pain happens in moments. And so I want to capture the moment." If the detail is
+   right, "I don't have to make a promise": people think "he can't know that pain this well and not be able to deliver".
+   - Source: [Podscripts: Ep 856](https://podscripts.co/podcasts/the-game-with-alex-hormozi/why-my-books-go-viral-david-perrell-interview-ep-856)
+   - **Maxsen:** replace "bad switch planning" with a scene people have lived: getting out of bed to turn off the last light, or
+     feeling along the wall in the dark with a sleeping child on one arm. Open the reel inside that moment (check 5), then show
+     the switch where the hand lands. These are everyday scenes, not client stories, so never present one as a real client.
+
+2. **Test the words before the work; one word can decide it** *(confirmed: his own words, Ep 856, about 15:33-19:34)*
+   He tested the cover, title and subtitle of $100M Leads before launch. "How to get strangers to want to buy your stuff" beat
+   "how to get more strangers..." by 71% to 29%: "Just one word". The shorter version lost 70 to 30. He goes in with "no ego",
+   and tests for "all the people who don't know who I am", not for fans. If many readers trip on one section, he cuts it.
+   - Source: [Podscripts: Ep 856](https://podscripts.co/podcasts/the-game-with-alex-hormozi/why-my-books-go-viral-david-perrell-interview-ep-856)
+   - **Maxsen:** before a filming day, put two first lines for the same reel in a Story poll ("Which would you watch?"), changing
+     only a word or two, and film the winner first. With about 2,500 followers a poll is a hint, not proof; Trial Reels, seen by
+     strangers, still decide. Show a rough cut to three people: any second where two of them get lost comes out.
+
+3. **Make the job smaller, not the quality lower** *(confirmed: his own words, Ep 669, about 21:56-23:11; simple language about
+   10:34-11:22)*
+   "I think that you absolutely still want to ship a product that's exceptional. You just narrowly define the problem." Better to
+   have "100% solved this very narrow problem and then expand it". And: "people mistake making things simpler as making them
+   dumber"; making things sound complicated only means "no one listens". He writes for a ten-year-old ("a fifth grader").
+   - Source: [Podscripts: Ep 669](https://podscripts.co/podcasts/the-game-with-alex-hormozi/be-unforgettable-how-to-create-content-that-resonates-on-the-matt-gray-show-ep-669)
+   - **Maxsen:** this is how a reel a day and a premium look fit together. On a busy day, shrink the reel, not the standard: one
+     tip, one switch, one room, 12 to 15 seconds, still lit and framed properly and still 16/20. Tip 2 of the five ("a switch where
+     your hand reaches first") can be one whole reel.
+
+4. **Being seen is advertising; what you're seen with is branding** *(confirmed: his own words, Ep 741, about 05:18-09:01; adds to
+   the 23 Dec "association" entry)*
+   "Advertising is letting people know about your stuff. Branding is the pairing that occurs as a result." A big Bud Light campaign
+   was "good advertising, bad branding": lots of people heard, and many buyers disliked the pairing. What you pair with decides
+   "who pays attention" and "whether they go towards your business ... or away".
+   - Source: [Podscripts: Ep 741](https://podscripts.co/podcasts/the-game-with-alex-hormozi/why-branding-makes-you-money-ep-741)
+   - **Maxsen:** two questions before any trend, joke or collab: will the right people see it, and would someone planning a
+     beautiful home like Maxsen more afterwards? If the second answer is no, skip it, even if it would get views. After posting,
+     read the comments and who followed, not only the view count.
+
+5. **For a local business, he'd lean on referrals, local partners and search first** *(confirmed: his own words, Ep 666, about
+   16:21-16:51)*
+   Explaining why he once ignored content: "if you actually build an exceptionally large, you know, personal brand, it doesn't make
+   sense to monetize through a local business". What does make sense for a local business: "strong referrals from their existing
+   customers", "affiliate relations with other local businesses", outreach and "local SEO". (He means turning a large audience into
+   money; elsewhere, e.g. Ep 924, he tells a local beauty salon to start with organic before-and-afters on Instagram.)
+   - Source: [Podscripts: Ep 666](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-power-of-brand-from-millions-to-billions-pt1-on-the-matt-gray-show-ep-666)
+   - **Maxsen:** an honest check on the 100,000 goal. Followers outside Singapore can't become clients, so each night's number should
+     sit beside enquiries (open question). It also favours the lever that does both jobs: a collab post with a designer or past
+     client brings local followers and a referral. The follower goal stays the owner's decision.
+
+6. **A teaching video opens with pain, promise, proof and a roadmap in 10 to 15 seconds; check the cover at phone size** *(topic
+   slot, confirmed: his own words, Ep 817, about 24:10-28:14, 29:37-30:31)*
+   To a painter who teaches on YouTube: he had the pain and the promise, but "there isn't a roadmap": say what the stops are, all
+   within "the first like 15 seconds". Proof must match the topic, and don't "discredit yourself". Covers: test the plain work, the
+   work with "three words or less", and your face with the work behind; then "text it to yourself on your phone because that's how
+   small it is". Ask about a third of the way in, tied to what's on screen, by holding up the real printed guide.
+   - Source: [Podscripts: Ep 817](https://podscripts.co/podcasts/the-game-with-alex-hormozi/helping-an-artist-scale-his-business-ep-817)
+   - **Maxsen:** for the longer pieces (the "making of Lusano" video, any YouTube how-to). For reels, use two parts: number the stops on
+     screen, as "Steal these 5 smart home tips" already does, and keep covers to three words, checked at thumbnail size on a phone
+     next to the last six covers. His timings are for long videos, so in a reel the hook still comes first.
+
+7. **Give partners something their followers want, so sharing you isn't a favour** *(topic slot, confirmed: his own words, Ep 882,
+   about 01:16-03:10, 06:25-07:37; adds to the earlier partner entries)*
+   The reward "has to not only benefit the affiliate, it also has to benefit their audience", so sharing doesn't use up the
+   partner's goodwill. His example: partners bring their own followers' questions and get them answered. Have something for small
+   partners too ("three friends, five friends"), hand over posts that already worked, and tell partners how things are doing.
+   - Source: [Podscripts: Ep 882](https://podscripts.co/podcasts/the-game-with-alex-hormozi/copy-this-marketing-strategy-itll-blow-up-your-business-ep-882)
+   - **Maxsen:** a "bring your followers' questions" collab: a designer or home creator collects lighting and switch questions in their
+     Stories, the owner answers the best three on camera in the showroom, and it goes out as a collab post. Their followers get
+     answers, not an advert. No prize needed. Afterwards, send the partner the numbers. Who to ask: owner.
+
+8. **Few things, done better every time; and the team copies what the boss does** *(topic slot, confirmed: his own words, Ep 469, about
+   03:29-04:35, 14:58-16:02, 22:17-22:48)*
+   On Chick-fil-A: 12 menu items against McDonald's 49 (his figures); "they're not trying to be cute. They're trying to be the best at
+   a handful of things"; "you just get better and better and better at the same thing". Staff only began saying "my pleasure" once
+   the CEO said it himself: people "learn 10 times more from watching what you do than listening to what you say".
+   - Source: [Podscripts: Ep 469](https://podscripts.co/podcasts/the-game-with-alex-hormozi/business-breakdown-chick-fil-a-ep-469)
+   - **Maxsen:** a small menu for January: three reel types, repeated and improved (before and after, one tip, one client question),
+     plus the weekly test slot. And before asking every worker for 10 clips a day, the owner films their own 10 first and shares
+     them with the team, good and bad. That will do more than the instruction sheet.
+
+**Also from Ep 924** *(confirmed, about 16:44-17:46; small, so no separate slot):* don't call a free check an "audit", because it
+"sounds boring and not fun"; say what the person gets ("seven revenue opportunities"). **Maxsen:** if the owner offers a free look at
+a floor plan, "3 switches to move before your carpentry starts" beats "free consultation". Only promise a number we can always give.

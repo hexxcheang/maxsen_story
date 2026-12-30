@@ -49,6 +49,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Break the pattern: the default ("fit in") is never exceptional; lean into what makes you different, and still show the core well | [AH] ✅ | The default for a premium switch brand is a silent product shot (what our skipped reels were). Break it: the owner on a factory floor or inside a switch box, in plain words. Every reel still shows the switch working; the owner picks which traits to lean into | to try |
 | Call out one person in the first line; be specific ("No one remembers the vague words"); give a reason with "because"; study the first 3 seconds "visually and verbally" | [AH] ✅ | First line names who it's for ("Just collected your BTO keys?"), never "homeowners". One "because" per ask: "Send this to your partner, because the switch plan has to be fixed before carpentry starts" | to try |
 | Headline parts borrowed from the news: recency, relevancy, celebrity, proximity, conflict, unusual, ongoing; "include at least two"; "switch how to to how I" | [AH] ✅ ($100M Leads Part 4) | Every first line has two parts, usually close to home plus one more: "Resale HDB, no neutral wire", "Before your walls close, part 2". The owner says "How I plan switches before carpentry", from real experience. (His 2026 Instagram data favours tutorial promises, so trial both wordings) | to try |
+| Test the first words before filming: one word split it 71% to 29%; go in with "no ego" and test for people who don't know you | [AH] ✅ (Ep 856) | Two first lines in a Story poll before a filming day, a word or two apart; film the winner first. Trial Reels still decide | to try |
+| Covers: the plain work, the work with "three words or less", or a face; "text it to yourself on your phone". Long how-to videos open with pain, promise, proof, roadmap in 10-15 s | [AH] ✅ (Ep 817, a painter who teaches) | Reel covers of three words at most, checked at thumbnail size beside the last six. Number the stops on screen (1 of 5) | to try |
 
 ## 2. Story structure
 | Skill | Source | Maxsen version | Status |
@@ -64,6 +66,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | A "why" built on visible impact | [JY] 🟡 | NUS engineering → building something you can see in real homes. Payoff shot: press, room changes. | to try |
 | Find stories with the LIFE wheel; capture weekly | [JY] 🟡 | Story bank + Friday story capture (`story-bank.md`, Bank F) | in use |
 | Every line sells the next line; "a confused mind does not buy"; "fancy equals friction. Simple equals sales" | [AH] ✅ | Read each script line by line: if a line doesn't make you want the next one, cut it. Plain words over clever ones | to try |
+| "Pain happens in moments": show the lived scene, and "I don't have to make a promise" | [AH] ✅ (Ep 856) | Open inside the moment: getting out of bed for the last light, feeling along a dark wall with a sleeping child on one arm. An everyday scene, never presented as a real client | to try |
 
 ## 3. Offers
 | Skill | Source | Maxsen version | Status |
@@ -143,6 +146,9 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Go where residents already gather; his HVAC client booked 55+ inspections at one homeowners' association event | [AH] ✅ (Ep 971, read in full 26 Dec; the 55 is the client's own figure) | A condo or new-estate residents' event with a "check your switch plan" table, only if the owner wants it and the organiser agrees | needs owner |
 | Word of mouth stalls when service per person drops; "what they stay for is everything else that you're able to give them that they didn't ask for"; under-promise, over-deliver | [AH] ✅ (Ep 58, 2018) | One unasked extra at handover: a clean 15 s clip of the client's own home lighting up, sent on WhatsApp for them to share or not. Never promised in advance | needs owner |
 | "If you create a post, it relies on the algorithm ... comments oftentimes just go to the top of the feed" (said about a community feed) | [AH] 🟡 (Ep 764 transcript) | No-reel days: a few genuinely useful comments as @maxsen.sg on Singapore renovation and interior posts (a real tip, no pitch, no link, never copy-paste). Never bought engagement | to try |
+| Give partners something their followers want ("it also has to benefit their audience"), so sharing you costs them no goodwill; tell them the results | [AH] ✅ (Ep 882) | "Bring your followers' questions": a designer or creator collects switch and lighting questions, the owner answers three on camera in the showroom, posted as a collab. Send the partner the numbers after | needs owner |
+| For a local business he puts referrals, local partners, outreach and local search ahead of a very large personal following | [AH] ✅ (Ep 666) | Read followers beside enquiries, and favour collab posts, which bring local followers and referrals together. The 100k goal stays the owner's decision | needs owner |
+| Name a free check by what the person gets; "audit" "sounds boring and not fun" | [AH] ✅ (Ep 924) | If a free floor-plan look is offered: "3 switches to move before your carpentry starts". Only a number we can always give | needs owner |
 
 **ACA WhatsApp template (interior designer you've worked with):**
 > Hi [name], hope [the project / your week] is going well. *(Acknowledge)*
@@ -217,6 +223,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Whisper, tease, shout: curiosity and making-of first, then the reveal and date, then clear reminders from three days out; "the longer something appears to take, the more an audience will value it ... So, show your work" | [AH] ✅ ($100M Leads Part 10) | The next real launch: making-of clips, then the date, then three days of reminders. Lusano's three years is the whisper story | to try |
 | Three to six small seasonal campaigns a year, one customer problem each; talk to people "pre during post" each moment | [AH] ✅ (Ep 971 and 952, read in full 26 Dec) | Four 2027 theme weeks tied to real renovation moments (key collection, before carpentry, festive evenings), each with a before, a during and an after reel. First one: Chinese New Year, 6 Feb 2027 (date in the caption, not the reel) | to try |
 | Home-improvement content in rotation: before and after, "cool" work, then the questions "that people ask that don't buy"; show the three or four looks people love most; nobody wants the neighbour's version | [AH] ✅ (Ep 966, railing company) | Rotate three reel types: before and after, one beautiful look, one question from someone who didn't book. A "three looks, which one is your home?" reel or carousel from real installs | to try |
+| "Advertising is letting people know about your stuff. Branding is the pairing that occurs as a result": something can be "good advertising, bad branding" | [AH] ✅ (Ep 741) | Before any trend, joke or collab: will the right people see it, and will they like Maxsen more afterwards? If not, skip it, whatever the views | to try |
+| A small menu, improved for years: "they're trying to be the best at a handful of things" | [AH] ✅ (Ep 469, Chick-fil-A) | January runs three reel types (before and after, one tip, one client question) plus the weekly test slot | to try |
 
 ## 6. Sales conversations (showroom, calls)
 | Skill | Source | Maxsen version | Status |
@@ -263,6 +271,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Discipline is doing it without checking how you feel; "the desire that we have to quit is simply breaking the consistency"; "waiting to begin, never got anyone anywhere" | [AH] ✅ | After a gap, restart small the next day with one already-passed reel, then one a day from the buffer. No comeback post, no catching up with several reels at once | to try |
 | "Catch it when you get it ... make like six videos"; film when it's fresh and you feel it; don't talk about what you don't care about; never make content from other people's content | [AH] ✅ | On site or in China: when something surprises or annoys you, film 3–6 short takes right then (to camera, close-up, hands). Skip topics the owner doesn't care about even if they trend | to try |
 | Document the struggle while it happens ("this will be part of the story you tell"); "the only way to get good is to be willing to be bad for a very long time" | [AH] ✅ (Ep 961) | A "keep" folder for rough first takes, failed samples and tricky switch boxes (with permission), for a "first video against now" reel later | to try |
+| People "learn 10 times more from watching what you do than listening to what you say" | [AH] ✅ (Ep 469) | The owner films their own 10 clips first and shares them, good and bad, before the team starts | to try |
 
 ## 8. Systems and production
 | Skill | Source | Maxsen version | Status |
@@ -286,6 +295,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Find the one constraint before changing anything; 66% of owners fix the wrong problem; change one thing and measure; switching strategies resets what you've learned | [AH] 🟡 (Ep 1022) | The constraint now is reels going out (0 in 6 days). For two weeks change one thing only: one reel out a day, in the series we already have; judge after 14 posts, not 2 | to try |
 | Learn by comparing: top 10% beside the rest, write only what you can see, use the one or two differences in the next set; "if you don't track, you don't care"; "the speed of iteration is the only thing that matters" | [AH] ✅ (Ep 1011) | Friday, 15 minutes: first 3 s of the best reel (now 10 Dec) beside two weak ones; one visible difference goes into every reel next week | to try |
 | A physical trade scripts with real objects (tools, machines, models), not a talking head alone | [AH] 🟡 (Ep 958, 2025) | Every explainer is built around an object in hand: opened switch box, no-neutral back box, laminate sample, wiring plan | to try |
+| Keep the standard, shrink the job: "ship a product that's exceptional. You just narrowly define the problem"; simpler isn't "dumber" | [AH] ✅ (Ep 669) | On a busy day: one tip, one switch, one room, 12-15 s, still well lit and still 16/20 | to try |
 
 ## 9. Proof and trust
 | Skill | Source | Maxsen version | Status |
