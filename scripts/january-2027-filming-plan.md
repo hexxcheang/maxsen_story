@@ -37,7 +37,7 @@ followers. This is how one filming day can produce up to 3× the tests.
 3. **Show, don't tell:** real checks, real hands, real switches. Demonstration is our strongest content (Hormozi, 23
    Dec log).
 4. **Formats that already worked for us:**
-   - **Catalogue walk** (our biggest organic reel: 334K views, 187 shares).
+   - **Catalogue walk** (334K views, 187 shares, but it ran as a paid ad, so don't expect that reach organically).
    - **First-person POV** ("POV: you're on vacation", 13 Dec, our best reel this month).
    - Avoid mood-only product clips with no person: across 34 reels they were skipped 80–95% of the time.
 5. **Series, not one-offs:** a numbered series ("Before your walls close, part 3") gives people a reason to follow.

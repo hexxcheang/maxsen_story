@@ -57,7 +57,8 @@ No new customers, numbers, prices or results.
 1. **Site footage:** only use the 11 Dec landed home clips if the homeowner says OK (the same OK pending for the
    wiring-check Q&A). No address, house number or faces without permission.
    **Fallback:** film tips 1–2 at any open site you're allowed to, or at the showroom with a switch box on the bench,
-   and change the 2–5 s line to "Before your walls close, check these."
+   and **keep the electrician line** (it's true, and check 5 depends on it). Show nothing of the client's home and add
+   the on-screen text "Filmed in our showroom". If that line is changed, re-score before posting.
 2. **Safety:** only a licensed electrician opens a switch box. In shot 1 you point; you don't touch live wiring.
 3. **Gate 2:** post as a Trial Reel first and compare it with a question-hook version ("Would you know what to check
    before your walls close?").
