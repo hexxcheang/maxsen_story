@@ -2187,3 +2187,106 @@ better, new; and his rule of thumb that changing a process costs about 20% at fi
 **Also from Ep 924** *(confirmed, about 16:44-17:46; small, so no separate slot):* don't call a free check an "audit", because it
 "sounds boring and not fun"; say what the person gets ("seven revenue opportunities"). **Maxsen:** if the owner offers a free look at
 a floor plan, "3 switches to move before your carpentry starts" beats "free consultation". Only promise a number we can always give.
+
+## 2026-12-31 16:05 UTC (2027-01-01 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (transcripts on Podscripts, read directly; auto-transcribed, so small errors are possible):**
+"$250M Lessons in Bite-Sized Chunks", Ep 879 (25 Jun 2025; only the cosmetic dentist's question, about 20:41 to 26:32); "Helping a
+Personal Stylist Scale Past $3M", Ep 811 (24 Jan 2025, in full); "Stand Out By Telling The Truth", Ep 825 (5 Mar 2025; to about
+27:50); "My Approach To Scalable Content - The Content Accordion", Ep 824 (3 Mar 2025, in full).
+**Topic slots, all read in his own words, so confirmed:** content for people who don't know you (Ep 827, 11 Mar 2025, to about 23:00);
+one idea with ten reasons (Ep 927, 31 Dec 2025, only the parts around 0:59-1:03); a content list made of small jobs (Ep 926, 30 Dec
+2025, about 08:18-20:00); "What would it take?" (Ep 800, 2 Jan 2025, about 40:42-44:04, with Ep 948, 18 Feb 2026, in full).
+**Empty:** none.
+**Upgrades, reported to confirmed:** the content accordion (30 Nov; now read in full, item 4) and "treat every piece as if it will be
+watched by a stranger" (18 Dec, item 5; he makes the same point in his own words).
+**Read but not new:** Ep 902 (do epic stuff, then talk about it: logged 21 Dec; its dental advice, before-and-afters built into the
+job, is already logged from 25 Dec); Ep 734 ("reminded more than ... taught", logged); Ep 701 (copycats: adds only "You should only
+fear when they stop copying you" to the 29 Dec entry); Ep 911 (lead magnets, to about 22:44: logged from the books); Ep 821 (charging
+more for speed: pricing); Ep 925 (the Oahu agent: the same call as Ep 900, 28 Dec).
+
+1. **Collab posts are how visual local businesses grow; and say hello to every new follower** *(confirmed: his own words, Ep 879,
+   about 22:26-26:32)*
+   To a cosmetic dentist with 6,700 followers: the ones who succeed are "doing very regular collab posts" with people "showing off
+   their results". Tag everyone who belongs, "your doctors, you, the location, and the person". Then: "people who follow you, you
+   should immediately have your staff DM them. Just like a quick triage question": just here to look, or considering it for yourself?
+   He'd also put a regular ask in Stories. His lead numbers were guesses made on the call.
+   - Source: [Podscripts: Ep 879](https://podscripts.co/podcasts/the-game-with-alex-hormozi/250m-lessons-in-bite-sized-chunks-ep-879)
+   - **Maxsen:** Metricool counts 22 followers gained from 22 to 28 Dec, about 3 a day, so one person could write a short hello by
+     hand: "Thanks for following. Are you planning a home, or here for the lights?" One message only, no price, no link, never
+     automated or copy-pasted, and no second message if they don't answer. It tells us who follows, which the follower count can't.
+     Needs the owner's OK and a named person (the same question as who answers messages).
+
+2. **Go to partners who meet people at a moment of change; your page is the first thing they check** *(confirmed: his own words, Ep
+   811, about 10:48-11:33, 27:05-30:43, 40:13-41:24)*
+   A personal stylist's buyers come at a "transition moment". About 40 hand-written emails brought 6 partners, and those bring about
+   a third of her sales (her figures). His list to add: trainers, executive coaches, even divorce lawyers. On Instagram, for "such a
+   visual craft": it's "more like a 401K", an investment that takes years, but "the first thing they're going to look at is your
+   social media stuff", so it makes every other approach work better. Give it "a half a day a week".
+   - Source: [Podscripts: Ep 811](https://podscripts.co/podcasts/the-game-with-alex-hormozi/helping-a-personal-stylist-scale-past-3m-ep-811)
+   - **Maxsen:** our moment of change is keys, renovation, a new baby, a move. Who meets people then, besides interior designers? For
+     example carpenters, curtain or flooring shops, movers. The owner picks ten to write to by hand. Before the first message goes
+     out, tidy the page: the top nine squares are what a partner will judge us by. His view that a page pays back in years, not
+     months, is a fair caution on the 100,000 goal.
+
+3. **"Being believable is more persuasive than being persuasive": say your bias first and promise less** *(confirmed: his own words,
+   Ep 825, about 05:45-15:51)*
+   "Say all the things that are bad and then say the things that are good so that when you say the good things, they're more likely
+   to be believed." State your bias up front. Promising less shifts who buys: big promises draw the least able to pay; being
+   "upfront and transparent" draws the best buyers, because experienced people have a finely tuned detector for nonsense.
+   - Source: [Podscripts: Ep 825](https://podscripts.co/podcasts/the-game-with-alex-hormozi/stand-out-by-telling-the-truth-ep-825)
+   - **Maxsen:** open one tip reel with the bias: "I sell smart switches, so take this with a pinch of salt." Then a tip that costs us
+     nothing, such as where a switch should go. Also worth a reel: when you don't need a smart switch (the owner's honest answer,
+     not written yet). This adds the bias line to "admit the flaw" (22 Dec). It suits a premium brand better than any superlative.
+
+4. **Quantity and quality take turns; after a good post, post again soon; keep about 70% core** *(confirmed: his own words, Ep 824,
+   about 06:19-10:22, 14:46-15:14, 19:48-22:27; upgrades the 30 Nov entry)*
+   More posts to find what works, then fewer and better, then more again: "It is not a problem to be solved. It is a dichotomy to be
+   managed." After a good post, "post again faster" (he's quoting Instagram's head). When his topics went broad, views rose but
+   "my book sales actually went down". His mix now: 70% core topic, 20% core topic with a twist, 10% something else he loves.
+   - Source: [Podscripts: Ep 824](https://podscripts.co/podcasts/the-game-with-alex-hormozi/my-approach-to-scalable-content-the-content-accordion-ep-824)
+   - **Maxsen:** January is the "more" half: we have too few reels to know what works. February is the "better" half. Of seven reels a
+     week, about five on planning, light and switches, one or two on the people and sites behind them, and the test slot for the rest.
+     When a reel does better than usual, bring the next good one forward instead of leaving it a day to itself.
+
+5. **"Make marketing as though no one knows anything"** *(topic slot, confirmed: his own words, Ep 827, about 02:31-04:36, 07:52,
+   15:58-16:33)*
+   "If it can convert cold, it'll convert warm. But if you can only convert warm, it won't convert cold." He calls it a big mistake
+   that creators "treat every video like they're talking to their audience", when "the whole point of the video is to reach new
+   audience ... not make it feel like it's an inside joke". In long videos the ask goes in the first third. On sales with deadlines:
+   often "you just pull forward demand", as with GM's employee-price sale, followed by months of lower sales.
+   - Source: [Podscripts: Ep 827](https://podscripts.co/podcasts/the-game-with-alex-hormozi/demonstrate-dont-describe-ep-827)
+   - **Maxsen:** words a stranger doesn't know: Lusano, Prestige, Noble, scene, neutral wire, Visit 3. In the first seconds use the plain
+     word ("a crystal light switch", "the extra wire your switch box needs"), and the name afterwards. Test: would someone who has
+     never heard of us understand the first three seconds with the sound off? The deadline point is a caution on back-to-back sales:
+     if enquiries dip in January, the December sale may have moved them earlier.
+
+6. **One big idea with ten reasons, not ten ideas with one reason each** *(topic slot, confirmed: his own words, Ep 927, about
+   1:00:51-1:01:56; adds to the 24 Dec entry from the same episode)*
+   "I think instead of having 10 things you're selling, I think you should have one thing and give 10 reasons for it." A friend cut
+   his campaign to one benefit and ten reasons and had his best-converting campaign ever (his account). It holds for "making
+   content, whatever it is".
+   - Source: [Podscripts: Ep 927](https://podscripts.co/podcasts/the-game-with-alex-hormozi/26-harsh-lessons-i-learned-in-2025-ep-927)
+   - **Maxsen:** the one idea is "plan your switches before carpentry". Five reasons are already written and checked: the five tips
+     (neutral wire, where the hand reaches, few scenes, smart bulbs at the wall, dimmer matched to light). One reel each, numbered,
+     then five more from real jobs. Each new one still needs its own score, and check 5 needs a person, a moment and a change.
+
+7. **Your content list is the list of small jobs you do; tell what happened, because a list of steps can be copied** *(topic slot,
+   confirmed: his own words, Ep 926, about 17:10-18:21, 19:47-20:00)*
+   To someone who automates finance work: list "every single micro-task", then "one by one, that would probably be my content
+   schedule". To a writer stuck at 200 views a post: "AI cannot live in reality ... If I say, here's the six steps to XYZ, 100 people
+   will say these are the six steps". But "the examples that I use are things that no one else can copy".
+   - Source: [Podscripts: Ep 926](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-shortcut-to-high-margin-income-hormozi-hotline-ep-926)
+   - **Maxsen:** each worker writes down every small job they do across the five visits, in their own words. That list is January's shot
+     list: one job, one clip, plus what went differently in that home (with the client's OK). It gives the 10 clips a day a purpose,
+     and it's the difference between "how to plan switches" and "what we moved in this flat, and why".
+
+8. **Ask "What would it take?" instead of "Can we?"** *(topic slot, confirmed: his own words, Ep 800, about 41:24-43:26; Ep 948, about
+   05:52-07:49, 13:25)*
+   When a team says it can't be done, he answers: "tell me what it would take", so they can decide together "whether it's worth the
+   trade". The question "assumes the result occurs", so you work backwards. In Ep 948: "What physical law is preventing us?", and
+   most people try one or two ways, then say it didn't work.
+   - Sources: [Podscripts: Ep 800](https://podscripts.co/podcasts/the-game-with-alex-hormozi/my-2024-lessons-in-business-that-will-make-you-rich-ep-800),
+     [Podscripts: Ep 948](https://podscripts.co/podcasts/the-game-with-alex-hormozi/stop-using-industry-standards-if-you-want-to-win-ep-948)
+   - **Maxsen:** December had 4 reels in 31 days. What would one a day take? Someone to film, a clip in the folder by evening, a script
+     at 16 or more, and a same-day yes from the owner. The one that's missing is the one to fix first. The quality bar isn't up for
+     trade, and nor are clients' permissions.
