@@ -152,6 +152,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Name a free check by what the person gets; "audit" "sounds boring and not fun" | [AH] ✅ (Ep 924) | If a free floor-plan look is offered: "3 switches to move before your carpentry starts". Only a number we can always give | needs owner |
 | Visual local businesses grow by "doing very regular collab posts" with people "showing off their results"; tag everyone who belongs; staff send each new follower a quick question | [AH] ✅ (Ep 879, a cosmetic dentist with 6,700 followers) | A past client or designer in each collab. One hand-written hello per new follower ("planning a home, or here for the lights?"): once, no price, no link, never automated | needs owner |
 | Partners who meet people at a "transition moment"; about 40 hand-written emails brought 6 partners (her figures); "the first thing they're going to look at is your social media stuff" | [AH] ✅ (Ep 811, a personal stylist) | Beyond designers: carpenters, curtain and flooring shops, movers. Owner picks ten to write to by hand. Tidy the top nine squares first | needs owner |
+| Ask for the introduction at the happiest moment: "who else do you know", never "do you know anybody"; take the photo on the customer's own phone | [AH] ✅ (Ep 710) | Visit 5, after the first press: film the moment on the client's phone, then "Who do you know who's renovating now? Send them this." The client sends it, never us. Any reward is the owner's call | needs owner |
 
 **ACA WhatsApp template (interior designer you've worked with):**
 > Hi [name], hope [the project / your week] is going well. *(Acknowledge)*
@@ -230,6 +231,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | A small menu, improved for years: "they're trying to be the best at a handful of things" | [AH] ✅ (Ep 469, Chick-fil-A) | January runs three reel types (before and after, one tip, one client question) plus the weekly test slot | to try |
 | "One big idea with 10 reasons, rather than 10 big idea with one reason each" | [AH] ✅ (Ep 927) | One idea for January: "plan your switches before carpentry". The five tips are the first five reasons, one numbered reel each; five more come from real jobs. Each is scored on its own | to try |
 | After a good post, "post again faster"; about 70% core topic, 20% core with a twist, 10% something else; broad topics raised his views while book sales fell | [AH] ✅ (Ep 824) | Of seven reels a week: about five on planning, light and switches, one or two on people and sites, plus the test slot. After a better-than-usual reel, bring the next good one forward | to try |
+| One "Everest" that anchors the brand: "if he can climb Everest in that jacket, then it'll keep me warm on my way to work"; works for a service too | [AH] ✅ (Ep 774) | Ours: a whole home from dark to evening on one press, one uncut shot ("One press", 20/20), in the most demanding real home we have, with the client's OK. No "biggest" or "first" claims | to try / needs owner |
+| A brand pays back late: New Balance fell for 18 months after moving to 70% awareness, then climbed (told second-hand); "two years or three years" for most; at least three gives per ask | [AH] ✅ (Ep 774) | Beside the 100k, keep a target the team controls: reels out, clips in, replies sent. Don't switch to sales posts in February because January looks quiet | to try |
 
 ## 6. Sales conversations (showroom, calls)
 | Skill | Source | Maxsen version | Status |
@@ -266,6 +269,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 
 | Onboarding: calm first visit, early first win, check-in later | [AH] 🟡 | Organised Visit 1; confirm their switch + laminate choice early; post-handover check-in [timing: owner] to re-tune scenes and ask for a referral | needs owner |
 | Negotiate from your best alternative (BATNA); trade terms, not price: speed, risk, ease, payment; offer several equal options and let their choice show what matters | [AH] 🟡 | With the supplier: know your fallback before you ask. With clients: if someone pushes on price, trade a term (install date, payment schedule, scope) instead of cutting the price. Which terms may be traded is the owner's call | needs owner |
+| Every step must match the story or it "would pop"; "if you don't know what your story is, it's being made for you" | [AH] ✅ (Ep 223; his own example dresses up a shabby gym, which we never do) | Walk the path once a month: reel, profile, pinned posts, WhatsApp reply, showroom door. Fix the weakest step (now: the old number in the 9 Dec caption) | to try |
 
 ## 7. Delivery and confidence
 | Skill | Source | Maxsen version | Status |
@@ -277,6 +281,8 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | "Catch it when you get it ... make like six videos"; film when it's fresh and you feel it; don't talk about what you don't care about; never make content from other people's content | [AH] ✅ | On site or in China: when something surprises or annoys you, film 3–6 short takes right then (to camera, close-up, hands). Skip topics the owner doesn't care about even if they trend | to try |
 | Document the struggle while it happens ("this will be part of the story you tell"); "the only way to get good is to be willing to be bad for a very long time" | [AH] ✅ (Ep 961) | A "keep" folder for rough first takes, failed samples and tricky switch boxes (with permission), for a "first video against now" reel later | to try |
 | People "learn 10 times more from watching what you do than listening to what you say" | [AH] ✅ (Ep 469) | The owner films their own 10 clips first and shares them, good and bad, before the team starts | to try |
+| "If I were only allowed to sell one more customer", with all growth coming from them; word of mouth is "the only one that compounds" | [AH] ✅ (Ep 561) | Ask the team before the next handover: if every future client came from this home, what would we do differently on Visit 5? Do one cheap answer every time | to try |
+| People fall off "where it gets boring, not even hard"; be passionate about "it being excellent" | [AH] ✅ (Ep 920) | Expect the dip in week 2 or 3 of January. Each Friday: one small thing to film better, and one of the team's own clips that was used | to try |
 
 ## 8. Systems and production
 | Skill | Source | Maxsen version | Status |
@@ -303,6 +309,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Keep the standard, shrink the job: "ship a product that's exceptional. You just narrowly define the problem"; simpler isn't "dumber" | [AH] ✅ (Ep 669) | On a busy day: one tip, one switch, one room, 12-15 s, still well lit and still 16/20 | to try |
 | List "every single micro-task" you do: "that would probably be my content schedule"; steps can be copied, real examples can't | [AH] ✅ (Ep 926) | Each worker lists every small job across the five visits. One job, one clip, plus what was different in that home (client's OK). This is January's shot list | to try |
 | "Tell me what it would take", not "can we?"; most people try one or two ways, then say it didn't work | [AH] ✅ (Ep 800, Ep 948) | What would a reel a day take? Someone filming, clips in by evening, a 16+ script, a same-day yes. Fix whichever is missing first; never trade quality or permissions | to try |
+| Five reasons a task wasn't done: didn't know that, what, how, when, or something blocked it. Write it down, show it, give a time; "end of day is better than end of week" | [AH] ✅ (Ep 854) | The 10 clips: the sheet in writing, a sample clip, the first job filmed together, uploaded the same evening, blockers asked about. Go through the five in order before blaming anyone; say something on day one | to try |
 
 ## 9. Proof and trust
 | Skill | Source | Maxsen version | Status |
@@ -325,6 +332,7 @@ back"). Tell it as "you" when the person in the pictures is an AI character. See
 | Track first, so claims become facts: "go from unsubstantiated claims to substantiated claims"; show the weak results too; "the fewer conditions you have the more compelling it is" | [AH] ✅ (13 Years of Marketing Advice, May 2024) | Owner keeps a simple monthly tally (homes finished, plan-before-carpentry jobs, enquiries per reel); nothing from it is posted without the owner's OK (decision 32) | needs owner |
 | "You can make anything that's a commodity unique by adding a brand to it"; "that premium converts a higher percentage of people at a higher price"; the best moat is "the things that you know how to do, but no one else can do" | [AH] ✅ (Perfect Business, May 2026) | The moat to show is the know-how: how the five visits run (planning with the ID, the wiring check, scenes tuned at handover). No "only us", patent or sameness claims without the owner's facts (decision 30) | to try |
 | "Being believable is more persuasive than being persuasive": say your bias and the weak points first; promising less draws better buyers | [AH] ✅ (Ep 825) | Open a tip reel with "I sell smart switches, so take this with a pinch of salt", then a tip that costs us nothing. "When you don't need a smart switch": the owner's honest answer | to try / needs owner |
+| A stranger treats a brand they don't know like any other business of its kind; "state the facts and tell the truth"; show the average result, not the one star | [AH] ✅ (Ep 788) | Show what settles renovation worries: swept floor, labelled wires, the switch tested before the wall closes. Ordinary homes beside grand ones. Say what we did there, never what everyone will get | to try |
 
 ---
 

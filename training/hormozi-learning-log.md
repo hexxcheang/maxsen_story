@@ -2290,3 +2290,97 @@ more for speed: pricing); Ep 925 (the Oahu agent: the same call as Ep 900, 28 De
    - **Maxsen:** December had 4 reels in 31 days. What would one a day take? Someone to film, a clip in the folder by evening, a script
      at 16 or more, and a same-day yes from the owner. The one that's missing is the one to fix first. The quality bar isn't up for
      trade, and nor are clients' permissions.
+
+## 2027-01-01 16:05 UTC (2027-01-02 00:05 SGT) · Daily batch (automatic; 4 own words + 4 topic angles)
+**Own-words slots (transcripts on Podscripts, read directly; auto-transcribed, so small errors are possible):**
+"The 5 Reasons Your Team Isn't Following Through", Ep 854 (8 May 2025); "3 Reinforced Lessons From Hanging w/ Ben Francis
+(Gymshark)", Ep 774 (20 Nov 2024); "My Word of Caution to Direct Response Marketers", Ep 788 (17 Dec 2024); "The Story Behind the
+Story", Ep 223 (28 Jul 2020). All four read in full or within a minute of it.
+**Topic slots, all read in his own words, so confirmed:** how long a brand takes (Ep 774 again, a different part); asking for
+referrals at the happiest moment (Ep 710, 26 Jun 2024, in full); "only one more customer" (Ep 561, 11 Jul 2023, in full); staying
+with work once it's boring (Ep 920, 16 Dec 2025, in full).
+**Empty:** none.
+**Read but not new, or not for us:** Ep 431 (make the action the goal: logged 19 Dec, with the same friend's story); Ep 494, first
+half (look at your best 20% of clients: logged 28 Dec); Ep 459, first two thirds (free things better than paid: logged); Ep 464
+(gym sales maths); Ep 396 (change who you are and your reputation follows: a personal story); Ep 1010 (team culture through
+firing people: not our question, except the one line used in item 1).
+
+1. **Five reasons someone didn't do what you asked; check the first four before blaming them** *(confirmed: his own words, Ep 854,
+   about 03:47-06:59, 10:20-11:57, 15:24-18:04, 21:24-23:28)*
+   They didn't know you wanted it, didn't know exactly what, didn't know how, didn't know by when, or something got in the way.
+   Fixes: write it down ("if it isn't written, it never happened"), describe what it looks like, show them, and give a time ("end of
+   day is better than end of week"). People blame the last reason first. Ep 1010 adds (about 00:43-01:33) that a team learns the
+   real rules from what nobody mentions.
+   - Sources: [Podscripts: Ep 854](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-5-reasons-your-team-isnt-following-through-ep-854),
+     [Podscripts: Ep 1010](https://podscripts.co/podcasts/the-game-with-alex-hormozi/give-me-15-minutes-and-ill-fix-your-company-culture-ep-1010)
+   - **Maxsen:** for the 10 clips and the time-lapse. That: each worker has the sheet in writing. What: one good sample clip. How: film
+     the first job together. When: uploaded the same evening. Blocked: no stand, full phone, client said no. If someone sends three
+     clips in week 1, go through the five in order. And say something on day one, good or short, or the rule becomes "optional".
+
+2. **Show one job far beyond what the customer needs, and the ordinary job becomes believable** *(confirmed: his own words, Ep 774,
+   about 21:38-24:12, 26:30-27:35; the Red Bull example alone was logged 25 Dec)*
+   North Face on Everest: "if he can climb Everest in that jacket, then it'll keep me warm on my way to work". It works for a
+   service too: a lawn company could do one "ultimate transformation" of a garden. "What's that crazy version of what you do on a
+   daily basis that you can do one time that can anchor the brand". He calls it "Everest for your customer".
+   - Source: [Podscripts: Ep 774](https://podscripts.co/podcasts/the-game-with-alex-hormozi/3-reinforced-lessons-from-hanging-w-ben-francis-gymshark-ep-774)
+   - **Maxsen:** our Everest is a whole home going from dark to evening on one press, in one uncut shot. That's the "One press" script
+     (20/20), which needs a real install and the client's OK. Film it once in the most demanding home we have; a viewer with a
+     four-room flat then trusts us with theirs. No claim of "biggest" or "first" unless the owner can prove it.
+
+3. **A stranger treats an unknown brand like every other business of its kind; show typical results, not only the best one** *(confirmed:
+   his own words, Ep 788, about 01:36-04:12, 26:21-27:21, 28:24-30:01)*
+   His four cows: no mark, a mark you don't know, a mark you dislike, a mark you love. With the second, people treat you "based on how
+   they generically treat people who have your style of business". The way out is the record: "state the facts and tell the truth".
+   One star result out of 100 may be luck, so track and show the average: "say what has occurred" and "promise nothing".
+   - Source: [Podscripts: Ep 788](https://podscripts.co/podcasts/the-game-with-alex-hormozi/my-word-of-caution-to-direct-response-marketers-ep-788)
+   - **Maxsen:** most people who see a reel don't know us, so they bring whatever their last renovation taught them. Answer that in
+     pictures: the floor swept, labels on the wires, the switch tested before the wall closes (shots 7 and 10 on the worker
+     sheet). Show ordinary homes as well as the grandest one. Say what we did in that home, never what every home will get.
+
+4. **Every step has to match the story; one that doesn't breaks it** *(confirmed: his own words, Ep 223, about 00:54-03:04, 09:25-09:58)*
+   The first email, the wording, the voice on the phone: "does it align with a truly world-class business?" If any one part was out of
+   line, the picture "would pop". "If you don't know what your story is, it's being made for you". **Not to copy:** his own example
+   dresses up a shabby gym as a private club for celebrities. Our version is the reverse: raise the step, don't dress it up.
+   - Source: [Podscripts: Ep 223](https://podscripts.co/podcasts/the-game-with-alex-hormozi/the-story-behind-the-story-ep-223)
+   - **Maxsen:** walk the path a new follower walks: reel, profile, pinned posts, WhatsApp reply, showroom door. The first break we can
+     see is the 9 Dec caption, which still shows the old WhatsApp number. The next is who answers, and how fast and how well they
+     write, once a reel a day goes out.
+
+5. **A brand pays back late: 18 months of falling before the rise, in the New Balance story** *(topic slot, confirmed: his own words, Ep
+   774, about 11:37-13:26, 13:56-14:26, 17:12-18:23; he retells it second-hand, so the figures are hearsay)*
+   After 15 years of decline, a new marketing head moved spending from 30% to 70% on awareness. Sales kept falling for 18 months, then
+   climbed from month 19. He expects "two years or three years" for most firms, and at least three gives for each ask. Goals feel
+   impossible "because we attach too small of a time horizon to them".
+   - Source: [Podscripts: Ep 774](https://podscripts.co/podcasts/the-game-with-alex-hormozi/3-reinforced-lessons-from-hanging-w-ben-francis-gymshark-ep-774)
+   - **Maxsen:** keep 100,000 by 31 March as the owner's goal, and add one the team controls: reels out, clips in, replies sent. If March
+     falls short, the videos still work for years. Don't swing back to sales posts in February because January looks quiet. Our
+     1-in-7 booking ask is already gentler than his three to one.
+
+6. **Ask for the introduction at the happiest moment, with "who", not "do you know anyone"** *(topic slot, confirmed: his own words, Ep 710,
+   about 00:36-01:45, 12:39-14:20; adds to the 13 and 22 Dec entries)*
+   A new salesperson sold 30 to 50% more than an experienced team only by asking each buyer "who else do you know who might also want
+   this?" (his account). "Do you know anybody?" gets a quick no. Best moment: when the result appears. Take a photo together on the
+   customer's phone, then "who do you know that we can send this to?"
+   - Source: [Podscripts: Ep 710](https://podscripts.co/podcasts/the-game-with-alex-hormozi/7-obscenely-easy-ways-to-get-new-customers-this-week-ep-710)
+   - **Maxsen:** at Visit 5, after the first press, film the client's moment on their own phone so the clip is theirs. Then: "Who do you
+     know who's renovating now? Send them this." The client sends it themselves; we never type from their phone, as he did. Each clip
+     sent is a real share to someone who may be planning a home. His cash-for-friends and gift-card ideas stay the owner's decision.
+
+7. **"If I were only allowed to sell one more customer": make the finished job the advert** *(topic slot, confirmed: his own words, Ep 561,
+   about 04:15-05:02, 06:14-07:37)*
+   All later growth has to come from that one customer, "without me asking". "What would need to happen?" His point: of six ways to get
+   customers, word of mouth is "the only one that compounds". The others grow only as fast as you feed them.
+   - Source: [Podscripts: Ep 561](https://podscripts.co/podcasts/the-game-with-alex-hormozi/3-questions-to-ask-yourself-for-product-and-service-ep-561)
+   - **Maxsen:** put the question to the team for the next handover: if every future client came from this home, what would we do
+     differently on Visit 5? Pick one answer that costs little and do it every time (for example, scenes named in the family's own
+     words). It's also a true reel: "We asked our team one question before this handover." Real team, real answer, scored first.
+
+8. **People stop when it gets boring, not when it gets hard; care about it being excellent, not about loving every task** *(topic slot,
+   confirmed: his own words, Ep 920, about 09:16-09:41, 10:15-10:45, 15:06-15:33)*
+   A friend who opened a high-end bakery wasn't passionate about cookies: "I'm passionate of it being excellent." On quitting:
+   "that is where people fall off, is where it gets boring, not even hard." The skill to build is "frustration tolerance", and doing
+   the dull thing again is how you find a better way to do it.
+   - Source: [Podscripts: Ep 920](https://podscripts.co/podcasts/the-game-with-alex-hormozi/if-youre-ambitious-but-inconsistent-please-listen-to-this-ep-920)
+   - **Maxsen:** expect it around the second or third week of January, when clip 60 looks like clip 10. Plan for it: each Friday, give
+     the team one small thing to do better next week (steadier, closer, warmer light), and show them one clip of theirs that was
+     used. Nobody has to love filming; they already care about a switch sitting straight.
